@@ -92,6 +92,15 @@
   <!-- Blog yazıları (TR) — scripts/build-blog.js tarafından otomatik güncellenir -->
   <!-- BLOG_URLS_START -->
   <url>
+    <loc>https://comertali.com/blog/vatandaslik-degerleme-raporu-webtapu-12-ay-kurali-2026.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/vatandaslik-degerleme-raporu-webtapu-12-ay-kurali-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/valuation-report-for-turkish-citizenship-by-property-webtapu-guide-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/vatandaslik-degerleme-raporu-webtapu-12-ay-kurali-2026.html"/>
+  </url>
+  <url>
     <loc>https://comertali.com/blog/yabancilar-nerede-konut-aliyor-istanbul-antalya-ankara-2026.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -174,7 +183,7 @@
   </url>
   <url>
     <loc>https://comertali.com/blog/yatirim-yoluyla-turk-vatandasligi-2026.html</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/yatirim-yoluyla-turk-vatandasligi-2026.html"/>
@@ -185,6 +194,15 @@
 
   <!-- Blog yazıları (EN) — scripts/build-blog.js tarafından otomatik güncellenir -->
   <!-- EN_BLOG_URLS_START -->
+  <url>
+    <loc>https://comertali.com/en/blog/valuation-report-for-turkish-citizenship-by-property-webtapu-guide-2026.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/vatandaslik-degerleme-raporu-webtapu-12-ay-kurali-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/valuation-report-for-turkish-citizenship-by-property-webtapu-guide-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/vatandaslik-degerleme-raporu-webtapu-12-ay-kurali-2026.html"/>
+  </url>
   <url>
     <loc>https://comertali.com/en/blog/where-foreigners-buy-property-in-turkey-istanbul-antalya-ankara-2026.html</loc>
     <lastmod>2026-11-26</lastmod>
@@ -268,7 +286,7 @@
   </url>
   <url>
     <loc>https://comertali.com/en/blog/turkish-citizenship-by-real-estate-investment-2026.html</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/yatirim-yoluyla-turk-vatandasligi-2026.html"/>
