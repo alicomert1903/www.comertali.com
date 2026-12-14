@@ -92,6 +92,24 @@
   <!-- Blog yazıları (TR) — scripts/build-blog.js tarafından otomatik güncellenir -->
   <!-- BLOG_URLS_START -->
   <url>
+    <loc>https://comertali.com/blog/tapuda-guvenli-odeme-sistemi-nasil-kullanilir-2026.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/tapuda-guvenli-odeme-sistemi-nasil-kullanilir-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/turkey-title-deed-secure-payment-system-how-it-works-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/tapuda-guvenli-odeme-sistemi-nasil-kullanilir-2026.html"/>
+  </url>
+  <url>
+    <loc>https://comertali.com/blog/ticari-arsada-1-1-2-1-daire-ticari-konut-kredisi-2026.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/ticari-arsada-1-1-2-1-daire-ticari-konut-kredisi-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/turkey-commercial-plot-flats-loan-title-and-property-tax.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/ticari-arsada-1-1-2-1-daire-ticari-konut-kredisi-2026.html"/>
+  </url>
+  <url>
     <loc>https://comertali.com/blog/vatandaslik-degerleme-raporu-webtapu-12-ay-kurali-2026.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -194,6 +212,24 @@
 
   <!-- Blog yazıları (EN) — scripts/build-blog.js tarafından otomatik güncellenir -->
   <!-- EN_BLOG_URLS_START -->
+  <url>
+    <loc>https://comertali.com/en/blog/turkey-title-deed-secure-payment-system-how-it-works-2026.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/tapuda-guvenli-odeme-sistemi-nasil-kullanilir-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/turkey-title-deed-secure-payment-system-how-it-works-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/tapuda-guvenli-odeme-sistemi-nasil-kullanilir-2026.html"/>
+  </url>
+  <url>
+    <loc>https://comertali.com/en/blog/turkey-commercial-plot-flats-loan-title-and-property-tax.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/ticari-arsada-1-1-2-1-daire-ticari-konut-kredisi-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/turkey-commercial-plot-flats-loan-title-and-property-tax.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/ticari-arsada-1-1-2-1-daire-ticari-konut-kredisi-2026.html"/>
+  </url>
   <url>
     <loc>https://comertali.com/en/blog/valuation-report-for-turkish-citizenship-by-property-webtapu-guide-2026.html</loc>
     <lastmod>2026-12-10</lastmod>
