@@ -746,10 +746,10 @@ const pageUrl = (p, lang) => (lang === "en" ? `/en/ankara/${p.slug_en}.html` : `
 const HUB = {
   tr: { title: "Ankara Gayrimenkul Rehberi: Danışmanlık ve Bölgeler", h1: "Ankara Gayrimenkul Rehberi", crumb: "Ankara", services: "Danışmanlık", districts: "Bölgeler",
         intro: "Ankara'da yatırımlık konut, bölge seçimi ve yatırım yoluyla vatandaşlık süreci için danışmanlık sayfaları ile bölge değerlendirmeleri. Bilgiler resmî kaynaklara dayanır; doğrulayamadığımız veriyi yazmayız.",
-        desc: "Ankara gayrimenkul danışmanlığı, yatırımlık konut ve bölge değerlendirmeleri: Çayyolu, Çukurambar ve daha fazlası. Ali Cömert, TrueMax Gayrimenkul." },
+        desc: "Çayyolu, Ümitköy, İncek, Çukurambar ve Söğütözü rehberleri; arsa, kat karşılığı ve vatandaşlık danışmanlığı. Ali Cömert, TrueMax Gayrimenkul." },
   en: { title: "Ankara Real Estate Guide: Advisory and Districts", h1: "Ankara Real Estate Guide", crumb: "Ankara", services: "Advisory", districts: "Districts",
         intro: "Advisory pages and district assessments for investment property, district choice and citizenship by investment in Ankara. Information rests on official sources; we do not publish data we cannot verify.",
-        desc: "Ankara real estate advisory, investment property and district assessments: Çayyolu, Çukurambar and more. Ali Cömert, TrueMax Real Estate." }
+        desc: "Guides to Çayyolu, Ümitköy, İncek, Çukurambar and Söğütözü, plus land, flat-for-land and citizenship advisory. Ali Cömert, TrueMax Real Estate." }
 };
 
 function pageSchema(page, lang, canonicalPath) {

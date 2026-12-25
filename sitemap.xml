@@ -92,6 +92,15 @@
   <!-- Blog yazıları (TR) — scripts/build-blog.js tarafından otomatik güncellenir -->
   <!-- BLOG_URLS_START -->
   <url>
+    <loc>https://comertali.com/blog/kira-artis-orani-guncel.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/kira-artis-orani-guncel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/turkey-rent-increase-rate-current.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/kira-artis-orani-guncel.html"/>
+  </url>
+  <url>
     <loc>https://comertali.com/blog/tapuda-guvenli-odeme-sistemi-nasil-kullanilir-2026.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -212,6 +221,15 @@
 
   <!-- Blog yazıları (EN) — scripts/build-blog.js tarafından otomatik güncellenir -->
   <!-- EN_BLOG_URLS_START -->
+  <url>
+    <loc>https://comertali.com/en/blog/turkey-rent-increase-rate-current.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/kira-artis-orani-guncel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/turkey-rent-increase-rate-current.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/kira-artis-orani-guncel.html"/>
+  </url>
   <url>
     <loc>https://comertali.com/en/blog/turkey-title-deed-secure-payment-system-how-it-works-2026.html</loc>
     <lastmod>2026-12-14</lastmod>
@@ -395,12 +413,21 @@
   </url>
   <url>
     <loc>https://comertali.com/ankara/yatirim-yoluyla-vatandaslik-danismanligi.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/yatirim-yoluyla-vatandaslik-danismanligi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/turkish-citizenship-by-investment-consultancy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/yatirim-yoluyla-vatandaslik-danismanligi.html"/>
+  </url>
+  <url>
+    <loc>https://comertali.com/ankara/arsa-kat-karsiligi-danismanligi.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/arsa-kat-karsiligi-danismanligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/land-and-flat-for-land-consultancy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/arsa-kat-karsiligi-danismanligi.html"/>
   </url>
   <url>
     <loc>https://comertali.com/ankara/cayyolu.html</loc>
@@ -419,6 +446,24 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/cukurambar-sogutozu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/cukurambar-sogutozu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/cukurambar-sogutozu.html"/>
+  </url>
+  <url>
+    <loc>https://comertali.com/ankara/umitkoy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/umitkoy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/umitkoy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/umitkoy.html"/>
+  </url>
+  <url>
+    <loc>https://comertali.com/ankara/incek.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/incek.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/incek.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/incek.html"/>
   </url>
   <!-- PAGES_URLS_END -->
 
@@ -443,12 +488,21 @@
   </url>
   <url>
     <loc>https://comertali.com/en/ankara/turkish-citizenship-by-investment-consultancy.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/yatirim-yoluyla-vatandaslik-danismanligi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/turkish-citizenship-by-investment-consultancy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/yatirim-yoluyla-vatandaslik-danismanligi.html"/>
+  </url>
+  <url>
+    <loc>https://comertali.com/en/ankara/land-and-flat-for-land-consultancy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/arsa-kat-karsiligi-danismanligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/land-and-flat-for-land-consultancy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/arsa-kat-karsiligi-danismanligi.html"/>
   </url>
   <url>
     <loc>https://comertali.com/en/ankara/cayyolu.html</loc>
@@ -467,6 +521,24 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/cukurambar-sogutozu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/cukurambar-sogutozu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/cukurambar-sogutozu.html"/>
+  </url>
+  <url>
+    <loc>https://comertali.com/en/ankara/umitkoy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/umitkoy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/umitkoy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/umitkoy.html"/>
+  </url>
+  <url>
+    <loc>https://comertali.com/en/ankara/incek.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/incek.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/ankara/incek.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/ankara/incek.html"/>
   </url>
   <!-- EN_PAGES_URLS_END -->
 
