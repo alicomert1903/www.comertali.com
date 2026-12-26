@@ -567,11 +567,11 @@ window.openLegalModal = function(title, content) {
     cookie: {
       tr: {
         title: "Çerez Politikası",
-        body: `<p class="leading-relaxed">comertali.com platformunda, güvenli ve kesintisiz bir kullanıcı deneyimi sunmak amacıyla çerezler kullanılmaktadır. Sitemizde; form güvenliğini sağlayan ve yasal onay mekanizmalarını hafızada tutan 'Zorunlu Çerezler' ile site trafiğini anonim olarak ölçen 'Analitik Çerezler' aktiftir. Tarayıcı ayarlarınızdan çerezleri reddetmeniz durumunda sitenin temel fonksiyonları çalışmayabilir. Siteyi kullanmaya devam ederek çerez kullanımını kabul etmiş olursunuz.</p>`
+        body: `<p class="leading-relaxed">comertali.com, onay tercihinizi tarayıcınızda saklar; bu kayıt sitenin çalışması için kullanılır. Ziyaret istatistiği için Google Analytics çerezleri (_ga) yalnızca siz “Kabul et” derseniz yazılır; reddederseniz site aynı şekilde çalışır. Bu durumda reklam ve kişiselleştirme amaçlı kullanım kapalıdır. Tercihinizi sayfa altındaki “Çerez ayarları” bağlantısından her zaman değiştirebilirsiniz. Videolar yalnızca siz oynatınca Instagram veya YouTube'dan yüklenir ve bu hizmetler kendi çerezlerini kullanabilir.</p>`
       },
       en: {
         title: "Cookie Policy",
-        body: `<p class="leading-relaxed">comertali.com uses cookies to provide a secure and uninterrupted user experience. The site runs 'Essential Cookies', which secure form submissions and remember legal consent choices, and 'Analytics Cookies', which anonymously measure site traffic. If you disable cookies in your browser settings, some core site functions may not work. By continuing to use the site, you consent to the use of cookies.</p>`
+        body: `<p class="leading-relaxed">comertali.com keeps your consent choice in your browser; this record is used to run the site. Google Analytics cookies (_ga) for visit statistics are set only if you choose “Accept”; if you decline, the site works the same. Advertising and personalisation use is switched off. You can change your choice at any time with the “Cookie settings” link at the bottom of the page. Videos load from Instagram or YouTube only when you play them, and those services may set their own cookies.</p>`
       }
     }
   };
@@ -656,18 +656,6 @@ function initGA4Events() {
       });
     });
   });
-
-  // ---- 4. VCARD DOWNLOAD ----
-  // Hooks into the vCard button via MutationObserver on the download trigger
-  const vcardBtn = document.querySelector('[onclick*="downloadVIPvCard"]');
-  if (vcardBtn) {
-    vcardBtn.addEventListener('click', () => {
-      track('vcard_download', {
-        event_label: 'VIP vCard Download',
-        value: 1
-      });
-    });
-  }
 
   // ---- 5. TANITIM VİDEOSU AÇILDI ----
   const videoBtn = document.querySelector('[onclick*="videoPlayer"]');

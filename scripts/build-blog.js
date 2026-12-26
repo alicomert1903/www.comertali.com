@@ -24,7 +24,6 @@ const POSTS_DIR = path.join(ROOT, "content", "posts");
 const BLOG_DIR = path.join(ROOT, "blog");
 const EN_BLOG_DIR = path.join(ROOT, "en", "blog");
 const SITE_URL = "https://comertali.com";
-const GA_ID = "G-9N16G04E0K";
 
 const CATEGORY_LABELS_TR = {
   bolge_analizi: "Bölge Analizi",
@@ -323,15 +322,9 @@ function renderHead(title, description, ogImage, canonicalPath, assetsBase, href
     }
   </script>
   <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261101_6" />
-  <!-- Google Analytics 4 (${GA_ID}) — reklam kişiselleştirme sinyalleri kapalı -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
-    gtag('js', new Date());
-    gtag('config', '${GA_ID}', { allow_google_signals: false, allow_ad_personalization_signals: false });
-  </script>
+  <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
+  <script src="${assetsBase}assets/js/consent.js?v=20261226_1"></script>
+  <script defer src="${assetsBase}assets/js/vcard.js?v=20261226_1"></script>
 `;
 }
 
@@ -399,6 +392,7 @@ function renderFooter(lang, siteBase) {
         <div class="space-y-3.5">
           <h4 class="font-cinzel font-bold text-titanium text-sm uppercase tracking-wider">${t.contact}</h4>
           <a href="tel:+905322384039" class="font-bold text-champagne text-base hover:underline block">+90 532 238 40 39</a>
+          <a href="${lang === "en" ? "/en" : ""}/ali-comert.vcf" data-vcard class="text-titanium hover:text-champagne block"><i class="fas fa-user-plus mr-1.5"></i>${lang === "en" ? "Save to contacts" : "Rehbere Ekle"}</a>
           <p class="text-titanium">info@comertali.com</p>
         </div>
       </div>

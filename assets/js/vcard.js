@@ -1,47 +1,33 @@
 /**
- * Ali CÖMERT — VIP vCard Contact Generator & Downloader
- * Generates an official vCard (.vcf) file on the fly with complete consultancy contact details.
+ * "Rehbere Ekle": a[data-vcard] bağlantıları hazır .vcf dosyasını açar
+ * (iPhone'da doğrudan kişi kartı görünür, Android'de inen dosya Kişiler ile açılır).
+ * Bu betik yalnızca tıklamayı ölçer ve uygulama içi tarayıcılarda yol gösterir.
  */
-
-function downloadVIPvCard() {
-  const vcardContent = [
-    "BEGIN:VCARD",
-    "VERSION:3.0",
-    "N:CÖMERT;Ali;;;",
-    "FN:Ali CÖMERT | Ankara Gayrimenkul Stratejisti — TrueMax Danışmanlık",
-    "ORG:TrueMax Gayrimenkul",
-    "TITLE:Ankara Gayrimenkul Stratejisti | Yatırım Danışmanı",
-    "TEL;TYPE=WORK,VOICE:+905322384039",
-    "TEL;TYPE=CELL,VOICE:+905322384039",
-    "EMAIL;TYPE=PREF,INTERNET:info@comertali.com",
-    "URL:https://comertali.com",
-    "ADR;TYPE=WORK:;;Prof. Dr. Ahmet Taner Kışlalı Mah. 2812. Cad. No:43 İLKO SİTESİ;Çankaya;Ankara;06810;Turkey",
-    "NOTE:Ankara bölge bazlı gayrimenkul analizi, off-market portföy erişimi ve Yatırım Yoluyla Türk Vatandaşlığı danışmanlığı. TrueMax Gayrimenkul bünyesinde.",
-    "REV:" + new Date().toISOString(),
-    "END:VCARD"
-  ].join("\r\n");
-
-  const blob = new Blob([vcardContent], { type: "text/vcard;charset=utf-8;" });
-  const url = URL.createObjectURL(blob);
-  
-  const downloadLink = document.createElement("a");
-  downloadLink.href = url;
-  downloadLink.setAttribute("download", "ali_comert.vcf");
-  document.body.appendChild(downloadLink);
-  
-  downloadLink.click();
-  
-  setTimeout(() => {
-    document.body.removeChild(downloadLink);
-    URL.revokeObjectURL(url);
-  }, 300);
-
-  // Show subtle toast or console confirmation
-  if (window.showLuxuryToast) {
-    window.showLuxuryToast("VIP İletişim Kartı cihazınıza kaydediliyor...", "gold");
-  } else {
-    console.log("[ComertAli Intelligence] vCard generated and triggered download.");
+(function () {
+  function hint(text) {
+    var old = document.getElementById("vcardHint");
+    if (old) old.parentNode.removeChild(old);
+    var n = document.createElement("div");
+    n.id = "vcardHint";
+    n.setAttribute("role", "status");
+    n.style.cssText = "position:fixed;left:8px;right:8px;top:90px;z-index:95;max-width:480px;margin:0 auto;background:#0b1024;color:#E2E8F0;border:1px solid #D4AF37;border-radius:14px;padding:12px 14px;font:13px/1.45 Inter,system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.6)";
+    n.textContent = text;
+    document.body.appendChild(n);
+    setTimeout(function () { if (n.parentNode) n.parentNode.removeChild(n); }, 9000);
   }
-}
 
-window.downloadVIPvCard = downloadVIPvCard;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[data-vcard]") : null;
+    if (!a) return;
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "vcard_download", { page_path: location.pathname });
+    }
+    // Instagram / Facebook içi tarayıcılar kişi kartını her zaman açamıyor.
+    if (/Instagram|FBAN|FBAV/i.test(navigator.userAgent)) {
+      var en = (document.documentElement.lang || "").indexOf("en") === 0;
+      hint(en
+        ? "If the contact card does not open: tap the ⋯ menu and choose “Open in browser”, or save +90 532 238 40 39."
+        : "Kişi kartı açılmazsa: ⋯ menüsünden “Tarayıcıda aç” deyin ya da 0532 238 40 39 numarasını kaydedin.");
+    }
+  }, true);
+})();

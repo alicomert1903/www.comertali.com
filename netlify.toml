@@ -71,3 +71,11 @@
   for = "/*.wav"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Kişi kartı — indirme klasörüne değil, doğrudan "Kişilere ekle" ekranına açılsın
+[[headers]]
+  for = "/*.vcf"
+  [headers.values]
+    Content-Type = "text/vcard; charset=utf-8"
+    Content-Disposition = "inline"
+    Cache-Control = "public, max-age=0, must-revalidate"

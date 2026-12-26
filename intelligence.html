@@ -58,15 +58,9 @@
   
   <!-- Custom Design System CSS -->
   <link rel="stylesheet" href="assets/css/custom.css?v=20261101_6" />
-  <!-- Google Analytics 4 (G-9N16G04E0K) — reklam kişiselleştirme sinyalleri kapalı -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9N16G04E0K"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
-    gtag('js', new Date());
-    gtag('config', 'G-9N16G04E0K', { allow_google_signals: false, allow_ad_personalization_signals: false });
-  </script>
+  <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
+  <script src="assets/js/consent.js?v=20261226_1"></script>
+  <script defer src="assets/js/vcard.js?v=20261226_1"></script>
 </head>
 <body class="bg-navy text-titanium antialiased selection:bg-champagne selection:text-navy-dark">
 
@@ -105,6 +99,7 @@
       <div class="sh-drawer-cta">
         <a href="tel:+905322384039" class="sh-drawer-btn sh-drawer-btn-gold"><i class="fas fa-phone-alt"></i><span>Bize Ulaşın<small>+90 532 238 40 39</small></span></a>
         <a href="https://wa.me/905322384039" target="_blank" rel="noopener" class="sh-drawer-btn"><i class="fab fa-whatsapp"></i><span>WhatsApp'tan Yazın</span></a>
+        <a href="/ali-comert.vcf" data-vcard class="sh-drawer-btn"><i class="fas fa-user-plus"></i><span>Rehbere Ekle</span></a>
       </div>
     </aside>
     <script>
@@ -593,6 +588,6 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/main.js?v=20261101_4"></script>
+  <script src="assets/js/main.js?v=20261226_1"></script>
 </body>
 </html>

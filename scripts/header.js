@@ -135,6 +135,7 @@ function renderSiteHeader(opts) {
       <div class="sh-drawer-cta">
         <a href="${PHONE_HREF}" class="sh-drawer-btn sh-drawer-btn-gold"><i class="fas fa-phone-alt"></i><span>${t.contact}<small>${PHONE_DISPLAY}</small></span></a>
         <a href="${WHATSAPP_HREF}" target="_blank" rel="noopener" class="sh-drawer-btn"><i class="fab fa-whatsapp"></i><span>${t.whatsapp}</span></a>
+        <a href="${lang === "en" ? "/en" : ""}/ali-comert.vcf" data-vcard class="sh-drawer-btn"><i class="fas fa-user-plus"></i><span>${lang === "en" ? "Save to contacts" : "Rehbere Ekle"}</span></a>
       </div>
     </aside>
     <script>

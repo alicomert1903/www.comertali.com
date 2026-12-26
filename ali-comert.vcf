@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:3.0
+N:CÖMERT;Ali;;;
+FN:Ali CÖMERT
+ORG:TrueMax Gayrimenkul
+TITLE:Gayrimenkul Danışmanı
+TEL;TYPE=CELL,VOICE:+905322384039
+EMAIL;TYPE=INTERNET:info@comertali.com
+item1.URL:https://comertali.com
+item1.X-ABLabel:Web
+item2.URL:https://www.instagram.com/alicomert.realestate
+item2.X-ABLabel:Instagram
+item3.URL:https://truemaxgayrimenkul.com
+item3.X-ABLabel:TrueMax
+item4.URL:https://maps.app.goo.gl/fXQF2HnurYumwdAF9
+item4.X-ABLabel:Konum
+ADR;TYPE=WORK:;;Prof. Dr. Ahmet Taner Kışlalı Mah. 2812. Cad. No:43 İLKO Sitesi;Çankaya;Ankara;06810;Türkiye
+NOTE:Ankara gayrimenkul: Çayyolu\, Ümitköy\, İncek\, Çukurambar\, Söğütözü. Konut\, villa\, arsa\, kat karşılığı\, yatırım yoluyla vatandaşlık.
+END:VCARD
