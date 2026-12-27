@@ -322,7 +322,7 @@ function renderHead(title, description, ogImage, canonicalPath, assetsBase, href
       }
     }
   </script>
-  <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261227_2" />
+  <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261228_1" />
   <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
   <script src="${assetsBase}assets/js/consent.js?v=20261226_1"></script>
   <script defer src="${assetsBase}assets/js/vcard.js?v=20261226_1"></script>
@@ -675,6 +675,17 @@ function updateHomeGuides(posts, lang) {
   `
     : "";
   injectBetween(filePath, "<!-- HOME_GUIDES_START -->", "<!-- HOME_GUIDES_END -->", section);
+
+  // Girişteki "yeni makale" şeridi: en son yazı.
+  const isEn = lang === "en";
+  const p = latest[0];
+  const news = p ? `<a href="blog/${isEn ? slugFor(p, "en") : p.slug}.html" class="news-strip" data-news-date="${escapeHtml(p.date)}"><i class="pulse-dot"></i><b>${isEn ? "NEW" : "YENİ"}</b><time>${new Date(p.date).toLocaleDateString(isEn ? "en-GB" : "tr-TR", { day: "numeric", month: "long", timeZone: "Europe/Istanbul" })}</time><span>${escapeHtml(isEn ? p.title_en : p.title)}</span></a>` : "";
+  injectBetween(filePath, "<!-- HOME_NEWS_START -->", "<!-- HOME_NEWS_END -->", news);
+
+  // Google yorumları: content/reviews.json
+  const rv = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "reviews.json"), "utf8"));
+  const cards = rv.reviews.map(r => `<figure class="review-card"><div class="review-stars" role="img" aria-label="${r.stars}/5">${"★".repeat(r.stars)}</div><blockquote lang="tr">${escapeHtml(r.text)}</blockquote><figcaption><strong>${escapeHtml(r.name)}</strong><span>${escapeHtml(isEn ? r.topic_en : r.topic)} · Google</span></figcaption></figure>`).join("");
+  injectBetween(filePath, "<!-- HOME_REVIEWS_START -->", "<!-- HOME_REVIEWS_END -->", `<div class="review-grid reveal-on-scroll">${cards}</div>`);
 }
 
 function updateSitemap(posts, enPosts) {

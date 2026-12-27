@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
   <meta name="theme-color" content="#0A1128" />
   <title>Tapu Harcı ve Değer Artış Kazancı Hesaplama 2026 | Ali Cömert</title>
-  <meta name="description" content="2026 güncel oranlarla tapu harcı, gayrimenkul değer artış kazancı vergisi ve hisseli tapu pay hesaplama araçları. Ankara gayrimenkul danışmanı Ali Cömert." />
+  <meta name="description" content="2026 oranlarıyla tapu harcı, değer artış kazancı, konut kredisi taksiti, alım masrafı ve hisseli tapu hesaplama. Ankara gayrimenkul danışmanı Ali Cömert." />
   <meta name="keywords" content="tapu harcı hesaplama, değer artış kazancı vergisi hesaplama, hisseli tapu hesaplama, gayrimenkul vergi hesaplama 2026, tapu randevu" />
   <link rel="canonical" href="https://comertali.com/araclar.html" />
   <link rel="alternate" hreflang="tr" href="https://comertali.com/araclar.html" />
@@ -52,7 +52,7 @@
   </script>
 
   <!-- Custom Design System CSS -->
-  <link rel="stylesheet" href="assets/css/custom.css?v=20261227_2" />
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261228_1" />
 
   <script type="application/ld+json">
   {
@@ -352,6 +352,31 @@
       </div>
     </section>
 
+    <section id="konut-kredisi" class="py-14 sm:py-16 reveal-on-scroll">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="font-cinzel text-xl sm:text-3xl font-bold text-titanium mb-3">4. Konut Kredisi Hesaplama</h2>
+        <p class="text-sm text-titanium-muted leading-relaxed mb-6">Eşit taksitli krediye göre hesaplar. Faizi bankanızın verdiği <strong class="text-titanium">aylık</strong> oranla girin. Sigorta, ekspertiz ve kredi tahsis ücreti dahil değildir.</p>
+        <form id="krediForm" class="glass-panel rounded-2xl p-5 sm:p-7 border border-slate-700/60 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4"><div><label for="krediTutar" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Kredi tutarı (TL)</label><input type="number" id="krediTutar" min="0" step="1" placeholder="Örn: 2000000" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div><div><label for="krediFaiz" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Aylık faiz (%)</label><input type="number" id="krediFaiz" min="0" step="0.01" placeholder="Örn: 2.84" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div><div><label for="krediVade" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Vade (ay)</label><input type="number" id="krediVade" min="0" step="1" placeholder="120" value="120" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div></div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-champagne to-champagne-dark text-navy-dark font-bold text-sm shadow-xl hover:brightness-105 transition-all font-cinzel tracking-wide">Hesapla</button>
+          <div id="krediSonuc" class="hidden grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2" aria-live="polite"><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Aylık taksit</span><span id="krediTaksit" class="block font-cinzel text-lg font-bold text-champagne"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Toplam ödeme</span><span id="krediToplam" class="block font-cinzel text-lg font-bold text-titanium"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Toplam faiz</span><span id="krediFaizToplam" class="block font-cinzel text-lg font-bold text-titanium"></span></div></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="alim-masrafi" class="py-14 sm:py-16 bg-navy-light/30 border-y border-slate-800/60 reveal-on-scroll">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="font-cinzel text-xl sm:text-3xl font-bold text-titanium mb-3">5. Alım Masrafı Hesaplama</h2>
+        <p class="text-sm text-titanium-muted leading-relaxed mb-6">Evi alırken satış bedeline ek olarak cebinizden çıkacak tutarı gösterir. Tapu harcında alıcının kanuni payı (%2) esas alınır; taraflar farklı anlaşabilir.</p>
+        <form id="masrafForm" class="glass-panel rounded-2xl p-5 sm:p-7 border border-slate-700/60 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4"><div><label for="masrafBedel" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Satış bedeli (TL)</label><input type="number" id="masrafBedel" min="0" step="1" placeholder="Örn: 6000000" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div><div><label for="masrafKomisyon" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Komisyon oranı (%)</label><input type="number" id="masrafKomisyon" min="0" step="0.1" placeholder="2" value="2" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div><div><label for="masrafDiger" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Diğer masraflar (TL)</label><input type="number" id="masrafDiger" min="0" step="1" placeholder="DASK, ekspertiz, döner sermaye" class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div></div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-champagne to-champagne-dark text-navy-dark font-bold text-sm shadow-xl hover:brightness-105 transition-all font-cinzel tracking-wide">Hesapla</button>
+          <div id="masrafSonuc" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2" aria-live="polite"><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Tapu harcı (%2)</span><span id="masrafHarc" class="block font-cinzel text-lg font-bold text-titanium"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">KDV'li komisyon</span><span id="masrafKom" class="block font-cinzel text-lg font-bold text-titanium"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Toplam masraf</span><span id="masrafToplam" class="block font-cinzel text-lg font-bold text-champagne"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Masraflarla maliyet</span><span id="masrafMaliyet" class="block font-cinzel text-lg font-bold text-titanium"></span></div></div>
+          <p class="text-xs text-titanium-muted leading-relaxed">Aracılık hizmet bedelinin üst sınırı, bir taraf için satış bedelinin %2'si + KDV'dir. Diğer masrafların güncel tutarını ilgili kurumdan öğrenip girin.</p>
+        </form>
+      </div>
+    </section>
+
     <!-- ==========================================================================
          4. REHBER: E-DEVLET & TAPU RANDEVUSU
          ========================================================================== -->
@@ -481,7 +506,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/calculators.js?v=20260925_1"></script>
-  <script src="assets/js/main.js?v=20261227_2"></script>
+  <script src="assets/js/calculators.js?v=20261228_1"></script>
+  <script src="assets/js/main.js?v=20261228_1"></script>
 </body>
 </html>

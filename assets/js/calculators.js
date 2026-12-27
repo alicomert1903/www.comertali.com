@@ -14,6 +14,8 @@ document.addEventListener("DOMContentLoaded", () => {
   initTapuHarciCalc();
   initDegerArtisCalc();
   initHisseliTapuCalc();
+  initKrediCalc();
+  initMasrafCalc();
 });
 
 /* ---------- 1. Tapu Harcı ---------- */
@@ -112,5 +114,44 @@ function initHisseliTapuCalc() {
 
     document.getElementById("hisseliSonucTutar").textContent = fmtTL(tutar);
     document.getElementById("hisseliSonuc").classList.remove("hidden");
+  });
+}
+
+/* ---------- 4. Konut Kredisi (eşit taksitli) ---------- */
+function initKrediCalc() {
+  const form = document.getElementById("krediForm");
+  if (!form) return;
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const tutar = parseFloat(document.getElementById("krediTutar").value);
+    const r = parseFloat(document.getElementById("krediFaiz").value) / 100;
+    const n = parseInt(document.getElementById("krediVade").value, 10);
+    if (!(tutar > 0) || !(r >= 0) || !(n > 0)) return;
+    const taksit = r === 0 ? tutar / n : tutar * r / (1 - Math.pow(1 + r, -n));
+    document.getElementById("krediTaksit").textContent = fmtTL(taksit);
+    document.getElementById("krediToplam").textContent = fmtTL(taksit * n);
+    document.getElementById("krediFaizToplam").textContent = fmtTL(taksit * n - tutar);
+    document.getElementById("krediSonuc").classList.remove("hidden");
+  });
+}
+
+/* ---------- 5. Alım Masrafı (alıcı tarafı) ---------- */
+function initMasrafCalc() {
+  const form = document.getElementById("masrafForm");
+  if (!form) return;
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const bedel = parseFloat(document.getElementById("masrafBedel").value);
+    const oran = parseFloat(document.getElementById("masrafKomisyon").value) || 0;
+    const diger = parseFloat(document.getElementById("masrafDiger").value) || 0;
+    if (!(bedel > 0)) return;
+    const harc = bedel * 0.02;
+    const komisyon = bedel * oran / 100 * 1.20; // %20 KDV dahil
+    const toplam = harc + komisyon + diger;
+    document.getElementById("masrafHarc").textContent = fmtTL(harc);
+    document.getElementById("masrafKom").textContent = fmtTL(komisyon);
+    document.getElementById("masrafToplam").textContent = fmtTL(toplam);
+    document.getElementById("masrafMaliyet").textContent = fmtTL(bedel + toplam);
+    document.getElementById("masrafSonuc").classList.remove("hidden");
   });
 }

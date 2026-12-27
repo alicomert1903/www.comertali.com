@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
   <meta name="theme-color" content="#0A1128" />
   <title>Title Deed Fee & Capital Gains Tax Calculator 2026 | Ali Cömert</title>
-  <meta name="description" content="Calculate title deed fee, real estate capital gains tax and shared title deed (hisseli tapu) shares with current 2026 rates. Ankara real estate advisor Ali Cömert." />
+  <meta name="description" content="Calculate title deed fee, capital gains tax, mortgage payments, buying costs and shared title shares with 2026 rates. Ankara real estate advisor Ali Cömert." />
   <meta name="keywords" content="title deed fee calculator Turkey, capital gains tax real estate Turkey, hisseli tapu calculator, Turkey real estate tax calculator 2026, tapu appointment" />
   <link rel="canonical" href="https://comertali.com/en/araclar.html" />
   <link rel="alternate" hreflang="tr" href="https://comertali.com/araclar.html" />
@@ -53,7 +53,7 @@
   </script>
 
   <!-- Custom Design System CSS -->
-  <link rel="stylesheet" href="../assets/css/custom.css?v=20261227_2" />
+  <link rel="stylesheet" href="../assets/css/custom.css?v=20261228_1" />
 
   <script type="application/ld+json">
   {
@@ -353,6 +353,31 @@
       </div>
     </section>
 
+    <section id="konut-kredisi" class="py-14 sm:py-16 reveal-on-scroll">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="font-cinzel text-xl sm:text-3xl font-bold text-titanium mb-3">4. Mortgage Calculator</h2>
+        <p class="text-sm text-titanium-muted leading-relaxed mb-6">Based on equal monthly payments. Enter the <strong class="text-titanium">monthly</strong> rate your bank offers. Insurance, valuation and arrangement fees are not included.</p>
+        <form id="krediForm" class="glass-panel rounded-2xl p-5 sm:p-7 border border-slate-700/60 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4"><div><label for="krediTutar" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Loan amount (TL)</label><input type="number" id="krediTutar" min="0" step="1" placeholder="e.g. 2000000" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div><div><label for="krediFaiz" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Monthly interest (%)</label><input type="number" id="krediFaiz" min="0" step="0.01" placeholder="e.g. 2.84" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div><div><label for="krediVade" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Term (months)</label><input type="number" id="krediVade" min="0" step="1" placeholder="120" value="120" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div></div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-champagne to-champagne-dark text-navy-dark font-bold text-sm shadow-xl hover:brightness-105 transition-all font-cinzel tracking-wide">Calculate</button>
+          <div id="krediSonuc" class="hidden grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2" aria-live="polite"><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Monthly payment</span><span id="krediTaksit" class="block font-cinzel text-lg font-bold text-champagne"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Total paid</span><span id="krediToplam" class="block font-cinzel text-lg font-bold text-titanium"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Total interest</span><span id="krediFaizToplam" class="block font-cinzel text-lg font-bold text-titanium"></span></div></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="alim-masrafi" class="py-14 sm:py-16 bg-navy-light/30 border-y border-slate-800/60 reveal-on-scroll">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="font-cinzel text-xl sm:text-3xl font-bold text-titanium mb-3">5. Buying Cost Calculator</h2>
+        <p class="text-sm text-titanium-muted leading-relaxed mb-6">Shows what you pay on top of the sale price. The buyer's statutory share of the title deed fee (2%) is used; the parties may agree otherwise.</p>
+        <form id="masrafForm" class="glass-panel rounded-2xl p-5 sm:p-7 border border-slate-700/60 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4"><div><label for="masrafBedel" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Sale price (TL)</label><input type="number" id="masrafBedel" min="0" step="1" placeholder="e.g. 6000000" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div><div><label for="masrafKomisyon" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Commission rate (%)</label><input type="number" id="masrafKomisyon" min="0" step="0.1" placeholder="2" value="2" required class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div><div><label for="masrafDiger" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">Other costs (TL)</label><input type="number" id="masrafDiger" min="0" step="1" placeholder="DASK, valuation, service fee" class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-slate-700 text-titanium focus:border-champagne focus:outline-none font-sans" /></div></div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-champagne to-champagne-dark text-navy-dark font-bold text-sm shadow-xl hover:brightness-105 transition-all font-cinzel tracking-wide">Calculate</button>
+          <div id="masrafSonuc" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2" aria-live="polite"><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Title deed fee (2%)</span><span id="masrafHarc" class="block font-cinzel text-lg font-bold text-titanium"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Commission incl. VAT</span><span id="masrafKom" class="block font-cinzel text-lg font-bold text-titanium"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Total costs</span><span id="masrafToplam" class="block font-cinzel text-lg font-bold text-champagne"></span></div><div class="bg-navy-dark/60 rounded-xl p-4 text-center border border-slate-700/60"><span class="block text-xs text-titanium-muted mb-1">Price plus costs</span><span id="masrafMaliyet" class="block font-cinzel text-lg font-bold text-titanium"></span></div></div>
+          <p class="text-xs text-titanium-muted leading-relaxed">The upper limit for agency commission is 2% of the sale price + VAT per party. Check the current amount of the other costs with the relevant institution.</p>
+        </form>
+      </div>
+    </section>
+
     <!-- ==========================================================================
          4. GUIDE: E-DEVLET & TAPU APPOINTMENT
          ========================================================================== -->
@@ -482,7 +507,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="../assets/js/calculators.js?v=20260925_1"></script>
-  <script src="../assets/js/main.js?v=20261227_2"></script>
+  <script src="../assets/js/calculators.js?v=20261228_1"></script>
+  <script src="../assets/js/main.js?v=20261228_1"></script>
 </body>
 </html>

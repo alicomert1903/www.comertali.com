@@ -16,10 +16,12 @@ document.addEventListener("DOMContentLoaded", () => {
   initGatekeepingForm();
   initValuationForm();
   initMobileNavigation();
-  initCheckboxValidation();
   initQrWelcomeScenario();
   initPortfolioCMS();
   initFxTicker();
+  initMarketItems();
+  initNewsStrip();
+  initValueFab();
   initVideoGallery();
   initGA4Events(); // GDOS Analytics — must run last (after all elements are bound)
 });
@@ -119,8 +121,8 @@ function initTimelineInteractivity() {
     },
     step2: {
       title: "Adım 2: Stratejik Portföy Seçimi & Ekspertiz Onayı",
-      desc: "Seçilen gayrimenkuller için Sermaye Piyasası Kurulu (SPK) onaylı bağımsız gayrimenkul değerleme raporu alınır. Gerçek değer ile tapu beyan değerinin $400.000+ kuralıyla tam uyumu belgelenir.",
-      badge: "Süre: 3 - 5 Gün | SPK Onaylı Değerleme"
+      desc: "Seçilen gayrimenkuller için Sermaye Piyasası Kurulu (SPK) lisanslı bağımsız bir kuruluştan değerleme raporu alınır. Gerçek değer ile tapu beyan değerinin $400.000+ kuralıyla tam uyumu belgelenir.",
+      badge: "Süre: 3 - 5 Gün | Bağımsız Değerleme Raporu"
     },
     step3: {
       title: "Adım 3: Yasal Süreç, Döviz Alım Belgesi (DAB) & Tapu Transferi",
@@ -168,118 +170,48 @@ function initTimelineInteractivity() {
    5. GATEKEEPING FORM (ELEME FORMU & VIP PROFIL SKORLAMA)
    ========================================================================== */
 function initGatekeepingForm() {
-  const form = document.getElementById("gatekeepingForm") || document.forms["ozel-portfoy"];
-  const scoreBadge = document.getElementById("liveProfileScore");
-  const dropdown1 = document.getElementById("yatirimHedefi");
-  const dropdown2 = document.getElementById("yatirimZamanlamasi");
-  const dropdown3 = document.getElementById("yatirimHacmi");
+  const form = document.getElementById("gatekeepingForm");
+  if (!form) return;
+  const isEn = window.currentLang === "en";
 
-  // Live Score Calculation
-  const updateProfileScore = () => {
-    let score = 50; // Base baseline score
+  // Girişteki "Mülk arıyorum / Mülkümü satmak istiyorum" düğmeleri seçimi hazır getirir.
+  document.querySelectorAll("[data-need]").forEach(el => el.addEventListener("click", () => {
+    const radio = form.querySelector(`input[name="ihtiyac"][value="${el.dataset.need}"]`);
+    if (radio) radio.checked = true;
+  }));
 
-    if (dropdown1 && dropdown1.value) {
-      if (dropdown1.value.includes("Vatandaşlık")) score += 20;
-      else if (dropdown1.value.includes("Ticari") || dropdown1.value.includes("Portföy")) score += 15;
-      else score += 10;
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const fullName = document.getElementById("fullName").value.trim();
+    const phoneNo = document.getElementById("phoneNo").value.trim();
+    if (!fullName || !phoneNo) {
+      showLuxuryToast(isEn ? "Please enter your name and phone number." : "Lütfen adınızı ve telefonunuzu yazın.", "red");
+      return;
     }
 
-    if (dropdown2 && dropdown2.value) {
-      if (dropdown2.value.includes("Hemen")) score += 20;
-      else if (dropdown2.value.includes("1-3 Ay")) score += 15;
-      else score += 5;
-    }
+    const submitBtn = document.getElementById("gatekeepingSubmitBtn");
+    const originalBtnText = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fas fa-spinner fa-spin"></i><span><strong>${isEn ? "Sending..." : "Gönderiliyor..."}</strong></span>`;
 
-    if (dropdown3 && dropdown3.value) {
-      if (dropdown3.value.includes("3.000.000+")) score += 30;
-      else if (dropdown3.value.includes("1.000.000")) score += 20;
-      else if (dropdown3.value.includes("400.000")) score += 15;
-    }
-
-    if (scoreBadge) {
-      scoreBadge.textContent = `%${Math.min(score, 99)} VIP Eşleşme Skoru`;
-      if (score >= 85) {
-        scoreBadge.className = "px-3 py-1 rounded-full text-xs font-semibold bg-[#D4AF37]/20 border border-[#D4AF37] text-[#D4AF37] animate-pulse";
-      } else {
-        scoreBadge.className = "px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 border border-slate-600 text-slate-300";
-      }
-    }
-  };
-
-  [dropdown1, dropdown2, dropdown3].forEach(el => {
-    if (el) el.addEventListener("change", updateProfileScore);
-  });
-
-  if (form) {
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-
-      const fullName = document.getElementById("fullName")?.value?.trim();
-      const contactInfo = document.getElementById("contactInfo")?.value?.trim();
-      const phoneNo = document.getElementById("phoneNo")?.value?.trim();
-
-      if (!fullName || !contactInfo || !phoneNo) {
-        const msg = window.currentLang === "en" ? "Please fill in all mandatory contact fields." :
-                    window.currentLang === "ru" ? "Пожалуйста, заполните все обязательные контактные поля." :
-                    window.currentLang === "zh" ? "请填写所有必填的联系信息栏。" : "Lütfen tüm zorunlu iletişim alanlarını doldurunuz.";
-        showLuxuryToast(msg, "red");
-        return;
-      }
-
-      if (!dropdown1?.value || !dropdown2?.value || !dropdown3?.value) {
-        const msg = window.currentLang === "en" ? "Please select investment goal, timing, and volume." :
-                    window.currentLang === "ru" ? "Пожалуйста, выберите цель инвестирования, сроки и объем." :
-                    window.currentLang === "zh" ? "请选择投资目标、时间安排及投资规模。" : "Lütfen yatırım hedefi, zamanlaması ve hacmi seçimlerini yapınız.";
-        showLuxuryToast(msg, "red");
-        return;
-      }
-
-      const kvkkChecked = document.getElementById("kvkkCheck")?.checked;
-      const ndaChecked = document.getElementById("ndaCheck")?.checked;
-      const cookieChecked = document.getElementById("cookieCheck")?.checked;
-
-      if (!kvkkChecked || !ndaChecked || !cookieChecked) {
-        const msg = window.currentLang === "en" ? "Please check all required legal agreements (KVKK, NDA, Cookies)." :
-                    window.currentLang === "ru" ? "Пожалуйста, отметьте все юридические соглашения (KVKK, NDA, Cookies)." :
-                    window.currentLang === "zh" ? "请勾选所有相关的法律协议确认框（KVKK, NDA, Cookies）。" : "Lütfen tüm yasal onay kutucuklarını (KVKK, NDA, Çerez) işaretleyiniz.";
-        showLuxuryToast(msg, "red");
-        return;
-      }
-
-      // Show loading spinner on button
-      const submitBtn = form.querySelector("button[type='submit']");
-      const originalBtnText = submitBtn.innerHTML;
-      submitBtn.disabled = true;
-      const loadingText = window.currentLang === "en" ? "Analyzing & Processing..." :
-                          window.currentLang === "ru" ? "Анализ и предварительная оценка..." :
-                          window.currentLang === "zh" ? "系统正在分析及初步评估中..." : "Analiz & Ön Değerlendirme Yapılıyor...";
-      submitBtn.innerHTML = `<i class="fas fa-spinner fa-spin mr-2"></i> ${loadingText}`;
-
-      // Netlify Forms. "Alındı" yalnız sunucu kabul ederse gösterilir.
-      const formData = new FormData(form);
-      clearFormError(form);
-
-      fetch("/", {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(formData).toString()
-      }).then(res => {
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        setTimeout(() => {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = originalBtnText;
-          form.reset();
-          updateProfileScore();
-          openSuccessModal(fullName, dropdown1.value, dropdown3.value);
-        }, 1200);
-      }).catch(err => {
-        console.warn("[ComertAli Form] gönderilemedi:", err);
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalBtnText;
-        showFormError(form);
-      });
+    // Netlify Forms. "Alındı" yalnız sunucu kabul ederse gösterilir.
+    clearFormError(form);
+    fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams(new FormData(form)).toString()
+    }).then(res => {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      form.reset();
+      openSuccessModal(fullName);
+    }).catch(err => {
+      console.warn("[ComertAli Form] gönderilemedi:", err);
+      showFormError(form);
+    }).finally(() => {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalBtnText;
     });
-  }
+  });
 }
 
 function openSuccessModal(name, goal, volume) {
@@ -455,33 +387,6 @@ function initMobileNavigation() {
       document.body.style.overflow = "";
     });
   });
-}
-
-function initCheckboxValidation() {
-  const kvkk = document.getElementById("kvkkCheck");
-  const nda = document.getElementById("ndaCheck");
-  const cookie = document.getElementById("cookieCheck");
-  const submitBtn = document.getElementById("gatekeepingSubmitBtn");
-
-  if (!submitBtn) return;
-
-  const validate = () => {
-    const allChecked = kvkk?.checked && nda?.checked && cookie?.checked;
-    submitBtn.disabled = !allChecked;
-    if (allChecked) {
-      submitBtn.classList.remove("opacity-50", "cursor-not-allowed", "grayscale-[30%]");
-      submitBtn.classList.add("hover:scale-[1.02]", "active:scale-[0.98]", "shadow-2xl");
-    } else {
-      submitBtn.classList.add("opacity-50", "cursor-not-allowed", "grayscale-[30%]");
-      submitBtn.classList.remove("hover:scale-[1.02]", "active:scale-[0.98]", "shadow-2xl");
-    }
-  };
-
-  [kvkk, nda, cookie].forEach(el => {
-    if (el) el.addEventListener("change", validate);
-  });
-  
-  validate();
 }
 
 function initQrWelcomeScenario() {
@@ -795,9 +700,11 @@ function initFxTicker() {
   const ticker = document.getElementById("fxTicker");
   if (!ticker) return;
 
+  // Sayfa açık kaldıkça 5 dakikada bir yenilenir; sekme arka plandaysa beklenir.
+  const CITIZENSHIP_USD = 400000;
   const fmt = n => n.toLocaleString("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-  fetch("https://finans.truncgil.com/v4/today.json")
+  const load = () => fetch("https://finans.truncgil.com/v4/today.json", { cache: "no-cache" })
     .then(res => (res.ok ? res.json() : Promise.reject(res.status)))
     .then(data => {
       const usd = data.USD?.Selling;
@@ -808,6 +715,11 @@ function initFxTicker() {
       document.getElementById("fxUsd").textContent = fmt(usd) + " TL";
       document.getElementById("fxEur").textContent = fmt(eur) + " TL";
       document.getElementById("fxGold").textContent = fmt(gold) + " TL";
+      const citizen = document.getElementById("fxCitizen");
+      if (citizen) {
+        const mn = (CITIZENSHIP_USD * usd / 1e6).toLocaleString(window.currentLang === "en" ? "en-US" : "tr-TR", { maximumFractionDigits: 1, minimumFractionDigits: 1 });
+        citizen.textContent = window.currentLang === "en" ? `$400,000 ≈ TRY ${mn}M` : `400.000 $ ≈ ${mn} milyon TL`;
+      }
 
       // Sağlayıcının kendi zaman damgası güvenilir değil (saat dilimi/önbellek kaymaları görüldü);
       // bu yüzden verinin bu cihazda ne zaman çekildiğini, İstanbul saatiyle gösteriyoruz.
@@ -828,8 +740,48 @@ function initFxTicker() {
       ticker.classList.add("flex");
     })
     .catch(() => {
-      // Kur verisine ulaşılamadı — şerit gizli kalır.
+      // Kur verisine ulaşılamadı — şerit gizli kalır ya da son değer durur.
     });
+
+  load();
+  setInterval(() => { if (!document.hidden) load(); }, 5 * 60 * 1000);
+}
+
+/* Giriş şeridindeki aylık emlak verileri: content/market.json */
+function initMarketItems() {
+  const box = document.getElementById("marketItems");
+  if (!box) return;
+  const isEn = window.currentLang === "en";
+  fetch("/content/market.json")
+    .then(res => (res.ok ? res.json() : Promise.reject(res.status)))
+    .then(data => (data.items || []).forEach(it => {
+      const a = document.createElement("a");
+      a.className = "market-item";
+      a.href = isEn ? it.link_en : it.link;
+      a.title = isEn ? it.period_en : it.period;
+      a.append((isEn ? it.label_en : it.label) + " ");
+      const b = document.createElement("strong");
+      b.textContent = isEn ? it.value_en : it.value;
+      a.append(b);
+      if (typeof it.change === "number") {
+        const c = document.createElement("span");
+        const n = Math.abs(it.change).toLocaleString(isEn ? "en-US" : "tr-TR");
+        c.className = it.change < 0 ? "down" : "up";
+        c.textContent = `${it.change < 0 ? "▼" : "▲"} ${isEn ? n + "%" : "%" + n}`;
+        a.append(c);
+      }
+      const p = document.createElement("small");
+      p.textContent = isEn ? it.period_en : it.period;
+      a.append(p);
+      box.append(a);
+    }))
+    .catch(() => {});
+}
+
+/* Yeni makale şeridi: yazı 14 günden eskiyse gizlenir. */
+function initNewsStrip() {
+  const el = document.querySelector("[data-news-date]");
+  if (el && Date.now() - new Date(el.dataset.newsDate).getTime() > 14 * 864e5) el.remove();
 }
 
 /* ==========================================================================
@@ -982,3 +934,13 @@ window.closeYoutubeModal = function() {
 document.addEventListener("keydown", e => {
   if (e.key === "Escape") window.closeYoutubeModal();
 });
+
+/* Soldaki "Evimin değeri?" düğmesi: dar ekranda giriş bölümü geçilince görünür. */
+function initValueFab() {
+  const fab = document.querySelector(".value-fab");
+  const hero = document.getElementById("hero");
+  if (!fab || !hero) return;
+  const update = () => fab.classList.toggle("over-hero", hero.getBoundingClientRect().bottom > window.innerHeight * 0.75);
+  update();
+  window.addEventListener("scroll", update, { passive: true });
+}

@@ -1,0 +1,7 @@
+{
+  "_note": "Giriş şeridindeki emlak verileri. Her ay TÜİK açıklamasından sonra güncellenir. Yalnız resmî kaynaktan doğrulanmış rakam girilir.",
+  "items": [
+    { "label": "Kira artış tavanı", "label_en": "Rent increase cap", "value": "%31,13", "value_en": "31.13%", "period": "Aralık 2026", "period_en": "Dec 2026", "link": "blog/kira-artis-orani-guncel.html", "link_en": "blog/turkey-rent-increase-rate-current.html" },
+    { "label": "Ankara konut satışı", "label_en": "Ankara home sales", "value": "11.517", "value_en": "11,517", "change": -9.9, "period": "Kasım 2026, yıllık", "period_en": "Nov 2026, yearly", "link": "#market-note", "link_en": "#market-note" }
+  ]
+}

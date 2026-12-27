@@ -63,7 +63,7 @@
   </script>
 
   <!-- Custom Design System CSS -->
-  <link rel="stylesheet" href="../assets/css/custom.css?v=20261227_2" />
+  <link rel="stylesheet" href="../assets/css/custom.css?v=20261228_1" />
 
   <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
   <script src="../assets/js/consent.js?v=20261226_1"></script>
@@ -106,12 +106,10 @@
       "addressCountry": "TR"
     },
     "geo": { "@type": "GeoCoordinates", "latitude": 39.8850, "longitude": 32.7350 },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "09:00",
-      "closes": "20:00"
-    },
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:30"}
+    ],
     "areaServed": [
       {"@type": "City", "name": "Ankara"},
       {"@type": "Country", "name": "Turkey"}
@@ -122,7 +120,7 @@
       "Citizenship by Investment Turkey",
       "Ankara Regional Investment Analysis",
       "Real Estate Portfolio Management",
-      "SPK-Licensed Valuation",
+      "Valuation Report Process for Citizenship",
       "Off-Market Real Estate",
       "Urban Transformation Analysis Ankara"
     ],
@@ -144,7 +142,7 @@
     "alternateName": "Ali Comert",
     "name": "Ali Cömert",
     "jobTitle": "Ankara Real Estate Advisor",
-    "description": "A strategist at TrueMax Real Estate who interprets Ankara's real estate market through region-based analytical methods. Expertise in SPK-licensed valuation, ROI modeling and citizenship-by-investment portfolios.",
+    "description": "A strategist at TrueMax Real Estate who interprets Ankara's real estate market through region-based analytical methods. Mansions, homes, villas and land, flat-for-land agreements and citizenship by investment.",
     "image": "https://comertali.com/ali-comert-ankara-stratejist.jpg",
     "url": "https://comertali.com/en/",
     "email": "info@comertali.com",
@@ -158,7 +156,7 @@
       "Rental Yield Analysis",
       "Urban Transformation",
       "Off-Market Real Estate",
-      "SPK-Licensed Valuation"
+      "Valuation Report Process for Citizenship"
     ],
     "sameAs": [
       "https://www.instagram.com/alicomert.realestate",
@@ -177,7 +175,7 @@
       {
         "@type": "Question",
         "name": "What are the core legal criteria for Turkish Citizenship by Investment?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Foreign investors must purchase real estate worth at least $400,000 USD and accept a 3-year non-resale annotation on the title deed. Ali Cömert and the TrueMax Real Estate team manage the SPK-licensed valuation report, Foreign Exchange Purchase Certificate (DAB) transfer and legal application process under attorney supervision." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Foreign investors must purchase real estate worth at least $400,000 USD and accept a 3-year non-resale annotation on the title deed. Ali Cömert and the TrueMax Real Estate team manage the valuation report obtained from an independent SPK-licensed firm, Foreign Exchange Purchase Certificate (DAB) transfer and legal application process under attorney supervision." }
       },
       {
         "@type": "Question",
@@ -219,7 +217,7 @@
     "estimatedCost": { "@type": "MonetaryAmount", "currency": "USD", "value": "400000" },
     "step": [
       { "@type": "HowToStep", "position": 1, "name": "Eligibility Analysis & Target Portfolio Matching", "text": "Based on the investor's budget, citizenship timeline and risk preferences, legally pre-vetted properties eligible for citizenship are shortlisted.", "url": "https://comertali.com/en/#roadmap" },
-      { "@type": "HowToStep", "position": 2, "name": "Strategic Portfolio Selection & Appraisal Approval", "text": "An independent SPK-licensed real estate valuation report is issued. The property's eligibility for the citizenship application is certified.", "url": "https://comertali.com/en/#roadmap" },
+      { "@type": "HowToStep", "position": 2, "name": "Strategic Portfolio Selection & Appraisal Approval", "text": "The valuation report is obtained from an independent SPK-licensed firm. The property's eligibility for the citizenship application is certified.", "url": "https://comertali.com/en/#roadmap" },
       { "@type": "HowToStep", "position": 3, "name": "Legal Process, DAB & Title Deed Transfer", "text": "Foreign Exchange Purchase Certificate (DAB) transfer, title deed registration and the 3-year non-resale annotation are completed under attorney supervision.", "url": "https://comertali.com/en/#roadmap" },
       { "@type": "HowToStep", "position": 4, "name": "Certificate of Conformity & Citizenship Application", "text": "The official citizenship application is filed in a single session for the investor, spouse and children under 18.", "url": "https://comertali.com/en/#roadmap" },
       { "@type": "HowToStep", "position": 5, "name": "Passport Delivery & VIP Asset Management", "text": "Biometric Turkish passports are delivered. Rental/income-guaranteed property management begins.", "url": "https://comertali.com/en/#roadmap" }
@@ -302,6 +300,7 @@
   <!-- ==========================================================================
        FIXED CONTACT RAIL
        ========================================================================== -->
+  <button type="button" class="value-fab" onclick="window.openValuationModal && window.openValuationModal()" aria-label="I want to know what my home is worth"><i class="fas fa-house-chimney"></i><span>What is my<br />home worth?</span></button>
   <div data-floating-bar class="fixed right-1.5 sm:right-5 top-1/2 -translate-y-1/2 z-[60] flex flex-col space-y-2 sm:space-y-2.5 glass-panel p-1.5 sm:p-2.5 rounded-2xl border border-slate-700/80 shadow-[0_15px_40px_rgba(5,8,20,0.95)] scale-90 sm:scale-100 origin-right">
 
     <a href="/en/ali-comert.vcf" data-vcard aria-label="Save to contacts" class="group relative w-10 h-11 sm:w-12 sm:h-14 rounded-xl bg-gradient-to-br from-champagne to-champagne-dark text-navy-dark flex flex-col items-center justify-center hover:scale-110 transition-all duration-300 shadow-lg">
@@ -355,66 +354,40 @@
           <span class="flex items-center"><i class="fas fa-dollar-sign text-champagne mr-1.5"></i>USD <span id="fxUsd" class="text-titanium font-semibold ml-1"></span></span>
           <span class="flex items-center"><i class="fas fa-euro-sign text-champagne mr-1.5"></i>EUR <span id="fxEur" class="text-titanium font-semibold ml-1"></span></span>
           <span class="flex items-center"><i class="fas fa-coins text-champagne mr-1.5"></i>Gold (gr) <span id="fxGold" class="text-titanium font-semibold ml-1"></span></span>
-          <span id="fxUpdated" class="text-slate-500"></span>
+          <span class="flex items-center"><i class="fas fa-passport text-champagne mr-1.5"></i>Citizenship threshold <span id="fxCitizen" class="text-titanium font-semibold ml-1"></span></span>
+          <span id="marketItems" class="contents"></span>
+          <span id="fxUpdated" class="text-slate-400"></span>
         </div>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
 
-        <div class="lg:col-span-7 space-y-6 sm:space-y-8 hero-reveal">
+        <div class="lg:col-span-7 space-y-6 sm:space-y-7 hero-reveal">
 
-          <div class="inline-flex items-center space-x-2.5 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full bg-navy-light/90 border border-champagne/40 text-champagne text-xs sm:text-sm font-semibold shadow-inner">
-            <span class="w-2 h-2 rounded-full bg-champagne animate-ping flex-shrink-0"></span>
-            <span>Ankara Real Estate Market · Regional Analysis · Citizenship Portfolio</span>
-          </div>
+          <!-- HOME_NEWS_START --><a href="blog/turkey-rent-increase-rate-current.html" class="news-strip" data-news-date="2026-12-25T19:00:00+03:00"><i class="pulse-dot"></i><b>NEW</b><time>25 December</time><span>Turkey Rent Increase Rate December 2026: 31.13% (Current Table)</span></a><!-- HOME_NEWS_END -->
 
-          <h1 class="font-cinzel text-[25px] sm:text-5xl lg:text-[48px] xl:text-[60px] font-bold tracking-tight text-titanium leading-[1.15] sm:leading-[1.12]">
-            <span>Analytical Solutions <br /></span>
-            <span class="bg-gradient-to-r from-champagne via-[#F5E19A] to-champagne-dark bg-clip-text text-transparent">for Ankara Investment.</span>
+          <h1 class="font-cinzel text-[30px] sm:text-5xl xl:text-[60px] font-bold tracking-tight text-titanium leading-[1.15] sm:leading-[1.12]">
+            <span>Mansions, Homes <br /></span>
+            <span class="bg-gradient-to-r from-champagne via-[#F5E19A] to-champagne-dark bg-clip-text text-transparent">and Land in Ankara</span>
           </h1>
+          <p class="text-base sm:text-xl text-titanium-muted max-w-xl leading-relaxed">One advisor beside you when you buy, sell or decide what to do with your land.</p>
 
-          <!-- Hızlı yollar -->
-          <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-2.5">
-            <a href="#listings" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-bold transition-colors bg-gradient-to-r from-champagne to-champagne-dark text-navy-dark shadow-xl"><i class="fas fa-tags"></i>My Listings</a>
-            <a href="#video-gallery" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-bold transition-colors bg-gradient-to-r from-champagne to-champagne-dark text-navy-dark shadow-xl"><i class="fas fa-circle-play"></i>My Videos</a>
-            <button type="button" onclick="window.openValuationModal && window.openValuationModal()" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-bold transition-colors border border-champagne/60 text-champagne hover:bg-champagne hover:text-navy-dark"><i class="fas fa-calculator"></i>Value my home</button>
-            <a href="#gatekeeping" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-bold transition-colors border border-champagne/60 text-champagne hover:bg-champagne hover:text-navy-dark"><i class="fas fa-lock-open"></i>Private Portfolio</a>
+          <!-- İki ana yol -->
+          <div class="hero-paths">
+            <a href="#gatekeeping" data-need="Almak" class="hero-path"><b class="hero-ico"><i class="fas fa-magnifying-glass"></i></b><span><strong>I am looking for a property</strong><small>Let me find the right one</small></span></a>
+            <a href="#gatekeeping" data-need="Satmak" class="hero-path"><b class="hero-ico"><i class="fas fa-key"></i></b><span><strong>I want to sell my property</strong><small>Let us talk about its value</small></span></a>
           </div>
 
-          <!-- Rehbere Ekle: ilk ekranda görünür -->
-          <div>
-            <a href="/en/ali-comert.vcf" data-vcard class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full border border-champagne/60 bg-champagne/10 text-champagne text-xs sm:text-sm font-bold hover:bg-champagne hover:text-navy-dark transition-colors">
-              <i class="fas fa-user-plus"></i><span>Save to contacts · +90 532 238 40 39</span>
-            </a>
+          <!-- Rehbere Ekle + Google değerlendirmesi -->
+          <div class="hero-paths">
+            <a href="/en/ali-comert.vcf" data-vcard class="btn-emboss"><i class="fas fa-user-plus"></i><span><strong>Save to Contacts</strong><small>My number on your phone in one tap</small></span></a>
+            <a href="https://g.page/r/CcLhcuhIUl5OEBM/review" target="_blank" rel="noopener" class="btn-google"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span><strong>Have we worked together?</strong><small>Share your experience on Google</small><em aria-hidden="true">★★★★★</em></span></a>
           </div>
 
-          <p class="hidden sm:block text-sm sm:text-xl text-titanium-muted max-w-2xl font-normal leading-relaxed">
-            Every recommendation is shaped by three axes: <strong class="text-titanium font-semibold">rental yield multiplier</strong>, <strong class="text-titanium font-semibold">expected value appreciation</strong> and <strong class="text-titanium font-semibold">urban transformation risk</strong>. We track Ankara's district-level dynamics with field data, so your investment rests on measurable analysis rather than intuition. Backed by <strong class="text-champagne font-semibold">TrueMax Real Estate</strong>, offering off-market portfolio access and citizenship advisory under one roof.
-          </p>
-
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-3.5 sm:space-y-0 sm:space-x-5 pt-2">
-            <button onclick="window.videoPlayer && window.videoPlayer.openModal()" class="group inline-flex items-center justify-start px-5 py-3.5 sm:px-6 sm:py-4 rounded-2xl glass-panel border border-slate-700 hover:border-champagne/60 text-titanium transition-all duration-300">
-              <span class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-champagne/15 border border-champagne/40 flex items-center justify-center mr-3 group-hover:scale-110 group-hover:bg-champagne group-hover:text-navy-dark text-champagne transition-all duration-300 shadow-lg flex-shrink-0">
-                <i class="fas fa-play text-xs sm:text-sm ml-0.5"></i>
-              </span>
-              <span class="text-xs sm:text-sm font-semibold group-hover:text-champagne transition-colors font-cinzel leading-tight tracking-wide">WATCH OUR INTRODUCTION</span>
-            </button>
-          </div>
-
-          <div class="pt-5 border-t border-slate-800/80 grid grid-cols-3 gap-2 sm:gap-4 max-w-lg">
-            <div>
-              <span class="block font-cinzel text-xl sm:text-3xl font-bold text-champagne break-words leading-tight">$150M+</span>
-              <span class="text-[10px] sm:text-xs text-titanium-muted">Advisory Portfolio Volume</span>
-            </div>
-            <div>
-              <span class="block font-cinzel text-xl sm:text-3xl font-bold text-titanium break-words leading-tight">Compliant</span>
-              <span class="text-[10px] sm:text-xs text-titanium-muted">Application Eligibility <span class="text-champagne/70">(SPK + Attorney)</span></span>
-            </div>
-            <div>
-              <span class="block font-cinzel text-xl sm:text-3xl font-bold text-champagne break-words leading-tight">Ankara</span>
-              <span class="text-[10px] sm:text-xs text-titanium-muted">Region-Based Expertise</span>
-            </div>
-          </div>
+          <button onclick="window.videoPlayer && window.videoPlayer.openModal()" class="group inline-flex items-center px-5 py-3 rounded-2xl glass-panel border border-slate-700 hover:border-champagne/60 text-titanium transition-all duration-300">
+            <span class="w-10 h-10 rounded-full bg-champagne/15 border border-champagne/40 flex items-center justify-center mr-3 text-champagne flex-shrink-0"><i class="fas fa-play text-xs ml-0.5"></i></span>
+            <span class="text-xs sm:text-sm font-semibold font-cinzel tracking-wide">WATCH OUR INTRODUCTION</span>
+          </button>
 
         </div>
 
@@ -441,17 +414,7 @@
                 <span class="text-[10px] sm:text-[11px] uppercase tracking-widest text-champagne font-bold block mb-1 font-cinzel drop-shadow-md">Ankara Strategist</span>
                 <h2 class="font-cinzel text-xl sm:text-3xl font-bold text-titanium drop-shadow-lg">ALİ CÖMERT</h2>
                 <p class="text-xs text-titanium-muted mt-1 font-semibold font-sans tracking-wide">Part of TrueMax Real Estate</p>
-                <p class="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 font-sans">Regional Analysis · Portfolio Strategy · Citizenship</p>
-              </div>
-
-              <div class="absolute top-3.5 right-3.5 z-20 glass-panel-gold px-2.5 py-1.5 sm:px-3 sm:py-2 rounded-xl shadow-2xl flex items-center space-x-2 max-w-[170px] sm:max-w-[180px]">
-                <div class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-champagne/20 flex items-center justify-center text-champagne flex-shrink-0 border border-champagne/30">
-                  <i class="fas fa-shield-alt text-[10px] sm:text-xs"></i>
-                </div>
-                <div class="text-[10px] sm:text-[11px] leading-tight">
-                  <span class="font-bold text-titanium block font-cinzel">SPK-Approved Valuation</span>
-                  <span class="text-titanium-muted text-[9px] sm:text-[10px]">Legal Pre-Screening</span>
-                </div>
+                <p class="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 font-sans">Real Estate Trade Licence No: 0607953</p>
               </div>
 
             </div>
@@ -619,43 +582,19 @@
     </div>
   </section>
 
-  <section id="testimonials" class="py-20 sm:py-24 bg-navy relative border-t border-slate-800/80">
-    <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
-
-      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 reveal-on-scroll">
-        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">References & Trust</span>
-        <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight">
-          Google <span class="bg-gradient-to-r from-champagne to-champagne-light bg-clip-text text-transparent">Reviews</span>
-        </h2>
-        <p class="text-xs sm:text-base text-titanium-muted mt-3 sm:mt-4 leading-relaxed font-sans">
-          Reviews are published on Google's own profiles and can be verified there. We only show feedback on this site that you can check yourself.
-        </p>
+  <section id="testimonials" class="py-16 sm:py-24 bg-navy relative border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">Google reviews</span>
+        <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight">What clients say</h2>
+        <p class="text-sm sm:text-base text-titanium-muted mt-4">All reviews are on my Google profile. Only genuine reviews are shown here, in their original Turkish.</p>
       </div>
-
-      <!-- Google Reviews: transparent links to real profiles -->
-      <div class="mt-10 sm:mt-14 glass-panel-gold rounded-3xl p-6 sm:p-8 border border-champagne/40 reveal-on-scroll">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-
-          <div class="flex items-center gap-4 sm:gap-5">
-            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-navy-dark border border-slate-700 flex items-center justify-center flex-shrink-0"><i class="fab fa-google text-champagne text-xl sm:text-2xl"></i></div>
-            <div>
-              <p class="text-xs sm:text-sm text-titanium font-semibold">TrueMax Real Estate — Office Google Profile</p>
-              <a href="https://www.google.com/maps/search/?api=1&query=TrueMax+Real+Estate&query_place_id=ChIJ62iLpkU50xQRszFiWhzIq1c" target="_blank" rel="noopener" class="text-[11px] sm:text-xs text-champagne hover:underline inline-flex items-center mt-1">Read all reviews on Google <i class="fas fa-arrow-up-right-from-square ml-1.5 text-[9px]"></i></a>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-4 sm:gap-5 md:border-l md:border-champagne/20 md:pl-6 lg:pl-8">
-            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-navy-dark border border-slate-700 flex items-center justify-center flex-shrink-0"><i class="fas fa-comment-dots text-champagne text-xl sm:text-2xl"></i></div>
-            <div>
-              <p class="text-xs sm:text-sm text-titanium font-semibold">Ali Cömert Advisory — Personal Google Profile</p>
-              <p class="text-[11px] sm:text-xs text-titanium-muted mt-0.5 mb-1.5">Read client reviews on Google, and if we have worked together, add your own.</p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Ali+Comert+Danismanlik&query_place_id=ChIJT2XGNcY50xQRwuFy6EhSXk4" target="_blank" rel="noopener" class="text-[11px] sm:text-xs text-champagne hover:underline inline-flex items-center">Read or write reviews <i class="fas fa-arrow-up-right-from-square ml-1.5 text-[9px]"></i></a>
-            </div>
-          </div>
-
-        </div>
+      <!-- HOME_REVIEWS_START --><div class="review-grid reveal-on-scroll"><figure class="review-card"><div class="review-stars" role="img" aria-label="5/5">★★★★★</div><blockquote lang="tr">Yenimahalle'deki dairemizin kiraya verilmesi için Ali Bey ile çalıştık ve tüm süreçten çok memnun kaldık. … Sözleşme aşamasında her maddeyi açık ve anlaşılır bir şekilde anlattı, hiçbir konuda aklımızda soru işareti bırakmadı. … Mülkünü güvenilir ellere emanet etmek isteyen herkese Ali Bey'i içtenlikle öneririz.</blockquote><figcaption><strong>Yakup</strong><span>Yenimahalle, letting · Google</span></figcaption></figure><figure class="review-card"><div class="review-stars" role="img" aria-label="5/5">★★★★★</div><blockquote lang="tr">İşini sevgiyle yapan bir arkadaşımız Ali bey. Kendini donananımlı ve bu kadar güzel yetiştirdiği için tebrik ederiz . Altarnatifler üreten gayrimenkul danışmanı Ali bey. Eliniz boş dönmezsiniz . İş bitiriici çözümleri ile memnun kaldık. Teşekkürler.</blockquote><figcaption><strong>Ayşe Hümeyra Yılmaz</strong><span>Advisory · Google</span></figcaption></figure></div><!-- HOME_REVIEWS_END -->
+      <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
+        <a href="https://www.google.com/maps/search/?api=1&query=Ali+Comert+Danismanlik&query_place_id=ChIJT2XGNcY50xQRwuFy6EhSXk4" target="_blank" rel="noopener" class="btn-google btn-google-sm"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span><strong>Read all reviews on Google</strong></span></a>
+        <a href="https://g.page/r/CcLhcuhIUl5OEBM/review" target="_blank" rel="noopener" class="text-champagne font-bold text-sm hover:underline">Write a review <i class="fas fa-arrow-right ml-1 text-xs"></i></a>
       </div>
-
+      <p class="text-center mt-8 pt-5 border-t border-slate-800/60 text-xs"><a href="https://www.google.com/maps/search/?api=1&query=TrueMax+Real+Estate&query_place_id=ChIJ62iLpkU50xQRszFiWhzIq1c" target="_blank" rel="noopener" class="text-titanium-muted hover:text-champagne">Google profile of the TrueMax office <i class="fas fa-arrow-up-right-from-square ml-1 text-[9px]"></i></a></p>
     </div>
   </section>
 
@@ -754,7 +693,7 @@
               <span class="text-[11px] sm:text-xs font-semibold px-2.5 py-0.5 rounded bg-slate-800 text-titanium-muted">3-5 Days</span>
             </div>
             <h3 class="font-cinzel text-base sm:text-lg font-bold text-titanium mt-1">Strategic Portfolio Selection & Appraisal Approval</h3>
-            <p class="text-xs text-titanium-muted mt-1">Issuance of an independent SPK-licensed real estate valuation report.</p>
+            <p class="text-xs text-titanium-muted mt-1">Valuation report obtained from an independent SPK-licensed firm.</p>
           </div>
 
           <div class="timeline-item border border-slate-700/50 bg-navy-dark/60 p-4 sm:p-5 rounded-2xl cursor-pointer relative transition-all duration-300 hover:border-champagne/60" data-step="step3">
@@ -978,7 +917,7 @@
             <span data-field="badge" class="text-[10px] sm:text-[11px] font-bold tracking-widest uppercase text-champagne mb-2 font-cinzel">All of Turkey · Citizenship</span>
             <h3 data-field="title" class="font-cinzel text-2xl sm:text-3xl font-bold text-titanium">Citizenship Portfolio</h3>
             <p data-field="description" class="text-xs text-titanium-muted mt-2.5 sm:mt-3 font-sans max-w-[250px] leading-relaxed">
-              Assets priced above $400,000, fully compliant with Turkish citizenship requirements, backed by SPK-licensed appraisal and legal counsel — application security through legal pre-screening.
+              Assets priced above $400,000, fully compliant with Turkish citizenship requirements, with a valuation report from an SPK-licensed firm and legal counsel — application security through legal pre-screening.
             </p>
           </div>
           <div class="relative z-10 p-5 sm:p-6 pt-0">
@@ -990,26 +929,9 @@
 
       </div>
 
-      <div class="mt-14 sm:mt-16 reveal-on-scroll">
-        <div class="glass-panel-gold rounded-3xl p-6 sm:p-10 border border-champagne/40 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
-          <div class="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6 text-center md:text-left">
-            <img loading="lazy" decoding="async" src="../truemax_logo.png" onerror="this.onerror=null; this.src='../logo.png';" alt="TrueMax Real Estate Logo" class="h-12 sm:h-16 w-auto object-contain drop-shadow-md flex-shrink-0" />
-            <div>
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-champagne block font-cinzel">TrueMax Real Estate Portfolio</span>
-              <h3 class="font-cinzel text-lg sm:text-2xl font-bold text-titanium mt-1">
-                Browse our open-market listings via the TrueMax portfolio.
-              </h3>
-              <p class="text-xs text-titanium-muted mt-1 font-sans">
-                Direct access to our publicly listed residential, commercial and land portfolio, backed by TrueMax Real Estate.
-              </p>
-            </div>
-          </div>
-          <div class="flex-shrink-0 w-full md:w-auto">
-            <a href="https://truemaxgayrimenkul.com/portfoyler/" target="_blank" rel="noopener" class="w-full md:w-auto px-8 py-3.5 sm:py-4 rounded-2xl bg-navy-dark border border-champagne text-champagne hover:bg-champagne hover:text-navy-dark font-bold text-xs sm:text-sm transition-all duration-300 flex items-center justify-center shadow-xl font-cinzel tracking-wider">
-              <span>Browse Open Portfolio</span><i class="fas fa-external-link-alt ml-3 text-[11px] sm:text-xs"></i>
-            </a>
-          </div>
-        </div>
+      <div class="mt-12 reveal-on-scroll">
+        <h3 class="font-cinzel text-lg sm:text-2xl font-bold text-titanium text-center mb-5">My open listings</h3>
+        <div class="portfolio-links"><a href="#listings" class="portfolio-link"><i class="fas fa-house"></i><span>Listings on this site</span><i class="fas fa-arrow-right"></i></a><a href="https://ofisim.sahibinden.com/ilanlarim?storeUserId=105231825" target="_blank" rel="noopener" class="portfolio-link"><i class="fas fa-tags"></i><span>My sahibinden.com listings</span><i class="fas fa-arrow-right"></i></a><a href="https://truemaxgayrimenkul.com/portfoyler/?danismanId=36926eb9-ff7b-4d20-bf77-3541844b7a3c" target="_blank" rel="noopener" class="portfolio-link"><i class="fas fa-building"></i><span>My TrueMax listings</span><i class="fas fa-arrow-right"></i></a></div>
       </div>
 
     </div>
@@ -1043,146 +965,30 @@
   <!-- ==========================================================================
        TIER 4: PRIVATE PORTFOLIO APPLICATION FORM (NETLIFY FORMS)
        ========================================================================== -->
-  <section id="gatekeeping" class="py-20 sm:py-24 relative overflow-hidden bg-navy-light/40 border-y border-slate-800/80">
-    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[45rem] h-[45rem] bg-champagne/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
-
-    <div class="max-w-5xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
-
-      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-14 reveal-on-scroll">
-        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">Portfolio Access & Advisory Request</span>
-        <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight">Private Portfolio Application Form</h2>
-        <p class="text-xs sm:text-base text-titanium-muted mt-3 sm:mt-4 leading-relaxed font-sans">
-          Before accessing the portfolio, share your investment goal and timeline. This information is used to prepare properties matched to the right region and segment.
-        </p>
-      </div>
-
+  <section id="gatekeeping" class="py-16 sm:py-24 relative overflow-hidden bg-navy-light/40 border-y border-slate-800/80">
+    <div class="max-w-4xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
       <div class="glass-panel-gold rounded-3xl p-6 sm:p-12 border border-champagne/30 shadow-2xl relative reveal-on-scroll">
+        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">Contact</span>
+        <h2 class="font-cinzel text-2xl sm:text-4xl font-bold text-titanium tracking-tight leading-tight">Tell me what you need and I will prepare the right options</h2>
+        <p class="text-sm sm:text-base text-titanium-muted mt-3 mb-8 leading-relaxed">Your name and phone number are enough. The other fields help me come prepared.</p>
 
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 sm:pb-8 mb-6 sm:mb-8 border-b border-slate-700/60 gap-3">
-          <div>
-            <h3 class="font-cinzel text-lg sm:text-2xl font-bold text-titanium">Qualified Advisory & Access Request</h3>
-            <p class="text-xs text-titanium-muted mt-1 font-sans">A private portfolio file will be prepared and sent under Ali CÖMERT's personal guidance.</p>
-          </div>
-          <div class="flex items-center space-x-3 self-start sm:self-auto">
-            <span class="text-xs text-titanium-muted font-sans">Live Eligibility:</span>
-            <span id="liveProfileScore" class="px-3 py-1 rounded-full text-[11px] sm:text-xs font-bold bg-[#D4AF37]/20 border border-[#D4AF37] text-[#D4AF37] font-cinzel tracking-wide">
-              50% VIP Match Score
-            </span>
-          </div>
-        </div>
-
-        <form id="gatekeepingForm" name="ozel-portfoy" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="space-y-6 sm:space-y-8 font-sans">
+        <form id="gatekeepingForm" name="ozel-portfoy" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="space-y-6 font-sans">
           <input type="hidden" name="form-name" value="ozel-portfoy" />
-          <p class="hidden"><label>Leave this field empty: <input name="bot-field" /></label></p>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
-            <div>
-              <label for="fullName" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">
-                <span>Full Name</span> <span class="text-champagne">*</span>
-              </label>
-              <div class="relative">
-                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400"><i class="fas fa-user text-xs"></i></span>
-                <input type="text" id="fullName" name="isim_soyad" required placeholder="e.g. John Smith" class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl pl-10 pr-4 py-3 sm:py-3.5 text-xs sm:text-sm focus:border-champagne transition-all" />
-              </div>
-            </div>
-
-            <div>
-              <label for="contactInfo" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">
-                <span>Business Email</span> <span class="text-champagne">*</span>
-              </label>
-              <div class="relative">
-                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400"><i class="fas fa-envelope text-xs"></i></span>
-                <input type="email" id="contactInfo" name="kurumsal_eposta" required placeholder="john@yourcompany.com" class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl pl-10 pr-4 py-3 sm:py-3.5 text-xs sm:text-sm focus:border-champagne transition-all" />
-              </div>
-            </div>
-
-            <div>
-              <label for="phoneNo" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">
-                <span>Phone / WhatsApp</span> <span class="text-champagne">*</span>
-              </label>
-              <div class="relative">
-                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400"><i class="fas fa-phone text-xs"></i></span>
-                <input type="tel" id="phoneNo" name="telefon" required placeholder="+1 555 000 0000" class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl pl-10 pr-4 py-3 sm:py-3.5 text-xs sm:text-sm focus:border-champagne transition-all" />
-              </div>
-            </div>
+          <p class="hidden"><label>Leave this empty: <input name="bot-field" /></label></p>
+          <fieldset><legend class="block text-sm font-semibold text-titanium mb-3">What would you like to do? <span class="text-champagne">*</span></legend><div class="need-chips"><label class="need-chip"><input type="radio" name="ihtiyac" value="Almak" required checked /><span>Buy</span></label><label class="need-chip"><input type="radio" name="ihtiyac" value="Satmak" required /><span>Sell</span></label><label class="need-chip"><input type="radio" name="ihtiyac" value="Kiralamak" required /><span>Rent</span></label><label class="need-chip"><input type="radio" name="ihtiyac" value="Arsamı değerlendirmek" required /><span>Develop my land</span></label><label class="need-chip"><input type="radio" name="ihtiyac" value="Vatandaşlık" required /><span>Citizenship</span></label></div></fieldset>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div><label for="fullName" class="block text-sm font-semibold text-titanium mb-2">Full name <span class="text-champagne">*</span></label><input type="text" id="fullName" name="isim_soyad" required placeholder="John Smith" autocomplete="name" class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl px-4 py-3 text-sm focus:border-champagne transition-all" /></div>
+            <div><label for="phoneNo" class="block text-sm font-semibold text-titanium mb-2">Phone / WhatsApp <span class="text-champagne">*</span></label><input type="tel" id="phoneNo" name="telefon" required placeholder="+44 ..." autocomplete="tel" class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl px-4 py-3 text-sm focus:border-champagne transition-all" /></div>
+            <div><label for="formArea" class="block text-sm font-semibold text-titanium mb-2">Area <span class="text-slate-400 font-normal">(optional)</span></label><input type="text" id="formArea" name="bolge" placeholder="e.g. Çayyolu, İncek, Gölbaşı"  class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl px-4 py-3 text-sm focus:border-champagne transition-all" /></div>
+            <div><label for="formBudget" class="block text-sm font-semibold text-titanium mb-2">Approximate budget or value <span class="text-slate-400 font-normal">(optional)</span></label><input type="text" id="formBudget" name="butce" placeholder="e.g. USD 500,000"  class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl px-4 py-3 text-sm focus:border-champagne transition-all" /></div>
           </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 pt-1 sm:pt-2">
-            <div>
-              <label for="yatirimHedefi" class="block text-xs font-bold text-champagne uppercase tracking-wider mb-2 flex items-center justify-between font-cinzel">
-                <span>a) Your Investment Goal</span><i class="fas fa-bullseye text-[10px]"></i>
-              </label>
-              <select id="yatirimHedefi" name="yatirim_hedefi" required class="select-luxury w-full bg-navy-dark border border-champagne/40 text-titanium rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm focus:border-champagne transition-all">
-                <option value="" disabled selected>Please select your goal...</option>
-                <option value="Vatandaşlık Edinimi (Citizenship by Investment)">Citizenship by Investment</option>
-                <option value="Ticari Getiri / ROI Odaklı">Commercial Return / ROI-Focused</option>
-                <option value="Lüks İkamet & Prestij">Luxury Residence & Prestige</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="yatirimZamanlamasi" class="block text-xs font-bold text-champagne uppercase tracking-wider mb-2 flex items-center justify-between font-cinzel">
-                <span>b) Investment Timeline</span><i class="fas fa-calendar-alt text-[10px]"></i>
-              </label>
-              <select id="yatirimZamanlamasi" name="yatirim_zamanlamasi" required class="select-luxury w-full bg-navy-dark border border-champagne/40 text-titanium rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm focus:border-champagne transition-all">
-                <option value="" disabled selected>Please select a timeline...</option>
-                <option value="Hemen Aksiyon (0-30 Gün İçinde)">Immediate (within 0-30 days)</option>
-                <option value="1 - 3 Ay İçerisinde">Within 1 - 3 months</option>
-                <option value="Sadece Piyasa Araştırması & Değerlendirme">Market research & evaluation only</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="yatirimHacmi" class="block text-xs font-bold text-champagne uppercase tracking-wider mb-2 flex items-center justify-between font-cinzel">
-                <span>c) Expected Investment Volume</span><i class="fas fa-coins text-[10px]"></i>
-              </label>
-              <select id="yatirimHacmi" name="yatirim_hacmi" required class="select-luxury w-full bg-navy-dark border border-champagne/40 text-titanium rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm focus:border-champagne transition-all">
-                <option value="" disabled selected>Please select a range...</option>
-                <option value="$400.000 - $1.000.000 (Vatandaşlık Alt Sınırı & Üzeri)">$400,000 - $1,000,000 (Citizenship threshold)</option>
-                <option value="$1.000.000 - $3.000.000 (Üst Düzey Portföy)">$1,000,000 - $3,000,000 (Upper-tier portfolio)</option>
-                <option value="$3.000.000+ (Kurumsal & Trofe Varlıklar)">$3,000,000+ (Institutional & trophy assets)</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="pt-1 sm:pt-2">
-            <label for="ozelNot" class="block text-xs font-bold text-titanium uppercase tracking-wider mb-2 font-cinzel">
-              Special Notes or Requested Location (Optional)
-            </label>
-            <textarea id="ozelNot" name="ozel_notlar" rows="2" placeholder="e.g. Looking for a sea-view mansion in Ankara, or a property in Turkey suited to citizenship criteria..." class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl p-3.5 sm:p-4 text-xs sm:text-sm focus:border-champagne transition-all"></textarea>
-          </div>
-
-          <div class="space-y-3 pt-5 sm:pt-6 pb-2 border-t border-slate-800/80">
-            <div class="flex items-start space-x-3">
-              <input type="checkbox" id="kvkkCheck" name="kvkk_onay" required class="mt-1 w-4 h-4 rounded bg-navy-dark border-slate-700 text-champagne focus:ring-champagne cursor-pointer flex-shrink-0" />
-              <label for="kvkkCheck" class="text-xs text-titanium-muted leading-relaxed select-none">
-                <button type="button" onclick="window.openLegalModal('KVKK Aydınlatma Metni', null)" class="text-champagne font-bold hover:underline inline focus:outline-none">the Data Protection Notice (KVKK)</button> and confirm my consent. <span class="text-champagne font-bold">*</span>
-              </label>
-            </div>
-            <div class="flex items-start space-x-3">
-              <input type="checkbox" id="ndaCheck" name="nda_onay" required class="mt-1 w-4 h-4 rounded bg-navy-dark border-slate-700 text-champagne focus:ring-champagne cursor-pointer flex-shrink-0" />
-              <label for="ndaCheck" class="text-xs text-titanium-muted leading-relaxed select-none">
-                I accept the terms of the <button type="button" onclick="window.openLegalModal('Gizlilik Sözleşmesi (NDA)', null)" class="text-champagne font-bold hover:underline inline focus:outline-none">Non-Disclosure Agreement (NDA)</button>. <span class="text-champagne font-bold">*</span>
-              </label>
-            </div>
-            <div class="flex items-start space-x-3">
-              <input type="checkbox" id="cookieCheck" name="cerez_onay" required class="mt-1 w-4 h-4 rounded bg-navy-dark border-slate-700 text-champagne focus:ring-champagne cursor-pointer flex-shrink-0" />
-              <label for="cookieCheck" class="text-xs text-titanium-muted leading-relaxed select-none">
-                I have read the <button type="button" onclick="window.openLegalModal('Çerez Politikası', null)" class="text-champagne font-bold hover:underline inline focus:outline-none">Cookie Policy</button>. <span class="text-champagne font-bold">*</span>
-              </label>
-            </div>
-          </div>
-
-          <div class="pt-3 sm:pt-4 flex justify-end">
-            <button type="submit" id="gatekeepingSubmitBtn" disabled class="w-full sm:w-auto px-8 sm:px-10 py-3.5 sm:py-4 rounded-2xl bg-gradient-to-r from-champagne via-[#E6CA65] to-champagne-dark text-navy-dark font-bold text-sm sm:text-base transition-all duration-300 flex items-center justify-center font-cinzel tracking-wider opacity-50 cursor-not-allowed grayscale-[30%]">
-              <span>Request My Private Portfolio File & Appointment</span><i class="fas fa-lock text-sm ml-3"></i>
-            </button>
-          </div>
-
+          <div><label for="contactInfo" class="block text-sm font-semibold text-titanium mb-2">Email <span class="text-slate-400 font-normal">(optional)</span></label><input type="email" id="contactInfo" name="eposta" placeholder="you@example.com" autocomplete="email" class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl px-4 py-3 text-sm focus:border-champagne transition-all" /></div>
+          <div><label for="ozelNot" class="block text-sm font-semibold text-titanium mb-2">Your note <span class="text-slate-400 font-normal">(optional)</span></label><textarea id="ozelNot" name="ozel_notlar" rows="3" placeholder="Number of rooms, plot size, your timing..." class="w-full bg-navy-dark/90 border border-slate-700 text-titanium rounded-xl px-4 py-3 text-sm focus:border-champagne transition-all"></textarea></div>
+          <div class="flex items-start space-x-3"><input type="checkbox" id="kvkkCheck" name="kvkk_onay" required class="mt-1 w-4 h-4 flex-shrink-0 cursor-pointer" /><label for="kvkkCheck" class="text-sm text-titanium-muted leading-relaxed">I have read and accept the <button type="button" onclick="window.openLegalModal('KVKK Aydınlatma Metni', null)" class="text-champagne font-bold hover:underline">Data Protection Notice (KVKK)</button>. <span class="text-champagne">*</span></label></div>
+          <button type="submit" id="gatekeepingSubmitBtn" class="btn-emboss btn-emboss-center w-full sm:w-auto"><span><strong>Send and I will call you</strong></span></button>
+          <p class="text-xs text-titanium-muted">Our conversations stay confidential. <button type="button" onclick="window.openLegalModal('Gizlilik Sözleşmesi (NDA)', null)" class="text-champagne hover:underline">Confidentiality terms</button></p>
         </form>
-
       </div>
-
     </div>
   </section>
 
@@ -1190,85 +996,24 @@
        TIER 5: WHY US, FAQ & FOOTER
        ========================================================================== -->
   <section id="why-us" class="py-20 sm:py-24 relative overflow-hidden bg-navy">
-    <div class="max-w-5xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8 text-center reveal-on-scroll">
-      <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-navy-light border border-champagne/40 text-champagne text-xs font-semibold mb-6 font-cinzel tracking-wider">
-        <i class="fas fa-chart-line"></i><span>Ankara Market · Regional Analysis · Investment Strategy</span>
-      </div>
-
-      <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight mb-6 sm:mb-8">
-        Why <span class="bg-gradient-to-r from-champagne to-champagne-light bg-clip-text text-transparent">Ali CÖMERT?</span>
-      </h2>
-
-      <div class="flex flex-wrap items-center justify-center gap-3 mb-8 sm:mb-10">
-        <span class="inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full bg-navy-light/80 border border-slate-700 text-titanium-muted text-[11px] font-semibold font-sans"><i class="fas fa-certificate text-champagne text-[10px]"></i><span>SPK-Licensed Valuation</span></span>
-        <span class="inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full bg-navy-light/80 border border-slate-700 text-titanium-muted text-[11px] font-semibold font-sans"><i class="fas fa-user-tie text-champagne text-[10px]"></i><span>Attorney-Supervised Process</span></span>
-        <span class="inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full bg-navy-light/80 border border-slate-700 text-titanium-muted text-[11px] font-semibold font-sans"><i class="fas fa-file-contract text-champagne text-[10px]"></i><span>Corporate NDA Privacy</span></span>
-        <span class="inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full bg-navy-light/80 border border-slate-700 text-titanium-muted text-[11px] font-semibold font-sans"><i class="fas fa-lock text-champagne text-[10px]"></i><span>KVKK Compliant</span></span>
-        <span class="inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full bg-navy-light/80 border border-slate-700 text-titanium-muted text-[11px] font-semibold font-sans"><i class="fas fa-building text-champagne text-[10px]"></i><span>Backed by TrueMax</span></span>
-      </div>
-
-      <p class="text-sm sm:text-2xl text-titanium-muted font-normal leading-relaxed max-w-4xl mx-auto font-sans">
-        Before recommending a property, we answer three questions: <strong class="text-titanium font-semibold">Which direction is rental demand heading in this area?</strong> <strong class="text-titanium font-semibold">How many times inflation is the value appreciation?</strong> <strong class="text-titanium font-semibold">Does urban transformation risk justify this price?</strong> No offer reaches the table without answering all three.
-      </p>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mt-12 sm:mt-16 pt-10 sm:pt-12 border-t border-slate-800/80 text-left">
-        <div class="glass-panel p-6 rounded-2xl border border-slate-700/50 hover:border-champagne/40 transition-colors">
-          <div class="w-12 h-12 rounded-xl bg-champagne/15 text-champagne flex items-center justify-center text-xl mb-4"><i class="fas fa-chart-bar"></i></div>
-          <h3 class="font-cinzel text-base sm:text-lg font-bold text-titanium mb-2">Region-Based Market Analysis</h3>
-          <p class="text-xs text-titanium-muted leading-relaxed font-sans">Every offer is assessed on gross rental multiplier, CPI-deflated value appreciation and average vacancy period. These dynamics, which vary district by district in Ankara, form the foundation of the investment decision.</p>
-        </div>
-        <div class="glass-panel p-6 rounded-2xl border border-slate-700/50 hover:border-champagne/40 transition-colors">
-          <div class="w-12 h-12 rounded-xl bg-champagne/15 text-champagne flex items-center justify-center text-xl mb-4"><i class="fas fa-shield-alt"></i></div>
-          <h3 class="font-cinzel text-base sm:text-lg font-bold text-titanium mb-2">SPK-Approved Appraisal & Legal Assurance</h3>
-          <p class="text-xs text-titanium-muted leading-relaxed font-sans">The most critical risk in foreign investment is valuation mismatch. SPK-licensed appraisal reports, Foreign Exchange Purchase Certificates and title registration are completed under attorney supervision, minimizing process risk through legal pre-screening.</p>
-        </div>
-        <div class="glass-panel p-6 rounded-2xl border border-slate-700/50 hover:border-champagne/40 transition-colors">
-          <div class="w-12 h-12 rounded-xl bg-champagne/15 text-champagne flex items-center justify-center text-xl mb-4"><i class="fas fa-layer-group"></i></div>
-          <h3 class="font-cinzel text-base sm:text-lg font-bold text-titanium mb-2">Off-Market Portfolio Access</h3>
-          <p class="text-xs text-titanium-muted leading-relaxed font-sans">First-hand access to properties not publicly listed, through the TrueMax Real Estate network. While the open market sees multi-offer competition, these portfolios are negotiated as a sole buyer.</p>
-        </div>
-      </div>
+    <div class="max-w-6xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8 text-center reveal-on-scroll">
+      <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight mb-5">Why <span class="bg-gradient-to-r from-champagne to-champagne-light bg-clip-text text-transparent">Ali Cömert?</span></h2>
+      <p class="text-sm sm:text-xl text-titanium-muted leading-relaxed max-w-3xl mx-auto">Property is a big decision. Have someone beside you who follows it through and speaks plainly.</p>
+      <div class="flex flex-wrap items-center justify-center gap-3 mt-7"><span class="px-4 py-2 rounded-full bg-navy-light/80 border border-champagne/30 text-titanium text-xs sm:text-sm font-semibold">Agency licence no: 0607953</span><span class="px-4 py-2 rounded-full bg-navy-light/80 border border-champagne/30 text-titanium text-xs sm:text-sm font-semibold">Google rating: 5.0</span><span class="px-4 py-2 rounded-full bg-navy-light/80 border border-champagne/30 text-titanium text-xs sm:text-sm font-semibold">TrueMax Real Estate</span></div>
+      <div class="why-grid"><div class="why-card"><i class="fas fa-user-check"></i><h3 class="font-cinzel text-lg font-bold text-titanium mb-2">One point of contact</h3><p class="text-sm text-titanium-muted leading-relaxed">I am with you from the first call to the title deed. You never have to explain yourself twice.</p></div><div class="why-card"><i class="fas fa-scale-balanced"></i><h3 class="font-cinzel text-lg font-bold text-titanium mb-2">Facts first</h3><p class="text-sm text-titanium-muted leading-relaxed">I tell you the weak points of a property as well as the strong ones. You decide with open eyes.</p></div><div class="why-card"><i class="fas fa-compass-drafting"></i><h3 class="font-cinzel text-lg font-bold text-titanium mb-2">From land to keys</h3><p class="text-sm text-titanium-muted leading-relaxed">Land sale, flat-for-land deals and construction are discussed at one table, so you can choose the right route.</p></div><div class="why-card"><i class="fas fa-layer-group"></i><h3 class="font-cinzel text-lg font-bold text-titanium mb-2">Off-market portfolio</h3><p class="text-sm text-titanium-muted leading-relaxed">Through the TrueMax network you also reach properties that are not advertised.</p></div><div class="why-card"><i class="fas fa-user-shield"></i><h3 class="font-cinzel text-lg font-bold text-titanium mb-2">Discretion</h3><p class="text-sm text-titanium-muted leading-relaxed">If you prefer, your sale can be handled without a public listing, only with suitable buyers.</p></div></div>
     </div>
   </section>
 
   <!-- ==========================================================================
        USEFUL LINKS & TOOLS
        ========================================================================== -->
-  <section id="useful-links" class="py-20 sm:py-24 bg-navy relative overflow-hidden">
+  <section id="useful-links" class="py-16 sm:py-20 bg-navy relative overflow-hidden">
     <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
-
-      <div class="text-center max-w-3xl mx-auto mb-14 sm:mb-16 reveal-on-scroll">
-        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">Resources</span>
-        <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight">Useful Links & Tools</h2>
-        <p class="text-xs sm:text-base text-titanium-muted mt-3 sm:mt-4 leading-relaxed font-sans">
-          Reach our open-market listings directly, and calculate title deed fees, capital gains tax and shared title-deed splits in seconds.
-        </p>
+      <div class="text-center max-w-3xl mx-auto mb-10 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">Toolbox</span>
+        <h2 class="font-cinzel text-2xl sm:text-4xl font-bold text-titanium tracking-tight">Calculate, look up, check</h2>
       </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal-on-scroll">
-
-        <a href="https://ofisim.sahibinden.com/ilanlarim?storeUserId=105231825" target="_blank" rel="noopener" class="glass-panel rounded-3xl p-6 sm:p-8 border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="w-14 h-14 rounded-2xl bg-[#ffe800] text-navy-dark flex items-center justify-center font-cinzel font-black text-2xl mb-5 shadow-xl group-hover:scale-110 transition-transform duration-300">S</div>
-          <h3 class="font-cinzel text-lg font-bold text-titanium mb-2">My sahibinden.com Listings</h3>
-          <p class="text-xs text-titanium-muted leading-relaxed font-sans flex-grow">Browse all of my open-market listings via my sahibinden.com storefront profile.</p>
-          <span class="mt-5 inline-flex items-center text-xs font-bold text-champagne group-hover:underline">View Listings <i class="fas fa-arrow-right ml-2 text-[10px]"></i></span>
-        </a>
-
-        <a href="https://truemaxgayrimenkul.com/portfoyler/?danismanId=36926eb9-ff7b-4d20-bf77-3541844b7a3c" target="_blank" rel="noopener" class="glass-panel rounded-3xl p-6 sm:p-8 border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <img loading="lazy" decoding="async" src="../truemax_logo.png" onerror="this.onerror=null; this.src='../logo.png';" alt="TrueMax Real Estate" class="w-14 h-14 rounded-2xl object-contain bg-navy-dark p-2 mb-5 shadow-xl group-hover:scale-110 transition-transform duration-300" />
-          <h3 class="font-cinzel text-lg font-bold text-titanium mb-2">My TrueMax Private Portfolio</h3>
-          <p class="text-xs text-titanium-muted leading-relaxed font-sans flex-grow">Browse my personal advisory portfolio within TrueMax Real Estate directly.</p>
-          <span class="mt-5 inline-flex items-center text-xs font-bold text-champagne group-hover:underline">View Portfolio <i class="fas fa-arrow-right ml-2 text-[10px]"></i></span>
-        </a>
-
-        <a href="araclar.html" class="glass-panel-gold rounded-3xl p-6 sm:p-8 border border-champagne/50 hover:border-champagne transition-all duration-300 flex flex-col group">
-          <div class="w-14 h-14 rounded-2xl bg-champagne/15 border border-champagne text-champagne flex items-center justify-center text-2xl mb-5 shadow-xl group-hover:scale-110 transition-transform duration-300"><i class="fas fa-calculator"></i></div>
-          <h3 class="font-cinzel text-lg font-bold text-titanium mb-2">Title Deed & Tax Calculators</h3>
-          <p class="text-xs text-titanium-muted leading-relaxed font-sans flex-grow">Instantly calculate title deed fees, capital gains tax and shared title-deed splits.</p>
-          <span class="mt-5 inline-flex items-center text-xs font-bold text-champagne group-hover:underline">Open Calculators <i class="fas fa-arrow-right ml-2 text-[10px]"></i></span>
-        </a>
-
-      </div>
+      <div class="tool-grid reveal-on-scroll"><a href="araclar.html#konut-kredisi" class="tool-card"><i class="fas fa-percent"></i><h3 class="font-cinzel text-base font-bold text-titanium">Mortgage calculator</h3><p>Monthly payment, total cost and total interest.</p></a><a href="araclar.html#alim-masrafi" class="tool-card"><i class="fas fa-receipt"></i><h3 class="font-cinzel text-base font-bold text-titanium">Buying cost calculator</h3><p>Fees, commission and other costs in one total.</p></a><a href="araclar.html" class="tool-card"><i class="fas fa-calculator"></i><h3 class="font-cinzel text-base font-bold text-titanium">Title deed and tax calculators</h3><p>Title deed fee, capital gains and shared title splits.</p></a><a href="blog/turkey-rent-increase-rate-current.html" class="tool-card"><i class="fas fa-chart-line"></i><h3 class="font-cinzel text-base font-bold text-titanium">Current rent increase table</h3><p>The rate valid this month, with a worked example.</p></a><a href="https://parselsorgu.tkgm.gov.tr/" target="_blank" rel="noopener" class="tool-card"><i class="fas fa-map-location-dot"></i><h3 class="font-cinzel text-base font-bold text-titanium">Parcel lookup (TKGM)</h3><p>See the location and type of a plot. In Turkish.</p><em>Official site</em></a><a href="https://webtapu.tkgm.gov.tr/" target="_blank" rel="noopener" class="tool-card"><i class="fas fa-file-signature"></i><h3 class="font-cinzel text-base font-bold text-titanium">WebTapu (TKGM)</h3><p>Start a title deed application online.</p><em>Official site</em></a></div>
     </div>
   </section>
 
@@ -1513,7 +1258,7 @@
         <a href="/en/ali-comert.vcf" data-vcard class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-champagne via-[#E6CA65] to-champagne-dark text-navy-dark font-bold text-base shadow-2xl hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center font-cinzel tracking-wider cursor-pointer"><i class="fas fa-address-card text-lg mr-3"></i><span>Save to contacts</span></a>
         <button type="button" onclick="window.closeQrModal()" class="w-full py-3.5 px-6 rounded-2xl bg-navy-dark/90 border border-slate-700 hover:border-champagne/50 text-titanium text-sm font-semibold transition-all hover:text-champagne font-cinzel cursor-pointer">Continue Browsing the Site</button>
       </div>
-      <div class="mt-8 pt-5 border-t border-slate-800 text-[11px] text-titanium-muted"><i class="fas fa-shield-alt text-champagne mr-1.5"></i><span>SPK-Licensed & 100% Legal Assurance &bull; İlko Sitesi / Ankara</span></div>
+      <div class="mt-8 pt-5 border-t border-slate-800 text-[11px] text-titanium-muted"><i class="fas fa-shield-alt text-champagne mr-1.5"></i><span>Agency Licence No: 0607953 &bull; İlko Sitesi / Ankara</span></div>
     </div>
   </div>
 
@@ -1605,7 +1350,7 @@
 
   <!-- Main JavaScript Engine -->
   <script src="../assets/js/video-player.js?v=20260925_1"></script>
-  <script src="../assets/js/main.js?v=20261227_2"></script>
+  <script src="../assets/js/main.js?v=20261228_1"></script>
 
 </body>
 </html>
