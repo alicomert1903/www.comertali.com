@@ -352,7 +352,7 @@ function renderFooter(lang, siteBase) {
         calculators: "Title Deed & Tax Calculators",
         allPosts: "All Articles",
         contact: "Contact",
-        rights: "&copy; 2026 ALİ CÖMERT - Part of TrueMax Real Estate. All rights reserved."
+        rights: "&copy; 2026 ALİ CÖMERT - Part of TrueMax Real Estate. All rights reserved. TRUEMAX Gayrimenkul Yatırım A.Ş. · Real Estate Trade Authorization No: 0607953"
       }
     : {
         tagline: "Ankara Gayrimenkul Danışmanı | TrueMax Gayrimenkul",
@@ -363,7 +363,7 @@ function renderFooter(lang, siteBase) {
         calculators: "Tapu & Vergi Hesaplayıcıları",
         allPosts: "Tüm Makaleler",
         contact: "İletişim",
-        rights: "&copy; 2026 ALİ CÖMERT - TrueMax Gayrimenkul Bünyesinde. Tüm hakları saklıdır."
+        rights: "&copy; 2026 ALİ CÖMERT - TrueMax Gayrimenkul Bünyesinde. Tüm hakları saklıdır. TRUEMAX Gayrimenkul Yatırım A.Ş. · Taşınmaz Ticareti Yetki Belge No: 0607953"
       };
 
   return `  <footer class="bg-navy-dark border-t border-slate-800/80 pt-14 sm:pt-16 pb-16 text-xs text-titanium-muted font-sans">

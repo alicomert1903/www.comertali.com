@@ -255,15 +255,16 @@ function initGatekeepingForm() {
                           window.currentLang === "zh" ? "系统正在分析及初步评估中..." : "Analiz & Ön Değerlendirme Yapılıyor...";
       submitBtn.innerHTML = `<i class="fas fa-spinner fa-spin mr-2"></i> ${loadingText}`;
 
-      // Simulate Netlify Form Submission or actual POST if deployed
+      // Netlify Forms. "Alındı" yalnız sunucu kabul ederse gösterilir.
       const formData = new FormData(form);
-      
+      clearFormError(form);
+
       fetch("/", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: new URLSearchParams(formData).toString()
-      }).then(() => {
-        // Success handling whether local or on Netlify
+      }).then(res => {
+        if (!res.ok) throw new Error("HTTP " + res.status);
         setTimeout(() => {
           submitBtn.disabled = false;
           submitBtn.innerHTML = originalBtnText;
@@ -272,15 +273,10 @@ function initGatekeepingForm() {
           openSuccessModal(fullName, dropdown1.value, dropdown3.value);
         }, 1200);
       }).catch(err => {
-        // Fallback simulation for local dev without active netlify backend
-        console.log("[ComertAli Netlify Form] Local simulation successful:", err);
-        setTimeout(() => {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = originalBtnText;
-          form.reset();
-          updateProfileScore();
-          openSuccessModal(fullName, dropdown1.value, dropdown3.value);
-        }, 1200);
+        console.warn("[ComertAli Form] gönderilemedi:", err);
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnText;
+        showFormError(form);
       });
     });
   }
@@ -376,12 +372,14 @@ function initValuationForm() {
     submitBtn.innerHTML = `<i class="fas fa-spinner fa-spin mr-2"></i> Gönderiliyor...`;
 
     const formData = new FormData(form);
+    clearFormError(form);
 
     fetch("/", {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
       body: new URLSearchParams(formData).toString()
-    }).then(() => {
+    }).then(res => {
+      if (!res.ok) throw new Error("HTTP " + res.status);
       setTimeout(() => {
         submitBtn.disabled = false;
         submitBtn.innerHTML = originalBtnText;
@@ -395,21 +393,37 @@ function initValuationForm() {
         }
       }, 900);
     }).catch(err => {
-      console.log("[ComertAli Netlify Form] Local simulation successful:", err);
-      setTimeout(() => {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalBtnText;
-        form.reset();
-        window.closeValuationModal();
-        const successModal = document.getElementById("valuationSuccessModal");
-        if (successModal) {
-          successModal.classList.remove("hidden");
-          successModal.classList.add("flex");
-          document.body.style.overflow = "hidden";
-        }
-      }, 900);
+      console.warn("[ComertAli Form] gönderilemedi:", err);
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalBtnText;
+      showFormError(form);
     });
   });
+}
+
+/* Form iletilemezse talep kaybolmasın: WhatsApp ve telefon seçeneği göster. */
+function clearFormError(form) {
+  form.querySelector("[data-form-error]")?.remove();
+}
+
+function showFormError(form) {
+  clearFormError(form);
+  const en = window.currentLang === "en" || (document.documentElement.lang || "").startsWith("en");
+  const message = en ? "Hello, I tried to reach you through the form on your website."
+                     : "Merhaba, sitenizdeki formdan size ulaşmak istedim.";
+  const box = document.createElement("div");
+  box.setAttribute("data-form-error", "");
+  box.setAttribute("role", "alert");
+  box.className = "mt-4 p-4 rounded-lg border border-amber-500 text-sm text-center leading-relaxed";
+  box.innerHTML = `
+    <p class="font-semibold">${en ? "Your request could not be sent." : "Talebiniz iletilemedi."}</p>
+    <p class="mt-1">
+      <a class="underline font-semibold" href="https://wa.me/905322384039?text=${encodeURIComponent(message)}" target="_blank" rel="noopener">${en ? "Message us on WhatsApp" : "WhatsApp'tan yazın"}</a>
+      ${en ? "or call" : "veya arayın:"}
+      <a class="underline font-semibold" href="tel:+905322384039">0532 238 40 39</a>
+    </p>`;
+  form.appendChild(box);
+  box.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
 /* ==========================================================================

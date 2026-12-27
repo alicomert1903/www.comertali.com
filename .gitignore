@@ -8,3 +8,6 @@ node_modules/
 /en/blog/
 /ankara/
 /en/ankara/
+
+# Günlük emlak gündemi (yalnız yerel, yayınlanmaz)
+gundem/
