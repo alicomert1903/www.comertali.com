@@ -395,7 +395,7 @@
   <!-- PAGES_URLS_START -->
   <url>
     <loc>https://comertali.com/ankara/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/"/>
@@ -404,7 +404,7 @@
   </url>
   <url>
     <loc>https://comertali.com/ankara/gayrimenkul-danismani.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/gayrimenkul-danismani.html"/>
@@ -431,7 +431,7 @@
   </url>
   <url>
     <loc>https://comertali.com/ankara/cayyolu.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/cayyolu.html"/>
@@ -440,7 +440,7 @@
   </url>
   <url>
     <loc>https://comertali.com/ankara/cukurambar-sogutozu.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/cukurambar-sogutozu.html"/>
@@ -449,7 +449,7 @@
   </url>
   <url>
     <loc>https://comertali.com/ankara/umitkoy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/umitkoy.html"/>
@@ -458,7 +458,7 @@
   </url>
   <url>
     <loc>https://comertali.com/ankara/incek.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/incek.html"/>
@@ -470,7 +470,7 @@
   <!-- EN_PAGES_URLS_START -->
   <url>
     <loc>https://comertali.com/en/ankara/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/"/>
@@ -479,7 +479,7 @@
   </url>
   <url>
     <loc>https://comertali.com/en/ankara/real-estate-advisor.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/gayrimenkul-danismani.html"/>
@@ -506,7 +506,7 @@
   </url>
   <url>
     <loc>https://comertali.com/en/ankara/cayyolu.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/cayyolu.html"/>
@@ -515,7 +515,7 @@
   </url>
   <url>
     <loc>https://comertali.com/en/ankara/cukurambar-sogutozu.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/cukurambar-sogutozu.html"/>
@@ -524,7 +524,7 @@
   </url>
   <url>
     <loc>https://comertali.com/en/ankara/umitkoy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/umitkoy.html"/>
@@ -533,7 +533,7 @@
   </url>
   <url>
     <loc>https://comertali.com/en/ankara/incek.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/ankara/incek.html"/>
@@ -542,4 +542,48 @@
   </url>
   <!-- EN_PAGES_URLS_END -->
 
+  <!-- LISTING_URLS_START -->
+  <url>
+    <loc>https://comertali.com/ilanlar/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://comertali.com/ilanlar/kecioren-atapark-satilik-6-1-dubleks.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://comertali.com/ilanlar/alacaatli-kiralik-4-1-daire-arte-168.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://comertali.com/ilanlar/hacilar-satilik-villa-imarli-arsa-golbasi.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://comertali.com/ilanlar/kizilcasar-satilik-arsa-incek-golbasi.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://comertali.com/ilanlar/dikmen-satilik-3-1-daire-huzur-mahallesi.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://comertali.com/ilanlar/yenimahalle-ergenekon-satilik-esyali-2-1-daire.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- LISTING_URLS_END -->
 </urlset>

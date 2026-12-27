@@ -11,3 +11,4 @@ node_modules/
 
 # Günlük emlak gündemi (yalnız yerel, yayınlanmaz)
 gundem/
+/ilanlar/

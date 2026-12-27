@@ -63,7 +63,7 @@
   </script>
 
   <!-- Custom Design System CSS -->
-  <link rel="stylesheet" href="../assets/css/custom.css?v=20261101_6" />
+  <link rel="stylesheet" href="../assets/css/custom.css?v=20261227_2" />
 
   <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
   <script src="../assets/js/consent.js?v=20261226_1"></script>
@@ -241,7 +241,7 @@
           <span class="sh-sub">Ankara Real Estate Strategist</span>
         </span>
       </a>
-      <nav class="sh-nav" aria-label="Menu"><a href="#roadmap">Citizenship</a><a href="intelligence.html">Ankara Analysis</a><a href="blog/index.html">Articles</a><a href="#faq">FAQ</a><a href="#portfolio-showcase">Portfolio</a><a href="araclar.html">Calculators</a></nav>
+      <nav class="sh-nav" aria-label="Menu"><a href="#listings">Listings</a><a href="#video-gallery">Videos</a><a href="#roadmap">Citizenship</a><a href="intelligence.html">Ankara Analysis</a><a href="blog/index.html">Articles</a><a href="araclar.html">Calculators</a></nav>
       <div class="sh-right">
         <div class="sh-lang" role="group" aria-label="Language">
         <a href="../index.html" hreflang="tr" aria-label="Türkçeye geç">TR</a>
@@ -258,7 +258,7 @@
     <div class="sh-backdrop"></div>
     <aside class="sh-drawer" id="shDrawer" aria-label="Menu">
       <p class="sh-drawer-title">Explore</p>
-      <a href="index.html"><i class="fas fa-house"></i><span>Home</span></a><a href="#roadmap"><i class="fas fa-passport"></i><span>Citizenship by Investment</span></a><a href="intelligence.html"><i class="fas fa-chart-line"></i><span>Ankara Analysis</span></a><a href="ankara/real-estate-advisor.html"><i class="fas fa-handshake"></i><span>Ankara Real Estate Advisor</span></a><a href="ankara/index.html"><i class="fas fa-map-location-dot"></i><span>Ankara District Guide</span></a><a href="blog/index.html"><i class="fas fa-newspaper"></i><span>Articles</span></a><a href="araclar.html"><i class="fas fa-calculator"></i><span>Calculators</span></a>
+      <a href="index.html"><i class="fas fa-house"></i><span>Home</span></a><a href="#listings"><i class="fas fa-tags"></i><span>My Listings</span></a><a href="#roadmap"><i class="fas fa-passport"></i><span>Citizenship by Investment</span></a><a href="intelligence.html"><i class="fas fa-chart-line"></i><span>Ankara Analysis</span></a><a href="ankara/real-estate-advisor.html"><i class="fas fa-handshake"></i><span>Ankara Real Estate Advisor</span></a><a href="ankara/index.html"><i class="fas fa-map-location-dot"></i><span>Ankara District Guide</span></a><a href="blog/index.html"><i class="fas fa-newspaper"></i><span>Articles</span></a><a href="araclar.html"><i class="fas fa-calculator"></i><span>Calculators</span></a>
       <p class="sh-drawer-title">Home Page Sections</p>
       <a href="#video-gallery"><i class="fas fa-circle-play"></i><span>Video Gallery</span></a><a href="#portfolio-showcase"><i class="fas fa-layer-group"></i><span>Private Portfolio</span></a><a href="#faq"><i class="fas fa-circle-question"></i><span>Frequently Asked Questions</span></a><a href="#testimonials"><i class="fas fa-star"></i><span>Google Reviews</span></a><a href="#gatekeeping"><i class="fas fa-lock-open"></i><span>Request Private Access</span></a>
       <div class="sh-drawer-cta">
@@ -267,6 +267,13 @@
         <a href="/en/ali-comert.vcf" data-vcard class="sh-drawer-btn"><i class="fas fa-user-plus"></i><span>Save to contacts</span></a>
       </div>
     </aside>
+    <nav class="sh-bar" aria-label="Explore">
+      <a href="tel:+905322384039"><i class="fas fa-phone-alt"></i><span>Call</span></a>
+      <a href="https://wa.me/905322384039" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+      <a href="#listings"><i class="fas fa-tags"></i><span>Listings</span></a>
+      <a href="#video-gallery"><i class="fas fa-circle-play"></i><span>Videos</span></a>
+      <a href="/en/ali-comert.vcf" data-vcard><i class="fas fa-user-plus"></i><span>Save contact</span></a>
+    </nav>
     <script>
       (function () {
         var h = document.getElementById("siteHeader");
@@ -366,6 +373,14 @@
             <span class="bg-gradient-to-r from-champagne via-[#F5E19A] to-champagne-dark bg-clip-text text-transparent">for Ankara Investment.</span>
           </h1>
 
+          <!-- Hızlı yollar -->
+          <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-2.5">
+            <a href="#listings" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-bold transition-colors bg-gradient-to-r from-champagne to-champagne-dark text-navy-dark shadow-xl"><i class="fas fa-tags"></i>My Listings</a>
+            <a href="#video-gallery" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-bold transition-colors bg-gradient-to-r from-champagne to-champagne-dark text-navy-dark shadow-xl"><i class="fas fa-circle-play"></i>My Videos</a>
+            <button type="button" onclick="window.openValuationModal && window.openValuationModal()" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-bold transition-colors border border-champagne/60 text-champagne hover:bg-champagne hover:text-navy-dark"><i class="fas fa-calculator"></i>Value my home</button>
+            <a href="#gatekeeping" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl text-sm font-bold transition-colors border border-champagne/60 text-champagne hover:bg-champagne hover:text-navy-dark"><i class="fas fa-lock-open"></i>Private Portfolio</a>
+          </div>
+
           <!-- Rehbere Ekle: ilk ekranda görünür -->
           <div>
             <a href="/en/ali-comert.vcf" data-vcard class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full border border-champagne/60 bg-champagne/10 text-champagne text-xs sm:text-sm font-bold hover:bg-champagne hover:text-navy-dark transition-colors">
@@ -373,15 +388,11 @@
             </a>
           </div>
 
-          <p class="text-sm sm:text-xl text-titanium-muted max-w-2xl font-normal leading-relaxed">
+          <p class="hidden sm:block text-sm sm:text-xl text-titanium-muted max-w-2xl font-normal leading-relaxed">
             Every recommendation is shaped by three axes: <strong class="text-titanium font-semibold">rental yield multiplier</strong>, <strong class="text-titanium font-semibold">expected value appreciation</strong> and <strong class="text-titanium font-semibold">urban transformation risk</strong>. We track Ankara's district-level dynamics with field data, so your investment rests on measurable analysis rather than intuition. Backed by <strong class="text-champagne font-semibold">TrueMax Real Estate</strong>, offering off-market portfolio access and citizenship advisory under one roof.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-3.5 sm:space-y-0 sm:space-x-5 pt-2">
-            <a href="#gatekeeping" class="btn-gold-pulse inline-flex items-center justify-center px-7 py-3.5 sm:px-8 sm:py-4 rounded-2xl bg-gradient-to-r from-champagne via-[#E6CA65] to-champagne-dark text-navy-dark font-bold text-sm sm:text-base shadow-2xl hover:brightness-105 active:scale-[0.98] transition-all duration-300 font-cinzel tracking-wider">
-              <i class="fas fa-lock-open mr-2.5 sm:mr-3"></i><span>Request Private Access</span>
-            </a>
-
             <button onclick="window.videoPlayer && window.videoPlayer.openModal()" class="group inline-flex items-center justify-start px-5 py-3.5 sm:px-6 sm:py-4 rounded-2xl glass-panel border border-slate-700 hover:border-champagne/60 text-titanium transition-all duration-300">
               <span class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-champagne/15 border border-champagne/40 flex items-center justify-center mr-3 group-hover:scale-110 group-hover:bg-champagne group-hover:text-navy-dark text-champagne transition-all duration-300 shadow-lg flex-shrink-0">
                 <i class="fas fa-play text-xs sm:text-sm ml-0.5"></i>
@@ -475,6 +486,176 @@
         </div>
 
       </div>
+    </div>
+  </section>
+
+  <!-- HOME_LISTINGS_START --><section id="listings" class="py-12 sm:py-20 bg-navy-light/30 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8 sm:mb-12">
+        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">Current</span>
+        <h2 class="font-cinzel text-2xl sm:text-4xl font-bold text-titanium">My Listings</h2>
+        <p class="text-xs text-titanium-muted mt-2 sm:hidden">Swipe to see more</p>
+      </div>
+      <div class="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 overflow-x-auto sm:overflow-visible snap-x snap-mandatory pb-3">
+      <article class="snap-start shrink-0 w-[82%] sm:w-auto glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-colors flex flex-col">
+        <a href="/ilanlar/kecioren-atapark-satilik-6-1-dubleks.html" class="block relative aspect-[4/3] bg-navy-dark overflow-hidden">
+          <img src="/assets/images/ilanlar/kecioren-atapark-dubleks-1.jpg" alt="Terrace Duplex with City Views in Atapark, Keçiören" loading="lazy" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy-dark/90 border border-champagne/50 text-[11px] font-bold text-champagne uppercase tracking-wider">For sale</span>
+        </a>
+        <div class="p-5 flex flex-col flex-1">
+          <span class="font-cinzel text-xl font-bold text-champagne">12,950,000 TL</span>
+          <h3 class="mt-2 text-sm font-semibold text-titanium leading-snug"><a href="/ilanlar/kecioren-atapark-satilik-6-1-dubleks.html" class="hover:text-champagne">Terrace Duplex with City Views in Atapark, Keçiören</a></h3>
+          <p class="mt-1 text-xs text-titanium-muted"><i class="fas fa-location-dot mr-1.5 text-champagne"></i>Atapark, Keçiören</p>
+          
+          <div class="mt-4 pt-4 border-t border-slate-800 flex gap-2 mt-auto">
+            <a href="/ilanlar/kecioren-atapark-satilik-6-1-dubleks.html" class="flex-1 text-center py-2.5 rounded-xl bg-champagne text-navy-dark font-bold text-xs">Details (TR)</a>
+            <a href="https://wa.me/905322384039?text=Merhaba%20Ali%20Bey%2C%20%22Atapark'ta%20Ankara'y%C4%B1%20Ayaklar%C4%B1n%C4%B1za%20Seren%20Terasl%C4%B1%20Dubleks%22%20ilan%C4%B1%20i%C3%A7in%20bilgi%20almak%20istiyorum.%20https%3A%2F%2Fcomertali.com%2Filanlar%2Fkecioren-atapark-satilik-6-1-dubleks.html" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-xl border border-champagne/60 text-champagne font-bold text-xs">WhatsApp</a>
+          </div>
+        </div>
+      </article>
+      <article class="snap-start shrink-0 w-[82%] sm:w-auto glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-colors flex flex-col">
+        <a href="/ilanlar/alacaatli-kiralik-4-1-daire-arte-168.html" class="block relative aspect-[4/3] bg-navy-dark overflow-hidden">
+          <img src="/assets/images/ilanlar/alacaatli-kiralik-4-1-1.jpg" alt="Spacious 4+1 on a High Floor in Arte 168, Alacaatlı" loading="lazy" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy-dark/90 border border-champagne/50 text-[11px] font-bold text-champagne uppercase tracking-wider">For rent</span>
+        </a>
+        <div class="p-5 flex flex-col flex-1">
+          <span class="font-cinzel text-xl font-bold text-champagne">66,000 TL / month</span>
+          <h3 class="mt-2 text-sm font-semibold text-titanium leading-snug"><a href="/ilanlar/alacaatli-kiralik-4-1-daire-arte-168.html" class="hover:text-champagne">Spacious 4+1 on a High Floor in Arte 168, Alacaatlı</a></h3>
+          <p class="mt-1 text-xs text-titanium-muted"><i class="fas fa-location-dot mr-1.5 text-champagne"></i>Alacaatlı, Çankaya</p>
+          
+          <div class="mt-4 pt-4 border-t border-slate-800 flex gap-2 mt-auto">
+            <a href="/ilanlar/alacaatli-kiralik-4-1-daire-arte-168.html" class="flex-1 text-center py-2.5 rounded-xl bg-champagne text-navy-dark font-bold text-xs">Details (TR)</a>
+            <a href="https://www.sahibinden.com/ilan/emlak-konut-kiralik-alacaatli-arte-168-yuksek-kat-acik-manzara-genis-4-plus1-1352463674/detay" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-xl border border-champagne/60 text-champagne font-bold text-xs">sahibinden.com</a>
+          </div>
+        </div>
+      </article>
+      <article class="snap-start shrink-0 w-[82%] sm:w-auto glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-colors flex flex-col">
+        <a href="/ilanlar/hacilar-satilik-villa-imarli-arsa-golbasi.html" class="block relative aspect-[4/3] bg-navy-dark overflow-hidden">
+          <img src="/assets/images/ilanlar/hacilar-villa-arsasi-1.jpg" alt="Villa-Zoned Plot with Lake View in Hacılar, Gölbaşı" loading="lazy" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy-dark/90 border border-champagne/50 text-[11px] font-bold text-champagne uppercase tracking-wider">For sale</span>
+        </a>
+        <div class="p-5 flex flex-col flex-1">
+          <span class="font-cinzel text-xl font-bold text-champagne">13,700,000 TL</span>
+          <h3 class="mt-2 text-sm font-semibold text-titanium leading-snug"><a href="/ilanlar/hacilar-satilik-villa-imarli-arsa-golbasi.html" class="hover:text-champagne">Villa-Zoned Plot with Lake View in Hacılar, Gölbaşı</a></h3>
+          <p class="mt-1 text-xs text-titanium-muted"><i class="fas fa-location-dot mr-1.5 text-champagne"></i>Hacılar, Gölbaşı</p>
+          
+          <div class="mt-4 pt-4 border-t border-slate-800 flex gap-2 mt-auto">
+            <a href="/ilanlar/hacilar-satilik-villa-imarli-arsa-golbasi.html" class="flex-1 text-center py-2.5 rounded-xl bg-champagne text-navy-dark font-bold text-xs">Details (TR)</a>
+            <a href="https://www.sahibinden.com/ilan/emlak-arsa-satilik-hacilar-da-gol-manzarali-otobana-yakin-villa-imarli-arsa-1331730048/detay" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-xl border border-champagne/60 text-champagne font-bold text-xs">sahibinden.com</a>
+          </div>
+        </div>
+      </article>
+      <article class="snap-start shrink-0 w-[82%] sm:w-auto glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-colors flex flex-col">
+        <a href="/ilanlar/kizilcasar-satilik-arsa-incek-golbasi.html" class="block relative aspect-[4/3] bg-navy-dark overflow-hidden">
+          <img src="/assets/images/ilanlar/kizilcasar-arsa-1.jpg" alt="Investment Plot in Kızılcaşar near İncek, Gölbaşı" loading="lazy" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy-dark/90 border border-champagne/50 text-[11px] font-bold text-champagne uppercase tracking-wider">For sale</span>
+        </a>
+        <div class="p-5 flex flex-col flex-1">
+          <span class="font-cinzel text-xl font-bold text-champagne">25,000,000 TL</span>
+          <h3 class="mt-2 text-sm font-semibold text-titanium leading-snug"><a href="/ilanlar/kizilcasar-satilik-arsa-incek-golbasi.html" class="hover:text-champagne">Investment Plot in Kızılcaşar near İncek, Gölbaşı</a></h3>
+          <p class="mt-1 text-xs text-titanium-muted"><i class="fas fa-location-dot mr-1.5 text-champagne"></i>Kızılcaşar, Gölbaşı</p>
+          
+          <div class="mt-4 pt-4 border-t border-slate-800 flex gap-2 mt-auto">
+            <a href="/ilanlar/kizilcasar-satilik-arsa-incek-golbasi.html" class="flex-1 text-center py-2.5 rounded-xl bg-champagne text-navy-dark font-bold text-xs">Details (TR)</a>
+            <a href="https://www.sahibinden.com/ilan/emlak-arsa-satilik-kizilcasarda-yeni-35-mlik-bulvarin-yani-basinda-yatirimlik-1339250142/detay" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-xl border border-champagne/60 text-champagne font-bold text-xs">sahibinden.com</a>
+          </div>
+        </div>
+      </article>
+      <article class="snap-start shrink-0 w-[82%] sm:w-auto glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-colors flex flex-col">
+        <a href="/ilanlar/dikmen-satilik-3-1-daire-huzur-mahallesi.html" class="block relative aspect-[4/3] bg-navy-dark overflow-hidden">
+          <img src="/assets/images/ilanlar/dikmen-satilik-3-1-1.jpg" alt="3+1 Flat on Level Ground in Dikmen, Çankaya" loading="lazy" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy-dark/90 border border-champagne/50 text-[11px] font-bold text-champagne uppercase tracking-wider">For sale</span>
+        </a>
+        <div class="p-5 flex flex-col flex-1">
+          <span class="font-cinzel text-xl font-bold text-champagne">6,200,000 TL</span>
+          <h3 class="mt-2 text-sm font-semibold text-titanium leading-snug"><a href="/ilanlar/dikmen-satilik-3-1-daire-huzur-mahallesi.html" class="hover:text-champagne">3+1 Flat on Level Ground in Dikmen, Çankaya</a></h3>
+          <p class="mt-1 text-xs text-titanium-muted"><i class="fas fa-location-dot mr-1.5 text-champagne"></i>Huzur (Dikmen), Çankaya</p>
+          
+          <div class="mt-4 pt-4 border-t border-slate-800 flex gap-2 mt-auto">
+            <a href="/ilanlar/dikmen-satilik-3-1-daire-huzur-mahallesi.html" class="flex-1 text-center py-2.5 rounded-xl bg-champagne text-navy-dark font-bold text-xs">Details (TR)</a>
+            <a href="https://www.sahibinden.com/ilan/emlak-konut-satilik-yokustan-biktiysaniz-buraya-bakin-duzlukte-caddeye-30-mt-3-plus1-1349747508/detay" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-xl border border-champagne/60 text-champagne font-bold text-xs">sahibinden.com</a>
+          </div>
+        </div>
+      </article>
+      <article class="snap-start shrink-0 w-[82%] sm:w-auto glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-colors flex flex-col">
+        <a href="/ilanlar/yenimahalle-ergenekon-satilik-esyali-2-1-daire.html" class="block relative aspect-[4/3] bg-navy-dark overflow-hidden">
+          <img src="/assets/images/ilanlar/yenimahalle-satilik-2-1-1.jpg" alt="Furnished 2+1 Flat in Ergenekon, Yenimahalle" loading="lazy" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy-dark/90 border border-champagne/50 text-[11px] font-bold text-champagne uppercase tracking-wider">For sale</span>
+        </a>
+        <div class="p-5 flex flex-col flex-1">
+          <span class="font-cinzel text-xl font-bold text-champagne">3,050,000 TL</span>
+          <h3 class="mt-2 text-sm font-semibold text-titanium leading-snug"><a href="/ilanlar/yenimahalle-ergenekon-satilik-esyali-2-1-daire.html" class="hover:text-champagne">Furnished 2+1 Flat in Ergenekon, Yenimahalle</a></h3>
+          <p class="mt-1 text-xs text-titanium-muted"><i class="fas fa-location-dot mr-1.5 text-champagne"></i>Ergenekon, Yenimahalle</p>
+          
+          <div class="mt-4 pt-4 border-t border-slate-800 flex gap-2 mt-auto">
+            <a href="/ilanlar/yenimahalle-ergenekon-satilik-esyali-2-1-daire.html" class="flex-1 text-center py-2.5 rounded-xl bg-champagne text-navy-dark font-bold text-xs">Details (TR)</a>
+            <a href="https://www.sahibinden.com/ilan/emlak-konut-satilik-yenimahalle-kumkale-sokak-ta-2-plus-1-esyali-yapili-daire-1356471412/detay" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-xl border border-champagne/60 text-champagne font-bold text-xs">sahibinden.com</a>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="text-center mt-8">
+        <a href="/ilanlar/" class="inline-flex items-center text-champagne font-bold text-sm hover:underline">All listings (Turkish)<i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+      </div>
+      <p class="text-center text-[11px] text-slate-500 mt-4">TRUEMAX Gayrimenkul Yatırım A.Ş. · Real Estate Trade Authorization No: 0607953</p>
+    </div>
+  </section><!-- HOME_LISTINGS_END -->
+
+  <section id="video-gallery" class="hidden py-20 sm:py-24 bg-navy-dark/70 border-y border-slate-800/80 relative">
+    <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 sm:mb-16 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">Visual Archive</span>
+        <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight">Video Gallery</h2>
+        <p class="text-xs sm:text-base text-titanium-muted mt-3 sm:mt-4 leading-relaxed font-sans">
+          Our video archive of portfolio walkthroughs, regional analysis and investment guides.
+        </p>
+      </div>
+      <div id="videoGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal-on-scroll"></div>
+      <div class="text-center mt-10">
+        <a href="https://www.instagram.com/alicomert.realestate" target="_blank" rel="noopener" class="inline-flex items-center text-champagne font-bold text-sm hover:underline">
+          <i class="fab fa-instagram mr-2"></i>All videos on Instagram <i class="fas fa-arrow-right ml-2 text-xs"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="py-20 sm:py-24 bg-navy relative border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">References & Trust</span>
+        <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight">
+          Google <span class="bg-gradient-to-r from-champagne to-champagne-light bg-clip-text text-transparent">Reviews</span>
+        </h2>
+        <p class="text-xs sm:text-base text-titanium-muted mt-3 sm:mt-4 leading-relaxed font-sans">
+          Reviews are published on Google's own profiles and can be verified there. We only show feedback on this site that you can check yourself.
+        </p>
+      </div>
+
+      <!-- Google Reviews: transparent links to real profiles -->
+      <div class="mt-10 sm:mt-14 glass-panel-gold rounded-3xl p-6 sm:p-8 border border-champagne/40 reveal-on-scroll">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
+          <div class="flex items-center gap-4 sm:gap-5">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-navy-dark border border-slate-700 flex items-center justify-center flex-shrink-0"><i class="fab fa-google text-champagne text-xl sm:text-2xl"></i></div>
+            <div>
+              <p class="text-xs sm:text-sm text-titanium font-semibold">TrueMax Real Estate — Office Google Profile</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=TrueMax+Real+Estate&query_place_id=ChIJ62iLpkU50xQRszFiWhzIq1c" target="_blank" rel="noopener" class="text-[11px] sm:text-xs text-champagne hover:underline inline-flex items-center mt-1">Read all reviews on Google <i class="fas fa-arrow-up-right-from-square ml-1.5 text-[9px]"></i></a>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 sm:gap-5 md:border-l md:border-champagne/20 md:pl-6 lg:pl-8">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-navy-dark border border-slate-700 flex items-center justify-center flex-shrink-0"><i class="fas fa-comment-dots text-champagne text-xl sm:text-2xl"></i></div>
+            <div>
+              <p class="text-xs sm:text-sm text-titanium font-semibold">Ali Cömert Advisory — Personal Google Profile</p>
+              <p class="text-[11px] sm:text-xs text-titanium-muted mt-0.5 mb-1.5">Read client reviews on Google, and if we have worked together, add your own.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ali+Comert+Danismanlik&query_place_id=ChIJT2XGNcY50xQRwuFy6EhSXk4" target="_blank" rel="noopener" class="text-[11px] sm:text-xs text-champagne hover:underline inline-flex items-center">Read or write reviews <i class="fas fa-arrow-up-right-from-square ml-1.5 text-[9px]"></i></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -724,23 +905,6 @@
   <!-- ==========================================================================
        VIDEO GALLERY — managed via CMS (content/videos.json), hidden while empty
        ========================================================================== -->
-  <section id="video-gallery" class="hidden py-20 sm:py-24 bg-navy-dark/70 border-y border-slate-800/80 relative">
-    <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-14 sm:mb-16 reveal-on-scroll">
-        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">Visual Archive</span>
-        <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight">Video Gallery</h2>
-        <p class="text-xs sm:text-base text-titanium-muted mt-3 sm:mt-4 leading-relaxed font-sans">
-          Our video archive of portfolio walkthroughs, regional analysis and investment guides.
-        </p>
-      </div>
-      <div id="videoGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal-on-scroll"></div>
-      <div class="text-center mt-10">
-        <a href="https://www.instagram.com/alicomert.realestate" target="_blank" rel="noopener" class="inline-flex items-center text-champagne font-bold text-sm hover:underline">
-          <i class="fab fa-instagram mr-2"></i>All videos on Instagram <i class="fas fa-arrow-right ml-2 text-xs"></i>
-        </a>
-      </div>
-    </div>
-  </section>
 
   <!-- ==========================================================================
        TIER 3: PRIVATE PORTFOLIO SHOWCASE
@@ -1201,45 +1365,6 @@
   <!-- ==========================================================================
        TESTIMONIALS
        ========================================================================== -->
-  <section id="testimonials" class="py-20 sm:py-24 bg-navy relative border-t border-slate-800/80">
-    <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
-
-      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 reveal-on-scroll">
-        <span class="text-xs uppercase tracking-widest text-champagne font-bold block mb-2 font-cinzel">References & Trust</span>
-        <h2 class="font-cinzel text-2xl sm:text-5xl font-bold text-titanium tracking-tight">
-          Google <span class="bg-gradient-to-r from-champagne to-champagne-light bg-clip-text text-transparent">Reviews</span>
-        </h2>
-        <p class="text-xs sm:text-base text-titanium-muted mt-3 sm:mt-4 leading-relaxed font-sans">
-          Reviews are published on Google's own profiles and can be verified there. We only show feedback on this site that you can check yourself.
-        </p>
-      </div>
-
-      <!-- Google Reviews: transparent links to real profiles -->
-      <div class="mt-10 sm:mt-14 glass-panel-gold rounded-3xl p-6 sm:p-8 border border-champagne/40 reveal-on-scroll">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-
-          <div class="flex items-center gap-4 sm:gap-5">
-            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-navy-dark border border-slate-700 flex items-center justify-center flex-shrink-0"><i class="fab fa-google text-champagne text-xl sm:text-2xl"></i></div>
-            <div>
-              <p class="text-xs sm:text-sm text-titanium font-semibold">TrueMax Real Estate — Office Google Profile</p>
-              <a href="https://www.google.com/maps/search/?api=1&query=TrueMax+Real+Estate&query_place_id=ChIJ62iLpkU50xQRszFiWhzIq1c" target="_blank" rel="noopener" class="text-[11px] sm:text-xs text-champagne hover:underline inline-flex items-center mt-1">Read all reviews on Google <i class="fas fa-arrow-up-right-from-square ml-1.5 text-[9px]"></i></a>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-4 sm:gap-5 md:border-l md:border-champagne/20 md:pl-6 lg:pl-8">
-            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-navy-dark border border-slate-700 flex items-center justify-center flex-shrink-0"><i class="fas fa-comment-dots text-champagne text-xl sm:text-2xl"></i></div>
-            <div>
-              <p class="text-xs sm:text-sm text-titanium font-semibold">Ali Cömert Advisory — Personal Google Profile</p>
-              <p class="text-[11px] sm:text-xs text-titanium-muted mt-0.5 mb-1.5">Read client reviews on Google, and if we have worked together, add your own.</p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Ali+Comert+Danismanlik&query_place_id=ChIJT2XGNcY50xQRwuFy6EhSXk4" target="_blank" rel="noopener" class="text-[11px] sm:text-xs text-champagne hover:underline inline-flex items-center">Read or write reviews <i class="fas fa-arrow-up-right-from-square ml-1.5 text-[9px]"></i></a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-  </section>
 
   <!-- ==========================================================================
        FOOTER
@@ -1480,7 +1605,7 @@
 
   <!-- Main JavaScript Engine -->
   <script src="../assets/js/video-player.js?v=20260925_1"></script>
-  <script src="../assets/js/main.js?v=20261227_1"></script>
+  <script src="../assets/js/main.js?v=20261227_2"></script>
 
 </body>
 </html>

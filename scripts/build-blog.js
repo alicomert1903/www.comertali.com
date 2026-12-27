@@ -17,6 +17,7 @@
 const fs = require("fs");
 const path = require("path");
 const { renderSiteHeader } = require("./header");
+const listings = require("./listings");
 const { marked } = require("marked");
 
 const ROOT = path.join(__dirname, "..");
@@ -321,7 +322,7 @@ function renderHead(title, description, ogImage, canonicalPath, assetsBase, href
       }
     }
   </script>
-  <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261101_6" />
+  <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261227_2" />
   <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
   <script src="${assetsBase}assets/js/consent.js?v=20261226_1"></script>
   <script defer src="${assetsBase}assets/js/vcard.js?v=20261226_1"></script>
@@ -990,6 +991,8 @@ function main() {
   updateHomeGuides(posts, "tr");
   updateHomeGuides(enPosts, "en");
   updateSitemap(posts, enPosts);
+  const listingCount = listings.build({ renderHead, renderHeader, renderFooter, escapeHtml }, injectBetween);
+  console.log(`[build-blog] ${listingCount} ilan sayfası üretildi.`);
 
   console.log(`[build-blog] ${posts.length} TR yazı, ${enPosts.length} EN yazı, ${pages.length} TR / ${enPages.length} EN sayfa işlendi.`);
 }

@@ -868,12 +868,21 @@ function initVideoGallery() {
           const igId = ytId ? null : extractInstagramId(url);
           return { ...v, ytId, igId };
         })
-        .filter(v => v.ytId || v.igId)
+        .filter(v => v.ytId || v.igId || v.page)
         .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")))
         .slice(0, GALLERY_MAX_ITEMS);
       if (!videos.length) return;
 
       grid.innerHTML = videos.map(video => {
+        // Sitedeki ev turu videosu: kart, videonun oynatıldığı ilan sayfasına götürür.
+        if (video.page) {
+          const t = escapeAttr(isEn ? (video.title_en || video.title) : video.title);
+          return `<a href="${escapeAttr(video.page)}#video" class="glass-panel rounded-3xl overflow-hidden border border-champagne/50 hover:border-champagne transition-all duration-300 text-left group block">
+            <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="${escapeAttr(video.thumbnail)}" alt="${t}" class="w-full h-full object-cover" loading="lazy" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy-dark/85 border border-champagne/40 text-[10px] font-bold text-champagne"><i class="fas fa-house mr-1.5"></i>${isEn ? "House tour" : "Ev turu"}</span>
+            <span class="absolute inset-0 m-auto w-14 h-14 rounded-full bg-champagne/90 text-navy-dark flex items-center justify-center"><i class="fas fa-play ml-0.5"></i></span></div>
+            <div class="p-5"><h3 class="text-sm font-bold text-titanium leading-snug">${t}</h3><p class="text-xs text-titanium-muted mt-2">${escapeAttr(isEn ? (video.description_en || "") : (video.description || ""))}</p></div></a>`;
+        }
         const isIg = Boolean(video.igId);
         // EN sayfada _en alanı yoksa TR metni göstermek yerine nötr bir başlık kullanıyoruz.
         const rawTitle = isEn ? (video.title_en || (isIg ? "Instagram Reel" : "Video")) : (video.title || "Video");

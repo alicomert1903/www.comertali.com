@@ -18,7 +18,7 @@ const WHATSAPP_HREF = "https://wa.me/905322384039";
 
 const T = {
   tr: {
-    nav: { citizenship: "Vatandaşlık", ankara: "Ankara Analizi", articles: "Makaleler", faq: "S.S.S.", portfolio: "Portföy", tools: "Hesaplayıcılar" },
+    nav: { listings: "İlanlar", videos: "Videolar", citizenship: "Vatandaşlık", ankara: "Ankara Analizi", articles: "Makaleler", faq: "S.S.S.", portfolio: "Portföy", tools: "Hesaplayıcılar" },
     contact: "Bize Ulaşın",
     advisor: "Ankara Gayrimenkul Danışmanı",
     districtsGuide: "Ankara Bölge Rehberi",
@@ -29,6 +29,8 @@ const T = {
     home: "Ana Sayfa",
     citizenshipLong: "Yatırım Yoluyla Vatandaşlık",
     videos: "Video Galerisi",
+    listingsLong: "İlanlarım",
+    bar: { call: "Ara", save: "Rehbere Ekle" },
     portfolioLong: "Özel Portföy",
     faqLong: "Sıkça Sorulan Sorular",
     reviews: "Google Değerlendirmeleri",
@@ -40,7 +42,7 @@ const T = {
     switchTo: "İngilizceye geç"
   },
   en: {
-    nav: { citizenship: "Citizenship", ankara: "Ankara Analysis", articles: "Articles", faq: "FAQ", portfolio: "Portfolio", tools: "Calculators" },
+    nav: { listings: "Listings", videos: "Videos", citizenship: "Citizenship", ankara: "Ankara Analysis", articles: "Articles", faq: "FAQ", portfolio: "Portfolio", tools: "Calculators" },
     contact: "Contact Us",
     advisor: "Ankara Real Estate Advisor",
     districtsGuide: "Ankara District Guide",
@@ -51,6 +53,8 @@ const T = {
     home: "Home",
     citizenshipLong: "Citizenship by Investment",
     videos: "Video Gallery",
+    listingsLong: "My Listings",
+    bar: { call: "Call", save: "Save contact" },
     portfolioLong: "Private Portfolio",
     faqLong: "Frequently Asked Questions",
     reviews: "Google Reviews",
@@ -69,12 +73,14 @@ function renderSiteHeader(opts) {
   const sec = id => (isHome ? `#${id}` : `${rootHref}index.html#${id}`);
   const page = name => `${rootHref}${name}`;
 
+  const listingsHref = lang === "en" ? sec("listings") : page("ilanlar/index.html");
+
   const nav = [
+    ["listings", listingsHref, t.nav.listings, "listings"],
+    ["videos", sec("video-gallery"), t.nav.videos, ""],
     ["citizenship", sec("roadmap"), t.nav.citizenship, ""],
     ["ankara", page("intelligence.html"), t.nav.ankara, "ankara"],
     ["articles", blogHref, t.nav.articles, "articles"],
-    ["faq", sec("faq"), t.nav.faq, ""],
-    ["portfolio", sec("portfolio-showcase"), t.nav.portfolio, ""],
     ["tools", page("araclar.html"), t.nav.tools, "tools"]
   ];
   const navHtml = nav.map(([, href, label, key]) =>
@@ -85,6 +91,7 @@ function renderSiteHeader(opts) {
     `<a href="${href}"><i class="fas ${icon}"></i><span>${label}</span></a>`;
   const exploreHtml = [
     drawerLink(page("index.html"), "fa-house", t.home),
+    drawerLink(listingsHref, "fa-tags", t.listingsLong),
     drawerLink(sec("roadmap"), "fa-passport", t.citizenshipLong),
     drawerLink(page("intelligence.html"), "fa-chart-line", t.nav.ankara),
     drawerLink(page("ankara/" + t.advisorFile), "fa-handshake", t.advisor),
@@ -138,6 +145,13 @@ function renderSiteHeader(opts) {
         <a href="${lang === "en" ? "/en" : ""}/ali-comert.vcf" data-vcard class="sh-drawer-btn"><i class="fas fa-user-plus"></i><span>${lang === "en" ? "Save to contacts" : "Rehbere Ekle"}</span></a>
       </div>
     </aside>
+    <nav class="sh-bar" aria-label="${t.explore}">
+      <a href="${PHONE_HREF}"><i class="fas fa-phone-alt"></i><span>${t.bar.call}</span></a>
+      <a href="${WHATSAPP_HREF}" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+      <a href="${listingsHref}"><i class="fas fa-tags"></i><span>${t.nav.listings}</span></a>
+      <a href="${sec("video-gallery")}"><i class="fas fa-circle-play"></i><span>${t.nav.videos}</span></a>
+      <a href="${lang === "en" ? "/en" : ""}/ali-comert.vcf" data-vcard><i class="fas fa-user-plus"></i><span>${t.bar.save}</span></a>
+    </nav>
     <script>
       (function () {
         var h = document.getElementById("siteHeader");

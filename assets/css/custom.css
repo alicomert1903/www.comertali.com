@@ -336,3 +336,19 @@ html { scroll-padding-top: 88px; }
 @media (max-width: 420px) { .sh-sub { display: none; } .sh-name { font-size: 1rem; } .sh-right { gap: 0.4rem; } }
 /* Menü açıkken sağdaki hızlı iletişim şeridi menünün üstüne binmesin */
 html.sh-open-doc [data-floating-bar] { display: none !important; }
+
+/* Telefonda hep görünen alt çubuk (scripts/header.js) */
+.sh-bar { display: none; }
+section[id] { scroll-margin-top: 72px; }
+.listing-text h3 { color: #e2e8f0; font-weight: 700; margin: 1.3rem 0 0.4rem; }
+.listing-text p { margin: 0.6rem 0; }
+.listing-text ul { list-style: disc; padding-left: 1.2rem; }
+@media (max-width: 639px) {
+  .sh-bar { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; background: rgba(8, 14, 34, 0.98); border-top: 1px solid rgba(212, 175, 55, 0.5); padding: 5px 2px calc(5px + env(safe-area-inset-bottom)); }
+  .sh-bar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 46px; color: #e2e8f0; font: 600 10.5px Inter, sans-serif; text-decoration: none; white-space: nowrap; }
+  .sh-bar i { font-size: 18px; color: #d4af37; }
+  [data-floating-bar] { display: none !important; }
+  html.sh-open-doc .sh-bar { display: none; }
+  body { padding-bottom: 62px; }
+  section .pr-16, footer .pr-16 { padding-right: 1rem !important; }
+}
