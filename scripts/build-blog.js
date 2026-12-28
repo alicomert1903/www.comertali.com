@@ -18,6 +18,7 @@ const fs = require("fs");
 const path = require("path");
 const { renderSiteHeader } = require("./header");
 const listings = require("./listings");
+const market = require("./market");
 const { marked } = require("marked");
 
 const ROOT = path.join(__dirname, "..");
@@ -322,7 +323,7 @@ function renderHead(title, description, ogImage, canonicalPath, assetsBase, href
       }
     }
   </script>
-  <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261228_1" />
+  <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261228_2" />
   <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
   <script src="${assetsBase}assets/js/consent.js?v=20261226_1"></script>
   <script defer src="${assetsBase}assets/js/vcard.js?v=20261226_1"></script>
@@ -507,7 +508,7 @@ function renderPostPage(post, lang, allPosts) {
   <meta property="article:author" content="Ali Cömert" />`;
 
   const coverBlock = post.cover_image
-    ? `<div class="rounded-3xl overflow-hidden border border-slate-800 shadow-2xl mb-10"><img src="${assetsBase}${post.cover_image.replace(/^\//, "")}" alt="${escapeHtml(postTitle(post, lang))}" class="w-full h-auto object-cover" /></div>`
+    ? `<div class="rounded-3xl overflow-hidden border border-slate-800 shadow-2xl mb-10"><img src="${assetsBase}${post.cover_image.replace(/^\//, "")}" alt="${escapeHtml(postTitle(post, lang))}" class="w-full h-auto object-cover" width="1200" height="675" />${post.cover_kind === "foto" ? `<p class="px-5 py-2.5 text-xs text-titanium-muted">${isEn ? "Illustrative image" : "Temsilî görsel"}</p>` : ""}</div>`
     : "";
 
   const tocBlock = toc.length >= 3
@@ -1002,6 +1003,7 @@ function main() {
   updateHomeGuides(posts, "tr");
   updateHomeGuides(enPosts, "en");
   updateSitemap(posts, enPosts);
+  market.build(ROOT, injectBetween, escapeHtml);
   const listingCount = listings.build({ renderHead, renderHeader, renderFooter, escapeHtml }, injectBetween);
   console.log(`[build-blog] ${listingCount} ilan sayfası üretildi.`);
 

@@ -63,7 +63,7 @@
   </script>
 
   <!-- Custom Design System CSS -->
-  <link rel="stylesheet" href="../assets/css/custom.css?v=20261228_1" />
+  <link rel="stylesheet" href="../assets/css/custom.css?v=20261228_2" />
 
   <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
   <script src="../assets/js/consent.js?v=20261226_1"></script>
@@ -573,7 +573,7 @@
           Our video archive of portfolio walkthroughs, regional analysis and investment guides.
         </p>
       </div>
-      <div id="videoGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal-on-scroll"></div>
+      <div id="videoGalleryGrid" class="vg reveal-on-scroll"></div>
       <div class="text-center mt-10">
         <a href="https://www.instagram.com/alicomert.realestate" target="_blank" rel="noopener" class="inline-flex items-center text-champagne font-bold text-sm hover:underline">
           <i class="fab fa-instagram mr-2"></i>All videos on Instagram <i class="fas fa-arrow-right ml-2 text-xs"></i>
@@ -601,43 +601,31 @@
   <!-- ==========================================================================
        ANKARA MARKET NOTE
        ========================================================================== -->
-  <section id="market-note" class="py-12 sm:py-16 bg-navy border-t border-slate-800/80 relative">
+<!-- HOME_MARKET_START -->
+  <section id="market-note" class="py-16 sm:py-20 relative">
     <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
-      <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-champagne/30 shadow-xl relative overflow-hidden flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-        <div class="absolute -right-10 -top-10 text-champagne/5 text-9xl font-serif"><i class="fas fa-chart-line"></i></div>
-
-        <div class="relative z-10 md:w-1/3">
-          <span class="text-[10px] sm:text-[11px] font-bold tracking-widest uppercase text-champagne font-cinzel block mb-1">GDOS Market Monitor</span>
-          <h2 class="font-cinzel text-xl sm:text-2xl font-bold text-titanium">Ankara Market Note</h2>
-          <p class="text-xs text-titanium-muted mt-2">Updated: <span class="text-titanium font-semibold">December 25, 2026</span></p>
-        </div>
-
-        <div class="relative z-10 md:w-2/3 border-l-0 md:border-l border-slate-700/60 pt-4 md:pt-0 pl-0 md:pl-8 flex flex-col gap-3">
-          <div class="flex items-start gap-3">
-            <i class="fas fa-arrow-down text-amber-400 text-[10px] mt-1"></i>
-            <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed font-sans">
-              <strong class="text-titanium font-medium">Ankara home sales:</strong> 11,517 homes sold in November 2026, 9.9% fewer than a year earlier.
-            </p>
-          </div>
-          <div class="flex items-start gap-3">
-            <i class="fas fa-arrow-up text-emerald-400 text-[10px] mt-1"></i>
-            <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed font-sans">
-              <strong class="text-titanium font-medium">New and resale are diverging:</strong> First-hand sales rose 16.6% to 4,143 while second-hand sales fell 20.1% to 7,374.
-            </p>
-          </div>
-          <div class="flex items-start gap-3">
-            <i class="fas fa-percent text-champagne text-[10px] mt-1"></i>
-            <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed font-sans">
-              <strong class="text-titanium font-medium">Rent increase ceiling:</strong> 31.13% for December renewals. <a href="blog/turkey-rent-increase-rate-current.html" class="text-champagne hover:underline">Current table</a>
-            </p>
-          </div>
-        </div>
+      <div class="mk-head"><span class="font-cinzel">Official data</span><h2 class="font-cinzel">Ankara this month</h2><p>November 2026 figures compared with the same month last year.</p></div>
+      <div class="mk-tiles"><div class="mk-tile"><span>Home prices</span><strong><span class="chg up">▲ 19.3%</span></strong><small>over one year · ▲ 0.2% vs previous month</small></div><div class="mk-tile"><span>New rents</span><strong><span class="chg up">▲ 23.3%</span></strong><small>over one year · ▼ 0.1% vs previous month</small></div><div class="mk-tile"><span>Since January</span><strong>118,948</strong><small>homes sold · ▼ 8.5%</small></div><div class="mk-tile"><span>Rent increase cap</span><strong>31.13%</strong><small>December 2026 renewals · <a href="blog/turkey-rent-increase-rate-current.html">Current rent table</a></small></div></div>
+      <div class="mk-grid">
+        <figure class="mk-panel"><figcaption>Homes sold per month</figcaption><div class="mk-legend"><span><i class="k-prev"></i>2025</span><span><i class="k-now"></i>2026</span></div>
+          <div class="mk-plot"><svg viewBox="0 0 640 250" role="img" aria-label="Homes sold per month, 2025 / 2026"><line x1="58" x2="592" y1="220" y2="220" class="g"/><text x="50" y="224" text-anchor="end">0</text><line x1="58" x2="592" y1="179.20000000000002" y2="179.20000000000002" class="g"/><text x="50" y="183.20000000000002" text-anchor="end">5,000</text><line x1="58" x2="592" y1="138.39999999999998" y2="138.39999999999998" class="g"/><text x="50" y="142.39999999999998" text-anchor="end">10,000</text><line x1="58" x2="592" y1="97.60000000000001" y2="97.60000000000001" class="g"/><text x="50" y="101.60000000000001" text-anchor="end">15,000</text><line x1="58" x2="592" y1="56.79999999999999" y2="56.79999999999999" class="g"/><text x="50" y="60.79999999999999" text-anchor="end">20,000</text><line x1="58" x2="592" y1="16" y2="16" class="g"/><text x="50" y="20" text-anchor="end">25,000</text><text x="58" y="242" text-anchor="middle">Jan</text><text x="106.54545454545455" y="242" text-anchor="middle">Feb</text><text x="155.0909090909091" y="242" text-anchor="middle">Mar</text><text x="203.63636363636363" y="242" text-anchor="middle">Apr</text><text x="252.1818181818182" y="242" text-anchor="middle">May</text><text x="300.72727272727275" y="242" text-anchor="middle">Jun</text><text x="349.27272727272725" y="242" text-anchor="middle">Jul</text><text x="397.8181818181818" y="242" text-anchor="middle">Aug</text><text x="446.3636363636364" y="242" text-anchor="middle">Sep</text><text x="494.90909090909093" y="242" text-anchor="middle">Oct</text><text x="543.4545454545455" y="242" text-anchor="middle">Nov</text><text x="592" y="242" text-anchor="middle">Dec</text><line class="cross" x1="0" x2="0" y1="16" y2="220"/><polyline class="l-prev" points="58.0,136.5 106.5,131.4 155.1,136.4 203.6,130.4 252.2,121.6 300.7,142.5 349.3,117.3 397.8,117.7 446.4,109.9 494.9,99.3 543.5,115.7 592.0,28.9"/><polyline class="l-now" points="58.0,136.7 106.5,126.9 155.1,136.5 203.6,124.7 252.2,154.5 300.7,126.4 349.3,141.3 397.8,131.5 446.4,118.8 494.9,126.0 543.5,126.0"/><circle class="d-now" cx="543.4545454545455" cy="126.02128" r="5"/><text class="lab" x="545.4545454545455" y="147.02128" text-anchor="middle">11,517</text><rect x="34" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="January" data-x="58" data-a="10,236" data-b="10,207"><title>January: 2025 10,236, 2026 10,207</title></rect><rect x="82.54545454545455" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="February" data-x="106.54545454545455" data-a="10,857" data-b="11,407"><title>February: 2025 10,857, 2026 11,407</title></rect><rect x="131.0909090909091" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="March" data-x="155.0909090909091" data-a="10,251" data-b="10,236"><title>March: 2025 10,251, 2026 10,236</title></rect><rect x="179.63636363636363" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="April" data-x="203.63636363636363" data-a="10,978" data-b="11,680"><title>April: 2025 10,978, 2026 11,680</title></rect><rect x="228.1818181818182" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="May" data-x="252.1818181818182" data-a="12,058" data-b="8,021"><title>May: 2025 12,058, 2026 8,021</title></rect><rect x="276.72727272727275" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="June" data-x="300.72727272727275" data-a="9,492" data-b="11,468"><title>June: 2025 9,492, 2026 11,468</title></rect><rect x="325.27272727272725" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="July" data-x="349.27272727272725" data-a="12,590" data-b="9,640"><title>July: 2025 12,590, 2026 9,640</title></rect><rect x="373.8181818181818" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="August" data-x="397.8181818181818" data-a="12,534" data-b="10,851"><title>August: 2025 12,534, 2026 10,851</title></rect><rect x="422.3636363636364" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="September" data-x="446.3636363636364" data-a="13,489" data-b="12,406"><title>September: 2025 13,489, 2026 12,406</title></rect><rect x="470.90909090909093" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="October" data-x="494.90909090909093" data-a="14,786" data-b="11,515"><title>October: 2025 14,786, 2026 11,515</title></rect><rect x="519.4545454545455" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="November" data-x="543.4545454545455" data-a="12,781" data-b="11,517"><title>November: 2025 12,781, 2026 11,517</title></rect><rect x="568" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="December" data-x="592" data-a="23,418" data-b=""><title>December: 2025 23,418</title></rect></svg><div class="mk-tip" hidden data-y0="2025" data-y1="2026"></div></div>
+          <details><summary>Show the figures as a table</summary><table><thead><tr><th>Month</th><th>2025</th><th>2026</th></tr></thead><tbody><tr><th scope="row">January</th><td>10,236</td><td>10,207</td></tr><tr><th scope="row">February</th><td>10,857</td><td>11,407</td></tr><tr><th scope="row">March</th><td>10,251</td><td>10,236</td></tr><tr><th scope="row">April</th><td>10,978</td><td>11,680</td></tr><tr><th scope="row">May</th><td>12,058</td><td>8,021</td></tr><tr><th scope="row">June</th><td>9,492</td><td>11,468</td></tr><tr><th scope="row">July</th><td>12,590</td><td>9,640</td></tr><tr><th scope="row">August</th><td>12,534</td><td>10,851</td></tr><tr><th scope="row">September</th><td>13,489</td><td>12,406</td></tr><tr><th scope="row">October</th><td>14,786</td><td>11,515</td></tr><tr><th scope="row">November</th><td>12,781</td><td>11,517</td></tr><tr><th scope="row">December</th><td>23,418</td><td>–</td></tr></tbody></table></details>
+        </figure>
+        <div class="mk-panel"><p class="mk-cap">November: last year and this year</p><div class="mk-legend"><span><i class="k-prev"></i>2025</span><span><i class="k-now"></i>2026</span></div><div class="mk-row"><div class="mk-row-h"><strong>All sales</strong><span class="chg down">▼ 9.9%</span></div>
+          <div class="mk-bar"><i class="k-prev" style="width:80.0%"></i><span>12,781</span></div>
+          <div class="mk-bar"><i class="k-now" style="width:72.1%"></i><span>11,517</span></div></div><div class="mk-row"><div class="mk-row-h"><strong>New homes</strong><span class="chg up">▲ 16.6%</span></div>
+          <div class="mk-bar"><i class="k-prev" style="width:22.2%"></i><span>3,554</span></div>
+          <div class="mk-bar"><i class="k-now" style="width:25.9%"></i><span>4,143</span></div></div><div class="mk-row"><div class="mk-row-h"><strong>Resale homes</strong><span class="chg down">▼ 20.1%</span></div>
+          <div class="mk-bar"><i class="k-prev" style="width:57.8%"></i><span>9,227</span></div>
+          <div class="mk-bar"><i class="k-now" style="width:46.2%"></i><span>7,374</span></div></div><div class="mk-row"><div class="mk-row-h"><strong>Sales with a mortgage</strong><span class="chg down">▼ 4.8%</span></div>
+          <div class="mk-bar"><i class="k-prev" style="width:15.8%"></i><span>2,518</span></div>
+          <div class="mk-bar"><i class="k-now" style="width:15.0%"></i><span>2,396</span></div></div></div>
       </div>
-      <div class="text-center mt-6">
-        <span class="text-[10px] text-titanium-muted/70 italic font-sans">Source: <a href="https://veriportali.tuik.gov.tr/tr/press/58349" target="_blank" rel="noopener" class="underline">TÜİK housing sales statistics, November 2026</a> and the <a href="https://veriportali.tuik.gov.tr/tr/databrowser/tuik/TR,DF_SATIS_SEKLI_DURUMU_ILILCE_V3,1.0" target="_blank" rel="noopener" class="underline">province table</a>. One month is not a trend.</span>
-      </div>
+      <div class="mk-say"><p><strong>If you are buying</strong>Prices in Ankara rose 19.3% in a year. Across Turkey, prices rose more slowly than inflation. Fewer resale transactions may leave room to negotiate.</p><p><strong>If you are selling</strong>New-home sales grew while resale fell. The right price and good presentation matter more in this period.</p></div>
+      <p class="mk-src">Source: <a href="https://veriportali.tuik.gov.tr/tr/press/58349" target="_blank" rel="noopener">TÜİK housing sales</a>, <a href="https://veriportali.tuik.gov.tr/tr/databrowser/tuik/TR,DF_SATIS_SEKLI_DURUMU_ILILCE_V3,1.0" target="_blank" rel="noopener">province table</a>, <a href="https://tcmb.gov.tr/wps/wcm/connect/8bbac42a-c854-4c58-8b0c-e7e55c35ec2d/KFE.pdf?MOD=AJPERES" target="_blank" rel="noopener">Central Bank House Price Index</a>. One month is not a trend.</p>
     </div>
   </section>
+  <!-- HOME_MARKET_END -->
 
   <!-- Hizmet bölgeleri -->
   <section id="areas" class="py-10 sm:py-14 bg-navy border-t border-slate-800/80">
@@ -777,7 +765,7 @@
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal-on-scroll">
         <a href="../en/blog/turkey-rent-increase-rate-current.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="../assets/images/makale/kira-artis-orani.jpg" alt="Turkey Rent Increase Rate December 2026: 31.13% (Current Table)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Rent &amp; Law &middot; December 25, 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Turkey Rent Increase Rate December 2026: 31.13% (Current Table)</h3>
@@ -787,7 +775,7 @@
         </a>
 
         <a href="../en/blog/turkey-title-deed-secure-payment-system-how-it-works-2026.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="../assets/images/makale/guvenli-odeme.jpg" alt="Turkey's Secure Payment System for Property Sales: Steps for Seller and Buyer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Rent &amp; Law &middot; December 14, 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Turkey's Secure Payment System for Property Sales: Steps for Seller and Buyer</h3>
@@ -797,7 +785,7 @@
         </a>
 
         <a href="../en/blog/turkey-commercial-plot-flats-loan-title-and-property-tax.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="../assets/images/makale/ticari-konut.jpg" alt="Buying a 1+1 or 2+1 Unit on a Commercial Plot: Loan, Title Type and Tax" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Mortgage &amp; Costs &middot; December 14, 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Buying a 1+1 or 2+1 Unit on a Commercial Plot: Loan, Title Type and Tax</h3>
@@ -807,7 +795,7 @@
         </a>
 
         <a href="../en/blog/valuation-report-for-turkish-citizenship-by-property-webtapu-guide-2026.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-passport"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="../assets/images/makale/degerleme-raporu.jpg" alt="Valuation Report for Turkish Citizenship by Property: How It Works, Step by Step" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Citizenship &middot; December 10, 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Valuation Report for Turkish Citizenship by Property: How It Works, Step by Step</h3>
@@ -817,7 +805,7 @@
         </a>
 
         <a href="../en/blog/where-foreigners-buy-property-in-turkey-istanbul-antalya-ankara-2026.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="../assets/images/makale/yabancilara-satis.jpg" alt="Where Do Foreigners Buy Property in Turkey? Istanbul, Antalya and Ankara (TÜİK November 2026)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Market Report &middot; December 25, 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Where Do Foreigners Buy Property in Turkey? Istanbul, Antalya and Ankara (TÜİK November 2026)</h3>
@@ -827,7 +815,7 @@
         </a>
 
         <a href="../en/blog/bddk-decision-11604-second-home-mortgage-single-owners.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="../assets/images/makale/ikinci-konut-kredisi.jpg" alt="BDDK November 2026 Decision: Can Single-Home Owners Get a Mortgage for a Second Home?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Mortgage &amp; Costs &middot; November 25, 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">BDDK November 2026 Decision: Can Single-Home Owners Get a Mortgage for a Second Home?</h3>
@@ -863,8 +851,8 @@
 
         <div class="portfolio-card glass-panel rounded-3xl overflow-hidden relative border border-slate-700/60 hover:border-champagne/60 transition-all duration-500 shadow-2xl flex flex-col justify-between group min-h-[380px] sm:min-h-[390px]">
           <div class="absolute inset-0 overflow-hidden bg-navy-dark">
-            <img loading="lazy" decoding="async" data-field="image" src="../assets/images/luxury_residence_ankara-640.jpg" alt="Private Portfolio 1" class="w-full h-full object-cover filter blur-2xl brightness-40 contrast-125 scale-125 group-hover:scale-130 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-navy-dark/80 backdrop-blur-xl"></div>
+            <img loading="lazy" decoding="async" data-field="image" src="../assets/images/portfoy/malikane.jpg" alt="Private Portfolio 1" class="w-full h-full object-cover scale-105 group-hover:scale-110 transition-transform duration-700" />
+            <div class="pf-shade"></div>
           </div>
           <div class="relative z-10 flex flex-col items-center justify-center p-6 sm:p-8 text-center flex-grow">
             <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-champagne/15 border border-champagne text-champagne flex items-center justify-center mb-4 sm:mb-5 shadow-2xl group-hover:scale-110 transition-transform duration-300">
@@ -885,8 +873,8 @@
 
         <div class="portfolio-card glass-panel rounded-3xl overflow-hidden relative border border-slate-700/60 hover:border-champagne/60 transition-all duration-500 shadow-2xl flex flex-col justify-between group min-h-[380px] sm:min-h-[390px]" style="transition-delay: 150ms;">
           <div class="absolute inset-0 overflow-hidden bg-navy-dark">
-            <img loading="lazy" decoding="async" data-field="image" src="../assets/images/luxury_residence_ankara-640.jpg" alt="Private Portfolio 2" class="w-full h-full object-cover filter blur-2xl brightness-40 contrast-125 scale-125 hue-rotate-30 group-hover:scale-130 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-navy-dark/80 backdrop-blur-xl"></div>
+            <img loading="lazy" decoding="async" data-field="image" src="../assets/images/portfoy/arsa.jpg" alt="Private Portfolio 2" class="w-full h-full object-cover scale-105 group-hover:scale-110 transition-transform duration-700" />
+            <div class="pf-shade"></div>
           </div>
           <div class="relative z-10 flex flex-col items-center justify-center p-6 sm:p-8 text-center flex-grow">
             <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-champagne/15 border border-champagne text-champagne flex items-center justify-center mb-4 sm:mb-5 shadow-2xl group-hover:scale-110 transition-transform duration-300">
@@ -907,8 +895,8 @@
 
         <div class="portfolio-card glass-panel rounded-3xl overflow-hidden relative border border-slate-700/60 hover:border-champagne/60 transition-all duration-500 shadow-2xl flex flex-col justify-between group min-h-[380px] sm:min-h-[390px]" style="transition-delay: 300ms;">
           <div class="absolute inset-0 overflow-hidden bg-navy-dark">
-            <img loading="lazy" decoding="async" data-field="image" src="../assets/images/luxury_residence_ankara-640.jpg" alt="Private Portfolio 3" class="w-full h-full object-cover filter blur-2xl brightness-40 contrast-125 scale-125 -hue-rotate-30 group-hover:scale-130 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-navy-dark/80 backdrop-blur-xl"></div>
+            <img loading="lazy" decoding="async" data-field="image" src="../assets/images/portfoy/sehir.jpg" alt="Private Portfolio 3" class="w-full h-full object-cover scale-105 group-hover:scale-110 transition-transform duration-700" />
+            <div class="pf-shade"></div>
           </div>
           <div class="relative z-10 flex flex-col items-center justify-center p-6 sm:p-8 text-center flex-grow">
             <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-champagne/15 border border-champagne text-champagne flex items-center justify-center mb-4 sm:mb-5 shadow-2xl group-hover:scale-110 transition-transform duration-300">
@@ -928,6 +916,8 @@
         </div>
 
       </div>
+
+      <p class="text-xs text-titanium-muted text-center mt-4">Images are illustrative.</p>
 
       <div class="mt-12 reveal-on-scroll">
         <h3 class="font-cinzel text-lg sm:text-2xl font-bold text-titanium text-center mb-5">My open listings</h3>
@@ -1350,7 +1340,7 @@
 
   <!-- Main JavaScript Engine -->
   <script src="../assets/js/video-player.js?v=20260925_1"></script>
-  <script src="../assets/js/main.js?v=20261228_1"></script>
+  <script src="../assets/js/main.js?v=20261228_2"></script>
 
 </body>
 </html>

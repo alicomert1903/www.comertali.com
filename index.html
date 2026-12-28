@@ -75,7 +75,7 @@
   </script>
 
   <!-- Custom Design System CSS -->
-  <link rel="stylesheet" href="assets/css/custom.css?v=20261228_1" />
+  <link rel="stylesheet" href="assets/css/custom.css?v=20261228_2" />
 
   <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
   <script src="assets/js/consent.js?v=20261226_1"></script>
@@ -674,7 +674,7 @@
         </p>
       </div>
 
-      <div id="videoGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal-on-scroll"></div>
+      <div id="videoGalleryGrid" class="vg reveal-on-scroll"></div>
       <div class="text-center mt-10">
         <a href="https://www.instagram.com/alicomert.realestate" target="_blank" rel="noopener" class="inline-flex items-center text-champagne font-bold text-sm hover:underline">
           <i class="fab fa-instagram mr-2"></i>Tüm videolar Instagram'da <i class="fas fa-arrow-right ml-2 text-xs"></i>
@@ -702,45 +702,31 @@
   <!-- ==========================================================================
        ANKARA PİYASA NOTU (GÜNCEL GÖRÜNÜM)
        ========================================================================== -->
-  <section id="market-note" class="py-12 sm:py-16 bg-navy border-t border-slate-800/80 relative">
+<!-- HOME_MARKET_START -->
+  <section id="market-note" class="py-16 sm:py-20 relative">
     <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
-      <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-champagne/30 shadow-xl relative overflow-hidden flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-        <div class="absolute -right-10 -top-10 text-champagne/5 text-9xl font-serif">
-          <i class="fas fa-chart-line"></i>
-        </div>
-        
-        <div class="relative z-10 md:w-1/3">
-          <span class="text-[10px] sm:text-[11px] font-bold tracking-widest uppercase text-champagne font-cinzel block mb-1">GDOS Piyasa İzleme M.</span>
-          <h2 class="font-cinzel text-xl sm:text-2xl font-bold text-titanium">Ankara Piyasa Notu</h2>
-          <p class="text-xs text-titanium-muted mt-2">Güncelleme: <span class="text-titanium font-semibold">25 Aralık 2026</span></p>
-        </div>
-
-        <div class="relative z-10 md:w-2/3 border-l-0 md:border-l border-slate-700/60 pt-4 md:pt-0 pl-0 md:pl-8 flex flex-col gap-3">
-          <div class="flex items-start gap-3">
-            <i class="fas fa-arrow-down text-amber-400 text-[10px] mt-1"></i>
-            <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed font-sans">
-              <strong class="text-titanium font-medium">Ankara konut satışı:</strong> Kasım 2026'da 11.517 konut satıldı; geçen yılın aynı ayına göre %9,9 az.
-            </p>
-          </div>
-          <div class="flex items-start gap-3">
-            <i class="fas fa-arrow-up text-emerald-400 text-[10px] mt-1"></i>
-            <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed font-sans">
-              <strong class="text-titanium font-medium">Sıfır ve ikinci el ayrışıyor:</strong> İlk el satış %16,6 artarak 4.143'e çıktı, ikinci el %20,1 azalarak 7.374'e indi.
-            </p>
-          </div>
-          <div class="flex items-start gap-3">
-            <i class="fas fa-percent text-champagne text-[10px] mt-1"></i>
-            <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed font-sans">
-              <strong class="text-titanium font-medium">Kira artış tavanı:</strong> Aralık yenilemelerinde %31,13. <a href="blog/kira-artis-orani-guncel.html" class="text-champagne hover:underline">Güncel tablo</a>
-            </p>
-          </div>
-        </div>
+      <div class="mk-head"><span class="font-cinzel">Resmî verilerle</span><h2 class="font-cinzel">Ankara'da bu ay</h2><p>Kasım 2026 verileri, geçen yılın aynı ayıyla karşılaştırmalı.</p></div>
+      <div class="mk-tiles"><div class="mk-tile"><span>Konut fiyatı</span><strong><span class="chg up">▲ %19,3</span></strong><small>son bir yılda · ▲ %0,2 geçen aya göre</small></div><div class="mk-tile"><span>Yeni kiralar</span><strong><span class="chg up">▲ %23,3</span></strong><small>son bir yılda · ▼ %0,1 geçen aya göre</small></div><div class="mk-tile"><span>Yılbaşından beri</span><strong>118.948</strong><small>konut satıldı · ▼ %8,5</small></div><div class="mk-tile"><span>Kira artış tavanı</span><strong>%31,13</strong><small>Aralık 2026 yenilemeleri · <a href="blog/kira-artis-orani-guncel.html">Güncel kira tablosu</a></small></div></div>
+      <div class="mk-grid">
+        <figure class="mk-panel"><figcaption>Aylık konut satışı</figcaption><div class="mk-legend"><span><i class="k-prev"></i>2025</span><span><i class="k-now"></i>2026</span></div>
+          <div class="mk-plot"><svg viewBox="0 0 640 250" role="img" aria-label="Aylık konut satışı, 2025 / 2026"><line x1="58" x2="592" y1="220" y2="220" class="g"/><text x="50" y="224" text-anchor="end">0</text><line x1="58" x2="592" y1="179.20000000000002" y2="179.20000000000002" class="g"/><text x="50" y="183.20000000000002" text-anchor="end">5.000</text><line x1="58" x2="592" y1="138.39999999999998" y2="138.39999999999998" class="g"/><text x="50" y="142.39999999999998" text-anchor="end">10.000</text><line x1="58" x2="592" y1="97.60000000000001" y2="97.60000000000001" class="g"/><text x="50" y="101.60000000000001" text-anchor="end">15.000</text><line x1="58" x2="592" y1="56.79999999999999" y2="56.79999999999999" class="g"/><text x="50" y="60.79999999999999" text-anchor="end">20.000</text><line x1="58" x2="592" y1="16" y2="16" class="g"/><text x="50" y="20" text-anchor="end">25.000</text><text x="58" y="242" text-anchor="middle">Oca</text><text x="106.54545454545455" y="242" text-anchor="middle">Şub</text><text x="155.0909090909091" y="242" text-anchor="middle">Mar</text><text x="203.63636363636363" y="242" text-anchor="middle">Nis</text><text x="252.1818181818182" y="242" text-anchor="middle">May</text><text x="300.72727272727275" y="242" text-anchor="middle">Haz</text><text x="349.27272727272725" y="242" text-anchor="middle">Tem</text><text x="397.8181818181818" y="242" text-anchor="middle">Ağu</text><text x="446.3636363636364" y="242" text-anchor="middle">Eyl</text><text x="494.90909090909093" y="242" text-anchor="middle">Eki</text><text x="543.4545454545455" y="242" text-anchor="middle">Kas</text><text x="592" y="242" text-anchor="middle">Ara</text><line class="cross" x1="0" x2="0" y1="16" y2="220"/><polyline class="l-prev" points="58.0,136.5 106.5,131.4 155.1,136.4 203.6,130.4 252.2,121.6 300.7,142.5 349.3,117.3 397.8,117.7 446.4,109.9 494.9,99.3 543.5,115.7 592.0,28.9"/><polyline class="l-now" points="58.0,136.7 106.5,126.9 155.1,136.5 203.6,124.7 252.2,154.5 300.7,126.4 349.3,141.3 397.8,131.5 446.4,118.8 494.9,126.0 543.5,126.0"/><circle class="d-now" cx="543.4545454545455" cy="126.02128" r="5"/><text class="lab" x="545.4545454545455" y="147.02128" text-anchor="middle">11.517</text><rect x="34" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Ocak" data-x="58" data-a="10.236" data-b="10.207"><title>Ocak: 2025 10.236, 2026 10.207</title></rect><rect x="82.54545454545455" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Şubat" data-x="106.54545454545455" data-a="10.857" data-b="11.407"><title>Şubat: 2025 10.857, 2026 11.407</title></rect><rect x="131.0909090909091" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Mart" data-x="155.0909090909091" data-a="10.251" data-b="10.236"><title>Mart: 2025 10.251, 2026 10.236</title></rect><rect x="179.63636363636363" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Nisan" data-x="203.63636363636363" data-a="10.978" data-b="11.680"><title>Nisan: 2025 10.978, 2026 11.680</title></rect><rect x="228.1818181818182" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Mayıs" data-x="252.1818181818182" data-a="12.058" data-b="8.021"><title>Mayıs: 2025 12.058, 2026 8.021</title></rect><rect x="276.72727272727275" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Haziran" data-x="300.72727272727275" data-a="9.492" data-b="11.468"><title>Haziran: 2025 9.492, 2026 11.468</title></rect><rect x="325.27272727272725" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Temmuz" data-x="349.27272727272725" data-a="12.590" data-b="9.640"><title>Temmuz: 2025 12.590, 2026 9.640</title></rect><rect x="373.8181818181818" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Ağustos" data-x="397.8181818181818" data-a="12.534" data-b="10.851"><title>Ağustos: 2025 12.534, 2026 10.851</title></rect><rect x="422.3636363636364" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Eylül" data-x="446.3636363636364" data-a="13.489" data-b="12.406"><title>Eylül: 2025 13.489, 2026 12.406</title></rect><rect x="470.90909090909093" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Ekim" data-x="494.90909090909093" data-a="14.786" data-b="11.515"><title>Ekim: 2025 14.786, 2026 11.515</title></rect><rect x="519.4545454545455" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Kasım" data-x="543.4545454545455" data-a="12.781" data-b="11.517"><title>Kasım: 2025 12.781, 2026 11.517</title></rect><rect x="568" y="0" width="48" height="250" fill="transparent" tabindex="0" data-m="Aralık" data-x="592" data-a="23.418" data-b=""><title>Aralık: 2025 23.418</title></rect></svg><div class="mk-tip" hidden data-y0="2025" data-y1="2026"></div></div>
+          <details><summary>Rakamları tablo olarak göster</summary><table><thead><tr><th>Ay</th><th>2025</th><th>2026</th></tr></thead><tbody><tr><th scope="row">Ocak</th><td>10.236</td><td>10.207</td></tr><tr><th scope="row">Şubat</th><td>10.857</td><td>11.407</td></tr><tr><th scope="row">Mart</th><td>10.251</td><td>10.236</td></tr><tr><th scope="row">Nisan</th><td>10.978</td><td>11.680</td></tr><tr><th scope="row">Mayıs</th><td>12.058</td><td>8.021</td></tr><tr><th scope="row">Haziran</th><td>9.492</td><td>11.468</td></tr><tr><th scope="row">Temmuz</th><td>12.590</td><td>9.640</td></tr><tr><th scope="row">Ağustos</th><td>12.534</td><td>10.851</td></tr><tr><th scope="row">Eylül</th><td>13.489</td><td>12.406</td></tr><tr><th scope="row">Ekim</th><td>14.786</td><td>11.515</td></tr><tr><th scope="row">Kasım</th><td>12.781</td><td>11.517</td></tr><tr><th scope="row">Aralık</th><td>23.418</td><td>–</td></tr></tbody></table></details>
+        </figure>
+        <div class="mk-panel"><p class="mk-cap">Kasım ayı: geçen yıl ve bu yıl</p><div class="mk-legend"><span><i class="k-prev"></i>2025</span><span><i class="k-now"></i>2026</span></div><div class="mk-row"><div class="mk-row-h"><strong>Toplam satış</strong><span class="chg down">▼ %9,9</span></div>
+          <div class="mk-bar"><i class="k-prev" style="width:80.0%"></i><span>12.781</span></div>
+          <div class="mk-bar"><i class="k-now" style="width:72.1%"></i><span>11.517</span></div></div><div class="mk-row"><div class="mk-row-h"><strong>Sıfır konut</strong><span class="chg up">▲ %16,6</span></div>
+          <div class="mk-bar"><i class="k-prev" style="width:22.2%"></i><span>3.554</span></div>
+          <div class="mk-bar"><i class="k-now" style="width:25.9%"></i><span>4.143</span></div></div><div class="mk-row"><div class="mk-row-h"><strong>İkinci el</strong><span class="chg down">▼ %20,1</span></div>
+          <div class="mk-bar"><i class="k-prev" style="width:57.8%"></i><span>9.227</span></div>
+          <div class="mk-bar"><i class="k-now" style="width:46.2%"></i><span>7.374</span></div></div><div class="mk-row"><div class="mk-row-h"><strong>Kredili satış</strong><span class="chg down">▼ %4,8</span></div>
+          <div class="mk-bar"><i class="k-prev" style="width:15.8%"></i><span>2.518</span></div>
+          <div class="mk-bar"><i class="k-now" style="width:15.0%"></i><span>2.396</span></div></div></div>
       </div>
-      <div class="text-center mt-6">
-        <span class="text-[10px] text-titanium-muted/70 italic font-sans">Kaynak: <a href="https://veriportali.tuik.gov.tr/tr/press/58349" target="_blank" rel="noopener" class="underline">TÜİK konut satış istatistikleri, Kasım 2026</a> ve <a href="https://veriportali.tuik.gov.tr/tr/databrowser/tuik/TR,DF_SATIS_SEKLI_DURUMU_ILILCE_V3,1.0" target="_blank" rel="noopener" class="underline">il tablosu</a>. Tek aylık veri eğilim göstermez.</span>
-      </div>
+      <div class="mk-say"><p><strong>Alıcıysanız</strong>Ankara'da fiyatlar bir yılda %19,3 arttı. Türkiye genelinde fiyat artışı enflasyonun gerisinde kaldı. İkinci elde satışların azalması pazarlık payı doğurabilir.</p><p><strong>Satıcıysanız</strong>Sıfır konut satışı artarken ikinci el geriledi. Doğru fiyat ve iyi bir sunum bu dönemde daha önemli.</p></div>
+      <p class="mk-src">Kaynak: <a href="https://veriportali.tuik.gov.tr/tr/press/58349" target="_blank" rel="noopener">TÜİK konut satışları</a>, <a href="https://veriportali.tuik.gov.tr/tr/databrowser/tuik/TR,DF_SATIS_SEKLI_DURUMU_ILILCE_V3,1.0" target="_blank" rel="noopener">il tablosu</a>, <a href="https://tcmb.gov.tr/wps/wcm/connect/8bbac42a-c854-4c58-8b0c-e7e55c35ec2d/KFE.pdf?MOD=AJPERES" target="_blank" rel="noopener">Merkez Bankası Konut Fiyat Endeksi</a>. Tek aylık veri eğilim göstermez.</p>
     </div>
   </section>
+  <!-- HOME_MARKET_END -->
 
   <!-- Hizmet bölgeleri -->
   <section id="areas" class="py-10 sm:py-14 bg-navy border-t border-slate-800/80">
@@ -896,7 +882,7 @@
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 reveal-on-scroll">
         <a href="blog/kira-artis-orani-guncel.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="assets/images/makale/kira-artis-orani.jpg" alt="Kira Artış Oranı Aralık 2026: %31,13 (Güncel Tablo)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Kira ve Hukuk &middot; 25 Aralık 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Kira Artış Oranı Aralık 2026: %31,13 (Güncel Tablo)</h3>
@@ -906,7 +892,7 @@
         </a>
 
         <a href="blog/tapuda-guvenli-odeme-sistemi-nasil-kullanilir-2026.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="assets/images/makale/guvenli-odeme.jpg" alt="Tapuda Güvenli Ödeme Sistemi 2026: Satıcı ve Alıcı Adım Adım Ne Yapar?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Kira ve Hukuk &middot; 14 Aralık 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Tapuda Güvenli Ödeme Sistemi 2026: Satıcı ve Alıcı Adım Adım Ne Yapar?</h3>
@@ -916,7 +902,7 @@
         </a>
 
         <a href="blog/ticari-arsada-1-1-2-1-daire-ticari-konut-kredisi-2026.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="assets/images/makale/ticari-konut.jpg" alt="Ticari Arsadaki 1+1 ve 2+1 Daire Almadan Önce: Kredi, Tapu Niteliği ve Vergi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Konut Kredisi ve Masraflar &middot; 14 Aralık 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Ticari Arsadaki 1+1 ve 2+1 Daire Almadan Önce: Kredi, Tapu Niteliği ve Vergi</h3>
@@ -926,7 +912,7 @@
         </a>
 
         <a href="blog/vatandaslik-degerleme-raporu-webtapu-12-ay-kurali-2026.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-passport"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="assets/images/makale/degerleme-raporu.jpg" alt="Vatandaşlık İçin Değerleme Raporu: WebTapu'dan Başvuru, 12 Ay Kuralı ve Dikkat Edilecekler" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Vatandaşlık &middot; 10 Aralık 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Vatandaşlık İçin Değerleme Raporu: WebTapu'dan Başvuru, 12 Ay Kuralı ve Dikkat Edilecekler</h3>
@@ -936,7 +922,7 @@
         </a>
 
         <a href="blog/yabancilar-nerede-konut-aliyor-istanbul-antalya-ankara-2026.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="assets/images/makale/yabancilara-satis.jpg" alt="Yabancılar Türkiye'de Nerede Konut Alıyor? İstanbul, Antalya ve Ankara (Kasım 2026 TÜİK)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Piyasa Raporu &middot; 25 Aralık 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">Yabancılar Türkiye'de Nerede Konut Alıyor? İstanbul, Antalya ve Ankara (Kasım 2026 TÜİK)</h3>
@@ -946,7 +932,7 @@
         </a>
 
         <a href="blog/bddk-11604-kasim-2026-tek-evi-olana-ikinci-konut-kredisi.html" class="glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 flex flex-col group">
-          <div class="relative aspect-video bg-navy-dark overflow-hidden"><div class="w-full h-full bg-gradient-to-br from-navy-light to-navy-dark flex items-center justify-center text-champagne/50 text-4xl"><i class="fas fa-newspaper"></i></div></div>
+          <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="assets/images/makale/ikinci-konut-kredisi.jpg" alt="BDDK Kasım 2026 Kararı: Tek Evi Olan İkinci Konut İçin Kredi Alabilir mi?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-[10px] uppercase tracking-widest text-champagne font-bold font-cinzel mb-2">Konut Kredisi ve Masraflar &middot; 25 Kasım 2026</span>
             <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium leading-snug">BDDK Kasım 2026 Kararı: Tek Evi Olan İkinci Konut İçin Kredi Alabilir mi?</h3>
@@ -987,8 +973,8 @@
         <!-- Confidential Card #01 (content/portfolio.json -> cards[0]) -->
         <div class="portfolio-card glass-panel rounded-3xl overflow-hidden relative border border-slate-700/60 hover:border-champagne/60 transition-all duration-500 shadow-2xl flex flex-col justify-between group min-h-[380px] sm:min-h-[390px]">
           <div class="absolute inset-0 overflow-hidden bg-navy-dark">
-            <img loading="lazy" decoding="async" data-field="image" src="assets/images/luxury_residence_ankara-640.jpg" alt="Özel Portföy 1" class="w-full h-full object-cover filter blur-2xl brightness-40 contrast-125 scale-125 group-hover:scale-130 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-navy-dark/80 backdrop-blur-xl"></div>
+            <img loading="lazy" decoding="async" data-field="image" src="assets/images/portfoy/malikane.jpg" alt="Özel Portföy 1" class="w-full h-full object-cover scale-105 group-hover:scale-110 transition-transform duration-700" />
+            <div class="pf-shade"></div>
           </div>
 
           <div class="relative z-10 flex flex-col items-center justify-center p-6 sm:p-8 text-center flex-grow">
@@ -1013,8 +999,8 @@
         <!-- Confidential Card #02 (content/portfolio.json -> cards[1]) -->
         <div class="portfolio-card glass-panel rounded-3xl overflow-hidden relative border border-slate-700/60 hover:border-champagne/60 transition-all duration-500 shadow-2xl flex flex-col justify-between group min-h-[380px] sm:min-h-[390px]" style="transition-delay: 150ms;">
           <div class="absolute inset-0 overflow-hidden bg-navy-dark">
-            <img loading="lazy" decoding="async" data-field="image" src="assets/images/luxury_residence_ankara-640.jpg" alt="Özel Portföy 2" class="w-full h-full object-cover filter blur-2xl brightness-40 contrast-125 scale-125 hue-rotate-30 group-hover:scale-130 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-navy-dark/80 backdrop-blur-xl"></div>
+            <img loading="lazy" decoding="async" data-field="image" src="assets/images/portfoy/arsa.jpg" alt="Özel Portföy 2" class="w-full h-full object-cover scale-105 group-hover:scale-110 transition-transform duration-700" />
+            <div class="pf-shade"></div>
           </div>
 
           <div class="relative z-10 flex flex-col items-center justify-center p-6 sm:p-8 text-center flex-grow">
@@ -1039,8 +1025,8 @@
         <!-- Confidential Card #03 (content/portfolio.json -> cards[2]) -->
         <div class="portfolio-card glass-panel rounded-3xl overflow-hidden relative border border-slate-700/60 hover:border-champagne/60 transition-all duration-500 shadow-2xl flex flex-col justify-between group min-h-[380px] sm:min-h-[390px]" style="transition-delay: 300ms;">
           <div class="absolute inset-0 overflow-hidden bg-navy-dark">
-            <img loading="lazy" decoding="async" data-field="image" src="assets/images/luxury_residence_ankara-640.jpg" alt="Özel Portföy 3" class="w-full h-full object-cover filter blur-2xl brightness-40 contrast-125 scale-125 -hue-rotate-30 group-hover:scale-130 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-navy-dark/80 backdrop-blur-xl"></div>
+            <img loading="lazy" decoding="async" data-field="image" src="assets/images/portfoy/sehir.jpg" alt="Özel Portföy 3" class="w-full h-full object-cover scale-105 group-hover:scale-110 transition-transform duration-700" />
+            <div class="pf-shade"></div>
           </div>
 
           <div class="relative z-10 flex flex-col items-center justify-center p-6 sm:p-8 text-center flex-grow">
@@ -1063,6 +1049,8 @@
         </div>
 
       </div>
+
+      <p class="text-xs text-titanium-muted text-center mt-4">Görseller temsilîdir.</p>
 
       <div class="mt-12 reveal-on-scroll">
         <h3 class="font-cinzel text-lg sm:text-2xl font-bold text-titanium text-center mb-5">Açık ilanlarım</h3>
@@ -1558,7 +1546,7 @@
 
   <!-- Main JavaScript Engine -->
   <script src="assets/js/video-player.js?v=20260925_1"></script>
-  <script src="assets/js/main.js?v=20261228_1"></script>
+  <script src="assets/js/main.js?v=20261228_2"></script>
 
 </body>
 </html>

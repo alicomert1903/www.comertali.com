@@ -22,6 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initMarketItems();
   initNewsStrip();
   initValueFab();
+  initMarketChart();
   initVideoGallery();
   initGA4Events(); // GDOS Analytics — must run last (after all elements are bound)
 });
@@ -800,7 +801,7 @@ function extractInstagramId(url) {
   return match ? match[1] : null;
 }
 
-const GALLERY_MAX_ITEMS = 6;
+const GALLERY_MAX_ITEMS = 7;
 
 function initVideoGallery() {
   const section = document.getElementById("video-gallery");
@@ -825,64 +826,22 @@ function initVideoGallery() {
         .slice(0, GALLERY_MAX_ITEMS);
       if (!videos.length) return;
 
-      grid.innerHTML = videos.map(video => {
-        // Sitedeki ev turu videosu: kart, videonun oynatıldığı ilan sayfasına götürür.
-        if (video.page) {
-          const t = escapeAttr(isEn ? (video.title_en || video.title) : video.title);
-          return `<a href="${escapeAttr(video.page)}#video" class="glass-panel rounded-3xl overflow-hidden border border-champagne/50 hover:border-champagne transition-all duration-300 text-left group block">
-            <div class="relative aspect-video bg-navy-dark overflow-hidden"><img src="${escapeAttr(video.thumbnail)}" alt="${t}" class="w-full h-full object-cover" loading="lazy" />
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy-dark/85 border border-champagne/40 text-[10px] font-bold text-champagne"><i class="fas fa-house mr-1.5"></i>${isEn ? "House tour" : "Ev turu"}</span>
-            <span class="absolute inset-0 m-auto w-14 h-14 rounded-full bg-champagne/90 text-navy-dark flex items-center justify-center"><i class="fas fa-play ml-0.5"></i></span></div>
-            <div class="p-5"><h3 class="text-sm font-bold text-titanium leading-snug">${t}</h3><p class="text-xs text-titanium-muted mt-2">${escapeAttr(isEn ? (video.description_en || "") : (video.description || ""))}</p></div></a>`;
-        }
+      // İlk video geniş ve öne çıkan; diğerleri dikey afiş.
+      grid.innerHTML = videos.map((video, i) => {
         const isIg = Boolean(video.igId);
-        // EN sayfada _en alanı yoksa TR metni göstermek yerine nötr bir başlık kullanıyoruz.
-        const rawTitle = isEn ? (video.title_en || (isIg ? "Instagram Reel" : "Video")) : (video.title || "Video");
-        const rawDesc = isEn ? (video.description_en || "") : (video.description || "");
-        const title = escapeAttr(rawTitle);
-        const desc = escapeAttr(rawDesc);
-        const thumb = isIg
-          ? (video.thumbnail || "")
-          : `https://img.youtube.com/vi/${video.ytId}/hqdefault.jpg`;
-        const onclick = isIg
-          ? `window.openInstagramModal('${video.igId}')`
-          : `window.openYoutubeModal('${video.ytId}')`;
-        const thumbHtml = thumb
-          ? `<img src="${escapeAttr(thumb)}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />`
-          : `<div class="w-full h-full flex items-center justify-center text-champagne/40 text-4xl"><i class="fab fa-instagram"></i></div>`;
-        const badge = isIg
-          ? `<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy-dark/85 border border-champagne/40 text-[10px] font-bold text-champagne flex items-center"><i class="fab fa-instagram mr-1.5"></i>Reel</span>`
-          : "";
-        // Telifli müzik nedeniyle Instagram'ın sitede oynatmaya izin vermediği Reel'ler
-        // (videos.json'da external: true): oynatıcı modalı yerine doğrudan Instagram yeni sekmede açılır.
-        const isExternal = isIg && Boolean(video.external);
-        const cardClass = "glass-panel rounded-3xl overflow-hidden border border-slate-700/60 hover:border-champagne/60 transition-all duration-300 text-left group block";
-        const openTag = isExternal
-          ? `<a href="${escapeAttr(video.url || video.youtube_url)}" target="_blank" rel="noopener" class="${cardClass}">`
-          : `<button type="button" onclick="${onclick}" class="${cardClass}">`;
-        const closeTag = isExternal ? "</a>" : "</button>";
-        const icon = isExternal ? "fa-arrow-up-right-from-square text-lg" : "fa-play ml-0.5";
-        const externalPill = isExternal
-          ? `<span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-navy-dark/85 border border-champagne/40 text-[10px] font-bold text-titanium">${isEn ? "Watch on Instagram" : "Instagram'da izle"}</span>`
-          : "";
-        return `
-          ${openTag}
-            <div class="relative aspect-video bg-navy-dark overflow-hidden">
-              ${thumbHtml}
-              ${badge}
-              ${externalPill}
-              <div class="absolute inset-0 bg-navy-dark/30 group-hover:bg-navy-dark/10 transition-colors flex items-center justify-center">
-                <span class="w-14 h-14 rounded-full bg-champagne/90 text-navy-dark flex items-center justify-center text-xl shadow-xl group-hover:scale-110 transition-transform duration-300">
-                  <i class="fas ${icon}"></i>
-                </span>
-              </div>
-            </div>
-            <div class="p-5">
-              <h3 class="font-cinzel text-sm sm:text-base font-bold text-titanium">${title}</h3>
-              ${desc ? `<p class="text-xs text-titanium-muted mt-1.5 leading-relaxed font-sans">${desc}</p>` : ""}
-            </div>
-          ${closeTag}
-        `;
+        const title = escapeAttr(isEn ? (video.title_en || (isIg ? "Instagram Reel" : "Video")) : (video.title || "Video"));
+        const desc = escapeAttr(isEn ? (video.description_en || "") : (video.description || ""));
+        const thumb = video.ytId ? `https://img.youtube.com/vi/${video.ytId}/hqdefault.jpg` : (video.thumbnail || "");
+        const isExternal = isIg && Boolean(video.external); // Instagram'ın sitede oynatmadığı Reel'ler
+        const badge = video.page ? (isEn ? "House tour" : "Ev turu") : isExternal ? (isEn ? "Watch on Instagram" : "Instagram'da izle") : (isIg ? "Reel" : "Video");
+        const inner = `${thumb ? `<img src="${escapeAttr(thumb)}" alt="" loading="lazy" />` : ""}
+          <span class="vg-play"><i class="fas ${isExternal ? "fa-arrow-up-right-from-square" : "fa-play"}"></i></span>
+          <span class="vg-text"><em class="vg-badge">${badge}</em><strong>${title}</strong>${i === 0 && desc ? `<small>${desc}</small>` : ""}</span>`;
+        const cls = `vg-item${i === 0 ? " vg-main" : ""}`;
+        if (video.page) return `<a href="${escapeAttr(video.page)}#video" class="${cls}">${inner}</a>`;
+        if (isExternal) return `<a href="${escapeAttr(video.url || video.youtube_url)}" target="_blank" rel="noopener" class="${cls}">${inner}</a>`;
+        const onclick = isIg ? `window.openInstagramModal('${video.igId}')` : `window.openYoutubeModal('${video.ytId}')`;
+        return `<button type="button" onclick="${onclick}" class="${cls}">${inner}</button>`;
       }).join("");
 
       section.classList.remove("hidden");
@@ -943,4 +902,42 @@ function initValueFab() {
   const update = () => fab.classList.toggle("over-hero", hero.getBoundingClientRect().bottom > window.innerHeight * 0.75);
   update();
   window.addEventListener("scroll", update, { passive: true });
+}
+
+/* "Ankara'da bu ay" çizgi grafiği: ayın üstüne gelince iki yılın rakamı görünür. */
+function initMarketChart() {
+  const plot = document.querySelector(".mk-plot");
+  if (!plot) return;
+  const tip = plot.querySelector(".mk-tip");
+  const cross = plot.querySelector(".cross");
+  const show = r => {
+    const x = Number(r.dataset.x);
+    tip.replaceChildren();
+    const h = document.createElement("strong");
+    h.textContent = r.dataset.m;
+    tip.append(h);
+    [["k-prev", tip.dataset.y0, r.dataset.a], ["k-now", tip.dataset.y1, r.dataset.b]].forEach(([k, y, v]) => {
+      if (!v) return;
+      const row = document.createElement("span");
+      const key = document.createElement("i");
+      key.className = k;
+      row.append(key, `${y}: ${v}`);
+      tip.append(row);
+    });
+    tip.style.left = Math.min(88, Math.max(14, x / 640 * 100)) + "%";
+    tip.hidden = false;
+    cross.setAttribute("x1", x);
+    cross.setAttribute("x2", x);
+    cross.style.opacity = 1;
+  };
+  const hide = () => { tip.hidden = true; cross.style.opacity = 0; };
+  plot.querySelectorAll("rect[data-m]").forEach(r => {
+    r.querySelector("title")?.remove();
+    r.setAttribute("role", "img");
+    r.setAttribute("aria-label", `${r.dataset.m}: ${tip.dataset.y0} ${r.dataset.a}${r.dataset.b ? `, ${tip.dataset.y1} ${r.dataset.b}` : ""}`);
+    r.addEventListener("pointerenter", () => show(r));
+    r.addEventListener("focus", () => show(r));
+    r.addEventListener("blur", hide);
+  });
+  plot.addEventListener("pointerleave", hide);
 }

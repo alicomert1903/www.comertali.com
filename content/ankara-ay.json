@@ -1,0 +1,24 @@
+{
+  "_note": "Ana sayfadaki 'Ankara'da bu ay' bölümü. Aylar Ocak-Aralık sırasında; henüz açıklanmayan ay null. Kaynak: TÜİK il tablosu (DF_SATIS_SEKLI_DURUMU_ILILCE_V3) ve TCMB Konut Fiyat Endeksi raporu. Yorum cümleleri rakam değişince elle güncellenir.",
+  "updated": "2026-12-27",
+  "year": 2026,
+  "month": 11,
+  "total_prev": [10236, 10857, 10251, 10978, 12058, 9492, 12590, 12534, 13489, 14786, 12781, 23418],
+  "total_now": [10207, 11407, 10236, 11680, 8021, 11468, 9640, 10851, 12406, 11515, 11517, null],
+  "compare": [
+    { "tr": "Toplam satış", "en": "All sales", "prev": 12781, "now": 11517 },
+    { "tr": "Sıfır konut", "en": "New homes", "prev": 3554, "now": 4143 },
+    { "tr": "İkinci el", "en": "Resale homes", "prev": 9227, "now": 7374 },
+    { "tr": "Kredili satış", "en": "Sales with a mortgage", "prev": 2518, "now": 2396 }
+  ],
+  "price": { "year": 19.3, "month": 0.2 },
+  "rent": { "year": 23.3, "month": -0.1 },
+  "rent_cap": { "value": 31.13, "tr": "Aralık 2026 yenilemeleri", "en": "December 2026 renewals" },
+  "comment": {
+    "buyer_tr": "Ankara'da fiyatlar bir yılda %19,3 arttı. Türkiye genelinde fiyat artışı enflasyonun gerisinde kaldı. İkinci elde satışların azalması pazarlık payı doğurabilir.",
+    "seller_tr": "Sıfır konut satışı artarken ikinci el geriledi. Doğru fiyat ve iyi bir sunum bu dönemde daha önemli.",
+    "buyer_en": "Prices in Ankara rose 19.3% in a year. Across Turkey, prices rose more slowly than inflation. Fewer resale transactions may leave room to negotiate.",
+    "seller_en": "New-home sales grew while resale fell. The right price and good presentation matter more in this period."
+  },
+  "sources": { "tuik": "https://veriportali.tuik.gov.tr/tr/press/58349", "tuik_table": "https://veriportali.tuik.gov.tr/tr/databrowser/tuik/TR,DF_SATIS_SEKLI_DURUMU_ILILCE_V3,1.0", "tcmb": "https://tcmb.gov.tr/wps/wcm/connect/8bbac42a-c854-4c58-8b0c-e7e55c35ec2d/KFE.pdf?MOD=AJPERES" }
+}
