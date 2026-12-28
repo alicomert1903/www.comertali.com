@@ -1,0 +1,41 @@
+{
+  "slug_en": "what-to-check-before-buying-home-turkey",
+  "order": 5,
+  "icon": "fa-house-circle-check",
+  "q": "Ev alırken nelere dikkat edilmeli?",
+  "q_en": "What should I check before buying a home in Turkey?",
+  "seo_title": "Ev Alırken Nelere Dikkat Edilmeli? Kapora Öncesi Kontrol Listesi",
+  "seo_title_en": "Buying a Home in Turkey: What to Check Before You Pay",
+  "description": "Kapora vermeden önce tapuda, binada ve belediyede bakılacaklar. Kat irtifakı, iskân, ipotek, aidat borcu ve ödeme günü için sırayla kontrol listesi.",
+  "description_en": "What to check at the land registry, in the building and at the municipality before a deposit: title type, permits, mortgage and dues.",
+  "short": "Kapora vermeden önce tapu kaydındaki ipotek ve şerhlere, iskânın alınıp alınmadığına, projeye aykırı bölüme ve aidat borcuna bakın. Parayı ise tapu devriyle aynı anda el değiştirecek şekilde ödeyin.",
+  "short_en": "Before paying a deposit, check the land registry for mortgages and annotations, whether there is an occupancy permit, any alterations that depart from the approved project, and unpaid building dues. Pay in a way that money and title change hands together.",
+  "body": "En pahalı hatalar evi beğendikten hemen sonra yapılır: önce kapora verilir, sonra sorulur. Sırayı ters çevirin.\n\n## Evi gezerken\n\n- **İkinci kez, başka bir saatte gidin.** Akşam trafiği, gürültü ve park yeri gündüz görünmez.\n- Su basıncını açıp bakın, dolap arkalarında ve tavan köşelerinde nem izi arayın.\n- Yöneticiyle konuşun. Aidat ne kadar, karara bağlanmış büyük onarım var mı, binanın davası var mı?\n- Dış cephe yalıtımı, kazan ve asansörün yaşı önümüzdeki yılların masrafını söyler.\n\n## Tapuda\n\nSatıcıdan güncel tapu kaydını isteyin. Bakacağınız yerler:\n\n1. **Malik.** Karşınızdaki kişi gerçekten malik mi, hisse var mı? Vekille satılıyorsa vekâletnamenin satış yetkisi içerdiğini kontrol edin.\n2. **Nitelik.** \"Kat mülkiyeti\" binanın tamamlanıp iskân alındığını gösterir. \"Kat irtifakı\" henüz o aşamada olmadığını. \"Arsa\" yazıyorsa durun ve sebebini öğrenin.\n3. **Takyidatlar.** İpotek, haciz, aile konutu şerhi, intifa hakkı.\n\n## Belediyede\n\nProjeyi görün. Kapatılmış balkon, bölünmüş daire veya eklenmiş çatı katı projeye aykırıysa sorun size geçer. Yapı kayıt belgesi varsa bunun iskân yerine geçmediğini bilin.\n\n## Kaporadan önce yazıya dökülecekler\n\n- Satış bedeli ve kalanın ne zaman, nasıl ödeneceği\n- Kredi çıkmazsa kaporanın geri verilip verilmeyeceği\n- Evin hangi eşyayla ve hangi tarihte teslim edileceği\n- Kiracı varsa durumu ([kiracı ne zaman çıkar?](ev-sahibi-kiraciyi-ne-zaman-cikarabilir.html))\n\n## Ödeme günü\n\nParayı tapudan önce göndermek de tapuyu paradan önce devretmek de bir tarafı açıkta bırakır. [Güvenli ödeme sistemi](../blog/tapuda-guvenli-odeme-sistemi-nasil-kullanilir-2026.html) bu iki işlemi aynı ana getirir. Evin fiyatına ekleyeceğiniz masrafları da [alım masrafı hesaplayıcısında](../araclar.html#alim-masrafi) önceden görün.\n\n## Bir şeyi atlayacaksanız bu olmasın\n\nBina 2000 öncesinde yapıldıysa deprem dayanımı için uzman görüşü alın. Boya, mutfak ve zemin değişir; taşıyıcı sistemin düzeltilmesi başka bir hesaptır.",
+  "body_en": "The costliest mistakes come right after someone falls in love with a home: the deposit is paid first and the questions come later. Reverse that order.\n\n## At the property\n\n- Visit twice, at different times of day.\n- Look for damp behind wardrobes and in ceiling corners, and test the water pressure.\n- Talk to the building manager: monthly dues, planned major works, any lawsuits.\n\n## At the land registry\n\n1. **Owner.** Is the person in front of you the registered owner? If an agent is selling, check that the power of attorney covers a sale.\n2. **Title type.** *Kat mülkiyeti* means the building is complete and has its occupancy permit. *Kat irtifakı* means it has not reached that stage. If the deed says *arsa* (land), stop and find out why.\n3. **Encumbrances.** Mortgage, attachment, family-home annotation, usufruct.\n\n## At the municipality\n\nAsk to see the approved project. Enclosed balconies, split flats or added attic floors that depart from it become your problem.\n\n## Put these in writing before any deposit\n\n- The price, and when and how the balance is paid\n- What happens to the deposit if the mortgage is refused\n- Handover date and what stays in the home\n- The position of any tenant ([when can a tenant be evicted?](when-can-landlord-evict-tenant-turkey.html))\n\n## On payment day\n\nSending the money before the transfer, or transferring before the money, leaves one side exposed. The [secure payment system](../blog/turkey-title-deed-secure-payment-system-how-it-works-2026.html) brings the two together. If the building dates from before 2000, get an expert opinion on its earthquake resistance.",
+  "sources": [
+    [
+      "TKGM parsel sorgu",
+      "https://parselsorgu.tkgm.gov.tr/"
+    ],
+    [
+      "WebTapu",
+      "https://webtapu.tkgm.gov.tr/"
+    ]
+  ],
+  "sources_en": [
+    [
+      "TKGM parcel query (in Turkish)",
+      "https://parselsorgu.tkgm.gov.tr/"
+    ],
+    [
+      "WebTapu",
+      "https://webtapu.tkgm.gov.tr/"
+    ]
+  ],
+  "related": [
+    "tapu-masraflari",
+    "projeden-ev-almak-mantikli-mi",
+    "hisseli-tapu-alinir-mi"
+  ],
+  "updated": "2026-12-28"
+}

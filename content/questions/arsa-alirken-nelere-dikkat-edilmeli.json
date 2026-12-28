@@ -1,0 +1,45 @@
+{
+  "slug_en": "buying-land-in-turkey-zoning-checks",
+  "order": 6,
+  "icon": "fa-map",
+  "q": "Arsa alırken tapu ve imar durumu nasıl olmalı?",
+  "q_en": "What title and zoning should land have before I buy?",
+  "seo_title": "Arsa Alırken Nelere Dikkat Edilmeli? Tapu ve İmar Durumu",
+  "seo_title_en": "Buying Land in Turkey: Title and Zoning Checks",
+  "description": "Arsa mı tarla mı, imar durumu nereden öğrenilir, emsal ne demek, düzenleme ortaklık payı ne kadar keser? Satın almadan önce bakılacak belgeler.",
+  "description_en": "Plot or farmland, where to get the zoning status, what the floor area ratio means and how much land a readjustment can take. Documents to see before you buy.",
+  "short": "En rahat alım, tapusunda \"arsa\" yazan, müstakil ve belediyeden alınmış güncel imar durumu olan parseldir. \"Tarla\" yazan yerde bugün ev yapma hakkı satın almazsınız; satıcının \"imar gelecek\" sözü de hak doğurmaz.",
+  "short_en": "The safest purchase is a parcel registered as \"arsa\" (building plot), with its own separate title and a current zoning document from the municipality. Land registered as \"tarla\" (field) does not give you a right to build a house today, and a promise that zoning is coming creates no right.",
+  "body": "Arsada fiyatı toprak değil, üzerine ne yapılabileceği belirler. Yan yana iki parselin arasında iki kat fark olabilir ve bunu yerinde bakarak anlayamazsınız.\n\n## Tapudaki tek kelime\n\n**Arsa** yazıyorsa parsel imar planı içindedir. **Tarla**, **bağ** veya **bahçe** yazıyorsa tarım arazisidir; tarım arazisinde bölme ve hisselendirme sınırlıdır. Kanun, mutlak ve marjinal tarım arazileri için asgari büyüklüğün 2 hektarın altında belirlenemeyeceğini söylüyor. \"Tarladan 500 metrekare\" satışlarının arkasında çoğunlukla bu sınır vardır.\n\n## İmar durumu belgesinde neye bakılır?\n\n| Terim | Size söylediği |\n|---|---|\n| Kullanım | Konut, ticaret, villa, sosyal tesis, yeşil alan |\n| Emsal (KAKS) | Toplam inşaat alanı. 1.000 m² arsada emsal 0,30 ise 300 m² |\n| TAKS | Binanın zeminde kaplayabileceği oran |\n| Yençok | İzin verilen en fazla yükseklik |\n| Çekme mesafesi | Yola ve komşuya bırakılacak boşluk |\n\nBelgeyi satıcıdan değil **belediyeden** alın ve tarihine bakın.\n\n## Parsel küçülebilir\n\nİmar uygulaması (halk arasında 18 uygulaması) henüz yapılmadıysa yol, park ve okul için pay kesilir. Bu kesinti parselin yüzde 45'ine kadar çıkabilir. Yani 1.000 m² diye aldığınız yer uygulamadan sonra 550 m²'ye inebilir. Satıcıya ilk sorulardan biri bu olsun: uygulama yapıldı mı?\n\n## Yerinde kontrol\n\n- Parselin köşelerini harita mühendisine göstertin. Gördüğünüz yer ile tapudaki yer aynı mı?\n- Kadastro yoluna cephesi var mı?\n- Elektrik, su ve kanalizasyon hattı ne kadar uzakta?\n- Eğim ve zemin inşaat maliyetini değiştirir.\n\n## Durup düşünmeniz gereken işaretler\n\n- \"Hisseli ama herkesin yeri belli\" ([hisseli tapu yazımız](hisseli-tapu-alinir-mi.html))\n- Kooperatif üzerinden tarım arazisi: 2026'da çıkan kanun, kooperatiflerin bu alanlarda mülk edinmesini kural olarak yasakladı, tarımsal kooperatifleri de izne bağladı.\n- Tapu yerine senet veya satış vaadi ile ödeme istenmesi\n- İmar planına karşı açılmış dava\n\nAnkara'da nereye bakmalı diye soruyorsanız: [Ankara'da yatırımlık arsa](ankarada-yatirimlik-arsa-nereden-alinir.html).",
+  "body_en": "What sets the price of land is not the soil but what may be built on it. Two neighbouring parcels can differ twofold, and you cannot see why by standing on them.\n\n## One word on the title deed\n\n**Arsa** means the parcel lies inside a zoning plan. **Tarla** (field), **bağ** (vineyard) and **bahçe** (garden) are agricultural land, where splitting and selling in shares is restricted. By law the minimum parcel size for most farmland cannot be set below 2 hectares.\n\nForeign buyers face extra rules on area, location and use, so ask the land registry about your own eligibility first.\n\n## Reading the zoning document\n\n| Term | What it tells you |\n|---|---|\n| Use | Housing, commercial, villa, social facility, green area |\n| Emsal (KAKS) | Total building area. On 1,000 m² with 0.30, that is 300 m² |\n| TAKS | Share of the plot the building may cover |\n| Yençok | Maximum height |\n\nGet the document from the **municipality**, not from the seller, and check its date.\n\n## The parcel can shrink\n\nIf the land readjustment under art. 18 of the Zoning Law has not been carried out, a share is taken for roads, parks and schools. It can reach 45% of the area: 1,000 m² may become 550 m².\n\n## Warning signs\n\n- \"It is a shared title, but everyone knows their own spot\" ([shared title deeds](shared-title-deed-turkey.html))\n- Farmland offered through a cooperative\n- Payment requested against a private paper instead of a title transfer\n- A pending lawsuit against the zoning plan",
+  "sources": [
+    [
+      "İmar Kanunu m. 18",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3194&MevzuatTur=1&MevzuatTertip=5"
+    ],
+    [
+      "Toprak Koruma ve Arazi Kullanımı Kanunu m. 8",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5403&MevzuatTur=1&MevzuatTertip=5"
+    ],
+    [
+      "TKGM parsel sorgu",
+      "https://parselsorgu.tkgm.gov.tr/"
+    ]
+  ],
+  "sources_en": [
+    [
+      "Zoning Law no. 3194 art. 18 (in Turkish)",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3194&MevzuatTur=1&MevzuatTertip=5"
+    ],
+    [
+      "Soil Protection and Land Use Law no. 5403 art. 8 (in Turkish)",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5403&MevzuatTur=1&MevzuatTertip=5"
+    ]
+  ],
+  "related": [
+    "ankarada-yatirimlik-arsa-nereden-alinir",
+    "hisseli-tapu-alinir-mi",
+    "kat-karsiligi-orani-nasil-belirlenir"
+  ],
+  "updated": "2026-12-28"
+}

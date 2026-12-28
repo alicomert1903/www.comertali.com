@@ -1,0 +1,24 @@
+{
+  "order": 7,
+  "icon": "fa-building",
+  "q": "Kat karşılığı oranı nasıl belirlenir?",
+  "q_en": "How is the flat-for-land share decided?",
+  "seo_title": "Kat Karşılığı Oranı Nasıl Belirlenir? Rakamlı Örnek",
+  "description": "Yüzde 50 kuralı yok. Arsa payını satış değeri, inşaat maliyeti ve yüklenici kârı belirler. Aynı arsada oranın yüzde 25'ten yüzde 50'ye nasıl çıktığı.",
+  "short": "Kat karşılığında arsa sahibi arsasını verir, karşılığında biten binadan daire alır. Sabit bir oran yoktur: payı, bitmiş dairelerin satış değeri ile inşaat maliyeti arasındaki fark belirler. Değerli semtte oran yükselir, ucuz semtte düşer.",
+  "short_en": "The landowner gives the land and receives finished flats in return. There is no fixed percentage: the share depends on the gap between the sale value of the finished flats and the cost of building them, so it rises in expensive districts and falls in cheaper ones.",
+  "href_en": "ankara/land-and-flat-for-land-consultancy.html",
+  "body": "\"Komşu yüzde 50 almış, ben de isterim.\" Haklı bir istek olabilir, olmayabilir de. Komşunun arsası sizinkiyle aynı imara sahip mi, sözleşme hangi yıl yapıldı, dairelerin metrekaresi kaça satılıyor? Oran bunlardan çıkar.\n\n## Aynı arsa, iki farklı semt\n\nRakamlar temsilîdir ve hesabın nasıl çalıştığını göstermek içindir. 1.000 m² arsa üzerinde 1.800 m² satılabilir alan, 2.400 m² toplam inşaat düşünün.\n\n| | A semti | B semti |\n|---|---|---|\n| Dairelerin satış değeri (m²) | 60.000 TL | 90.000 TL |\n| Projenin toplam değeri | 108.000.000 TL | 162.000.000 TL |\n| İnşaat maliyeti (28.000 TL/m²) | 67.200.000 TL | 67.200.000 TL |\n| Yüklenicinin kârı (maliyetin yüzde 20'si) | 13.440.000 TL | 13.440.000 TL |\n| Arsaya kalan | 27.360.000 TL | 81.360.000 TL |\n| **Arsa sahibinin payı** | **yaklaşık yüzde 25** | **yaklaşık yüzde 50** |\n\nArsa aynı, bina aynı, maliyet aynı. Yalnız satış fiyatı değişti ve pay iki katına çıktı. Bu yüzden \"Ankara'da oran kaç?\" sorusunun tek bir cevabı yok.\n\n## Orandan daha önemli olan\n\nYüzde 50 ile arka cephedeki alt katları almak, yüzde 45 ile ön cephedeki üst katları almaktan kötü olabilir. Pazarlığı oran üzerinden değil, **hangi dairelerin sizin olacağı** üzerinden yapın. Kat, cephe, brüt ve net metrekare, otopark ve depo sözleşmeye tek tek yazılsın.\n\n## Paranın zamanı\n\nDaireler ancak inşaat bitince elinize geçer. O sürede kira kaybınız olacaksa kira yardımını, gecikme olursa ödenecek bedeli baştan konuşun. Teklifleri karşılaştırırken teslim süresini de hesaba katın.\n\n## Pazarlığa oturmadan\n\n1. Belediyeden güncel imar durumunu alın.\n2. Çevrede bitmiş, benzer dairelerin gerçekleşen satışlarını öğrenin.\n3. En az üç yükleniciden yazılı teklif isteyin; bitirdikleri binaları gezin.\n4. Sözleşmeyi avukata gösterin. Noterde düzenlenmesi gerekir.\n\nSözleşmede aradığımız maddeler ve arsayı doğrudan satma seçeneğiyle karşılaştırma için [arsa ve kat karşılığı danışmanlığı](../ankara/arsa-kat-karsiligi-danismanligi.html) sayfamıza bakın.",
+  "sources": [
+    [
+      "Türk Medeni Kanunu m. 706",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+    ]
+  ],
+  "related": [
+    "arsa-alirken-nelere-dikkat-edilmeli",
+    "hisseli-tapu-alinir-mi",
+    "ankarada-yatirimlik-arsa-nereden-alinir"
+  ],
+  "updated": "2026-12-28"
+}

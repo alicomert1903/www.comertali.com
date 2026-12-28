@@ -1,0 +1,30 @@
+{
+  "order": 9,
+  "icon": "fa-file-signature",
+  "q": "Miras kalan ev nasıl satılır?",
+  "seo_title": "Miras Kalan Ev Nasıl Satılır? Adım Adım ve Vergisi (2026)",
+  "description": "Mirasçılık belgesinden tapu devrine altı adım, 2026 veraset vergisi istisnası, anlaşmayan mirasçı ve satış vergisi. Rakamlı örnekle.",
+  "short": "Önce mirasçılık belgesi alınır, veraset beyannamesi verilir ve ev tapuda mirasçıların adına geçirilir. Evin tamamını satmak için bütün mirasçıların imzası gerekir. Miras kalan evin satışında değer artış kazancı vergisi yoktur.",
+  "body": "Kayıptan sonra bir de evrakla uğraşmak zor. Sırayı bilmek işi kolaylaştırır.\n\n## Altı adım\n\n1. **Mirasçılık belgesi.** Noterden ya da sulh hukuk mahkemesinden alınır.\n2. **Veraset ve intikal vergisi beyannamesi.** Ölüm Türkiye'deyse ve siz de Türkiye'deyseniz süre **dört ay**. Yurt dışındaki mirasçı için altı ay. Tutar istisnanın altında kalsa bile beyanname verilir.\n3. **Tapuda intikal.** Ev mirasçıların adına geçer.\n4. **Vergi dairesinden ilişik kesme yazısı.** Beyanname verilip vergi borcu varsa ödendikten sonra alınır. Yani taksit hakkınız olsa da satacaksanız vergiyi önce kapatmanız gerekir.\n5. **Fiyat ve yetki.** Mirasçılar bir araya gelemiyorsa satış yetkisi içeren vekâletname hazırlanır.\n6. **Satış.** Bedel paylara göre ayrı ayrı hesaplara gider.\n\n## Veraset vergisi çoğu evde düşündüğünüzden az\n\nVergi, evin piyasa fiyatından değil **emlak vergisi değerinden** hesaplanır. 2026'da eş ve çocukların her birinin payında 2.907.136 TL istisna var; çocuk yoksa tek başına mirasçı olan eşte 5.817.845 TL.\n\nÖrnek: Emlak vergisi değeri 9.000.000 TL olan ev, eş ve iki çocuğa kalsın.\n\n| Mirasçı | Payı | İstisnadan sonra | Vergi |\n|---|---|---|---|\n| Eş (1/4) | 2.250.000 TL | 0 | 0 |\n| Birinci çocuk (3/8) | 3.375.000 TL | 467.864 TL | 4.679 TL |\n| İkinci çocuk (3/8) | 3.375.000 TL | 467.864 TL | 4.679 TL |\n\nOran ilk 3.000.000 TL için yüzde 1. Vergi üç yıla yayılarak altı taksitte ödenir.\n\n## Satarken ayrıca vergi var mı?\n\nMiras karşılıksız edinim sayıldığı için [beş yıl kuralı](ev-satarken-ne-kadar-vergi-odenir.html) burada işlemez; ertesi ay satsanız da değer artış kazancı vergisi doğmaz. Satıştaki tapu harcı ise ödenir.\n\n## Mirasçılardan biri istemiyorsa\n\nİntikalden sonra ev çoğunlukla **elbirliği mülkiyetindedir**: tek mirasçı kendi payını dışarıya satamaz, birlikte hareket etmek gerekir. Seçenekler, uzlaşmadan davaya doğru:\n\n- **İsteyen diğerinin payını alır.** En hızlı ve en az kayıplı yol genelde budur.\n- **Paylı mülkiyete geçilir.** Bir mirasçı sulh mahkemesinden isteyebilir; sonra herkes kendi payını satabilir. Dışarıya satışta [önalım hakkı](hisseli-tapu-alinir-mi.html) gündeme gelir.\n- **Ortaklığın giderilmesi davası.** Önce arabulucuya gidilir. Dava satışla biterse ev açık artırmaya çıkar ve fiyat, ortak bir satışta alacağınızın altında kalabilir.\n\n## Fiyatı konuşmadan önce\n\nMirasçıların kafasındaki rakamlar farklıysa ilk iş tarafsız bir emsal çalışması yapmak. Tartışma çoğu zaman satıp satmamakta değil, \"kaça\" sorusunda çıkıyor.",
+  "sources": [
+    [
+      "Gelir İdaresi, Veraset ve İntikal Vergisi Broşürü (Eylül 2026)",
+      "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE%2FUNIVERSAL%2F2026%2F2026_VerasetveIntikal_Vergisi_Brosuru.pdf"
+    ],
+    [
+      "Türk Medeni Kanunu m. 499, 640, 642, 644",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+    ],
+    [
+      "Gelir Vergisi Kanunu mükerrer m. 80",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+    ]
+  ],
+  "note": "İstisna ve oranlar 2026 yılı içindir, her yıl ocakta değişir.",
+  "related": [
+    "hisseli-tapu-alinir-mi",
+    "ev-satarken-ne-kadar-vergi-odenir",
+    "emlakci-komisyonu-ne-kadar"
+  ],
+  "updated": "2026-12-28"
+}

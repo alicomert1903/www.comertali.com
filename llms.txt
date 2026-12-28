@@ -1,6 +1,6 @@
 # Ali Cömert — Ankara gayrimenkul danışmanı (TRUEMAX Gayrimenkul)
 
-> Ankara'da (Çayyolu, Ümitköy, İncek, Çukurambar, Söğütözü, Çankaya, Gölbaşı) satış, kiralama, arsa, kat karşılığı, projeden satış, değerleme ve yatırım yoluyla vatandaşlık danışmanlığı. Taşınmaz Ticareti Yetki Belge No: 0607953.
+> Ankara'da (Çankaya, Oran, Çukurambar, Söğütözü, Çayyolu, Ümitköy, Beytepe, Yaşamkent, Alacaatlı, İncek, Gölbaşı) satış, kiralama, arsa, kat karşılığı, projeden satış, değerleme ve yatırım yoluyla vatandaşlık danışmanlığı. Taşınmaz Ticareti Yetki Belge No: 0607953.
 
 - Telefon / WhatsApp: +90 532 238 40 39
 - Ofis: Prof. Dr. Ahmet Taner Kışlalı Mah. 2812. Cad. No:43 İLKO Sitesi, Çankaya / Ankara
@@ -9,6 +9,7 @@
 ## Sayfalar
 - [Güncel ilanlar](https://comertali.com/ilanlar/): satılık ve kiralık portföy
 - [Ankara bölge rehberi](https://comertali.com/ankara/): semt ve hizmet sayfaları
+- [Sıkça sorulan sorular](https://comertali.com/sorular/): tapu masrafı, satış vergisi, tahliye, arsa ve imar, hisseli tapu, miras, komisyon, projeden konut
 - [Makaleler](https://comertali.com/blog/): mevzuat, vergi, kredi ve piyasa yazıları
 - [Güncel kira artış oranı](https://comertali.com/blog/kira-artis-orani-guncel.html)
 - [Tapu ve vergi hesaplayıcıları](https://comertali.com/araclar.html)

@@ -1,0 +1,10 @@
+{
+  "order": 4,
+  "icon": "fa-chart-line",
+  "q": "Kira artış oranı ne kadar?",
+  "q_en": "What is the maximum rent increase?",
+  "short": "Üst sınır, tüketici fiyatlarının on iki aylık ortalama artışıdır ve her ay değişir. {KIRA}",
+  "short_en": "The ceiling is the twelve-month average rise in consumer prices, and it changes every month. {KIRA}",
+  "href": "blog/kira-artis-orani-guncel.html",
+  "href_en": "blog/turkey-rent-increase-rate-current.html"
+}

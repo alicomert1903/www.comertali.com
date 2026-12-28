@@ -1,0 +1,26 @@
+{
+  "order": 12,
+  "icon": "fa-location-dot",
+  "q": "Ankara'da yatırımlık arsa nereden alınır?",
+  "seo_title": "Ankara'da Yatırımlık Arsa Nereden Alınır? Semt Değil Tür Seçin",
+  "description": "Önce semti değil arsa türünü seçin. Villa imarlı, konut imarlı ve plansız arazinin riski, Gölbaşı koruma bölgesi ve imar sorgulama adresleri.",
+  "short": "Tek bir doğru semt yok. Ne kadar bekleyebileceğiniz arsa türünü, arsa türü de bakacağınız bölgeyi belirler. Yakın zamanda yapı düşünüyorsanız imarlı ve altyapısı gelmiş parselle sınırlı kalın.",
+  "body": "Semt adı duymak istiyorsunuz, biliyorum. Ama aynı mahallede biri bugün ev yapılabilen, öteki on yıl bekleyebilecek iki parsel yan yana duruyor. O yüzden soruyu tersten soralım.\n\n## Paranız kaç yıl bekleyebilir?\n\n| Bekleme süresi | Bakılacak tür | Başlıca risk |\n|---|---|---|\n| 0–3 yıl | Konut veya villa imarlı, altyapısı olan müstakil parsel | Yüksek alış fiyatı |\n| 3–7 yıl | Planı onaylı, uygulaması yeni yapılmış ya da yapılacak bölge | Kesinti ve gecikme |\n| 7 yıl ve üzeri | Plan dışı arazi | İmarın hiç gelmemesi |\n\nÜçüncü satır yatırımdan çok bekleyiştir. O bölgede imarın ne zaman, hatta gelip gelmeyeceğini kimse size garanti edemez. Eden varsa yazılı istemeyi deneyin.\n\n## Güneybatı: İncek, Kızılcaşar, Hacılar\n\nVilla ve düşük yoğunluklu konut arayanların baktığı hat burası. Gölbaşı tarafında bilmeniz gereken önemli bir ayrım var: ilçenin yaklaşık 274 km²'lik bölümü 1990'dan beri **Özel Çevre Koruma Bölgesi**. Bu sınırın içinde plan yetkisi belediyede değil bakanlıktadır ve yapılaşma koşulları farklıdır. Parselin içeride mi dışarıda mı kaldığını sormadan fiyat konuşmayın. Ayrıntı: [Gölbaşı sayfamız](../ankara/golbasi.html) ve [İncek sayfamız](../ankara/incek.html).\n\n## Batı: Alacaatlı ve çevresi\n\nÇayyolu'nun devamında gelişen, planlı parsellerin bulunduğu bölge. Burada soru imar var mı sorusundan çok, kalan parselin fiyatı bitmiş konutun fiyatına göre makul mü sorusudur. Bkz. [Yaşamkent ve Alacaatlı](../ankara/yasamkent-alacaatli.html).\n\n## Kuzey ve doğu\n\nSanayi, lojistik ve daha büyük parsel arayanlar bu yönlere bakar. Konut arsasıyla aynı ölçüyle değerlendirmeyin; kullanım kararı ve yol bağlantısı fiyatın tamamına yakınını belirler.\n\n## İmarı kendiniz sorgulayın\n\n- [Ankara Büyükşehir e-İmar](https://www.turkiye.gov.tr/abb-eimar-8705) (e-Devlet)\n- [Çankaya Belediyesi imar durumu](https://www.turkiye.gov.tr/cankaya-belediyesi-imar-durum-sorgulama) (e-Devlet)\n- [Çankaya askıdaki imar planları](https://www.turkiye.gov.tr/cankaya-belediyesi-askidaki-imar-plani-sorgulama) (e-Devlet)\n- [TKGM parsel sorgu](https://parselsorgu.tkgm.gov.tr/)\n\nEkrandaki sonuç ön bilgidir. Kaporadan önce belediyeden yazılı imar durumu alın.\n\n## Fiyatı neyle karşılaştırmalı?\n\nMetrekare fiyatını komşu parselle değil, **inşaat hakkıyla** karşılaştırın. 1.000 m² ve emsali 0,30 olan arsa 10 milyon TL ise her inşaat metrekaresine yaklaşık 33.300 TL ödüyorsunuz. Emsali 0,60 olan 14 milyonluk parselde bu rakam yaklaşık 23.300 TL'ye düşer. Pahalı görünen ikinci arsa aslında daha ucuzdur.\n\nBelge kontrolü için [arsa alırken nelere bakılır](arsa-alirken-nelere-dikkat-edilmeli.html) yazısına, eldeki parseller için [ilanlarımıza](../ilanlar/index.html) bakabilirsiniz.",
+  "sources": [
+    [
+      "Çevre ve Şehircilik Bakanlığı, Gölbaşı Özel Çevre Koruma Bölgesi",
+      "https://webdosya.csb.gov.tr/db/destek/icerikler/golbas-_ozel_cevre_koruma_bolges--20191128075048.pdf"
+    ],
+    [
+      "İmar Kanunu m. 18",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3194&MevzuatTur=1&MevzuatTertip=5"
+    ]
+  ],
+  "note": "Yatırım tavsiyesi değildir. Örnek fiyatlar temsilîdir.",
+  "related": [
+    "arsa-alirken-nelere-dikkat-edilmeli",
+    "kat-karsiligi-orani-nasil-belirlenir",
+    "hisseli-tapu-alinir-mi"
+  ],
+  "updated": "2026-12-28"
+}

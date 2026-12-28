@@ -1,0 +1,37 @@
+{
+  "slug_en": "shared-title-deed-turkey",
+  "order": 8,
+  "icon": "fa-people-group",
+  "q": "Hisseli tapu alınır mı?",
+  "q_en": "Is it safe to buy a shared title deed (hisseli tapu)?",
+  "seo_title": "Hisseli Tapu Alınır mı? Önalım Hakkı ve Riskler (2026)",
+  "seo_title_en": "Shared Title Deeds in Turkey: Pre-emption and Risks (2026)",
+  "description": "Hisse almak yasaldır ama diğer paydaşların önalım hakkı var. Süre artık üç ay ve en çok bir yıl. 2026 değişiklikleri ve Anayasa Mahkemesi kararıyla.",
+  "description_en": "Buying a share is legal, but co-owners have a pre-emption right: three months from notice, one year at most. Updated for the 2025–2026 changes.",
+  "short": "Alınabilir, ama bilerek. Hisse aldığınızda belli bir köşeyi değil, taşınmazın tamamında bir oranı alırsınız. Diğer paydaşlar önalım davası açarak payınızı sizden alabilir; bunun için satıştan sonra en çok bir yılları var.",
+  "short_en": "You can, if you know what you are buying: a percentage of the whole property, not a particular corner of it. Other co-owners can bring a pre-emption lawsuit and take over your share, within one year of the sale at most.",
+  "body": "Hisseli tapu fiyatı cazip gösterir. İndirimin sebebi de tam olarak aşağıdaki maddelerdir.\n\n## \"Sizin yeriniz burası\" cümlesi\n\nTapuda 1/8 yazıyorsa taşınmazın her karesinde sekizde bir hakkınız var demektir. Satıcının gösterdiği köşe, paydaşların kendi aralarındaki anlaşmasıdır. O anlaşma bozulursa elinizde kroki değil oran kalır.\n\n## Önalım: sonradan gelen paydaş\n\nBir paydaş payını dışarıdan birine sattığında diğer paydaşlar o payı alma hakkına sahip. Kurallar yakın zamanda değişti:\n\n- Satış noterle bildirildiyse süre **üç ay**.\n- Bildirim yapılmadıysa süre satıştan itibaren **bir yıl**. Aralık 2025'e kadar iki yıldı; eski yazılarda hâlâ iki yıl okuyabilirsiniz.\n- Davayı açan paydaş, mahkemenin belirlediği **rayiç bedeli** yatırır. Anayasa Mahkemesi bu bedel kuralını 2026'da iptal etti. İptal 6 Ağustos 2027'de yürürlüğe girecek, o güne kadar kural uygulanıyor.\n- Açık artırmayla (cebrî icra) yapılan satışta önalım hakkı yok.\n\n**Yapılacak iş:** Alımdan hemen sonra satışı bütün paydaşlara noterden bildirin. Böylece belirsizlik bir yıldan üç aya iner. Daha iyisi, paydaşlardan satıştan önce yazılı vazgeçme almaktır.\n\n## Payınızla ne yapabilirsiniz?\n\n| İş | Tek başınıza mümkün mü? |\n|---|---|\n| Payınızı satmak | Evet |\n| Taşınmazın tamamını satmak | Hayır, bütün paydaşlar gerekir |\n| Üzerine bina yapmak | Kural olarak hayır, bütün paydaşlar gerekir |\n| Ortaklığın giderilmesini istemek | Evet; önce arabulucu, sonra dava |\n\nBanka kredisi de hisseli tapuda zorlaşır. Kredi kullanacaksanız kaporadan önce bankaya sorun.\n\n## Ne zaman mantıklı olabilir?\n\n- Paydaş sayısı azsa ve hepsiyle konuşabiliyorsanız\n- Kalan payları da toplama planınız varsa\n- Apartmandaki arsa payı söz konusuysa. O zaten herkeste vardır; kat mülkiyetli dairedeki arsa payı hisseli tapu sorunu değildir.\n\n## Ne zaman uzak durun?\n\nYüzlerce paydaşlı tarım arazisinde, \"yakında ifraz olacak\" sözüyle satılan parselde ve tapu yerine senet verilen her yerde.",
+  "body_en": "A shared title looks cheap. The points below are the reason for the discount.\n\n## \"This corner is yours\"\n\nIf the deed says 1/8, you own one eighth of every square metre. The corner you were shown is an understanding between the co-owners, not something the title records.\n\n## Pre-emption: the co-owner who appears later\n\nWhen a co-owner sells to an outsider, the others have a right to take over that share. The rules changed recently:\n\n- If the sale is notified through a notary, they have **three months**.\n- Without notice, the limit is **one year** from the sale. Until December 2025 it was two years, and older articles still say so.\n- The claimant deposits the **market value** set by the court. The Constitutional Court annulled this price rule in 2026; the annulment takes effect on 6 August 2027 and the rule applies until then.\n- There is no pre-emption right in forced auctions.\n\n**What to do:** notify every co-owner through a notary straight after the purchase, or better, obtain written waivers beforehand.\n\n## What can you do with a share?\n\n| Action | Possible alone? |\n|---|---|\n| Sell your share | Yes |\n| Sell the whole property | No, all co-owners are needed |\n| Build on it | As a rule no, all co-owners are needed |\n| Ask for the co-ownership to be dissolved | Yes, mediation first, then court |\n\nBank loans are harder to obtain on shared titles, so ask your bank before paying a deposit. The land share attached to a flat in a completed building is a different matter and is not a shared-title problem.",
+  "sources": [
+    [
+      "Türk Medeni Kanunu m. 692, 698, 732, 733, 734",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+    ],
+    [
+      "Arabuluculuk Kanunu m. 18/B",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6325&MevzuatTur=1&MevzuatTertip=5"
+    ]
+  ],
+  "sources_en": [
+    [
+      "Turkish Civil Code arts. 692, 698, 732–734 (in Turkish)",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+    ]
+  ],
+  "related": [
+    "miras-kalan-ev-nasil-satilir",
+    "arsa-alirken-nelere-dikkat-edilmeli",
+    "ev-alirken-nelere-dikkat-edilmeli"
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug_en": "real-estate-agent-commission-turkey",
+  "order": 10,
+  "icon": "fa-handshake",
+  "q": "Emlakçı komisyonu ne kadar, kim öder?",
+  "q_en": "How much is the estate agent's commission in Turkey?",
+  "seo_title": "Emlakçı Komisyonu Ne Kadar, Kim Öder? 2026 Üst Sınırlar",
+  "seo_title_en": "Estate Agent Commission in Turkey: Legal Caps (2026)",
+  "description": "Satışta toplam komisyon satış bedelinin yüzde 4'ünü, kiralamada bir aylık kirayı geçemez (KDV hariç). Kim ne öder, hangi durumda ödenmez? Örnekli.",
+  "description_en": "Commission is capped at 4% of the price in total for sales and one month's rent for lettings, plus VAT. Who pays what, and when nothing is due.",
+  "short": "Satışta toplam komisyon satış bedelinin yüzde 4'ünü, kiralamada bir aylık kirayı aşamaz; ikisine de KDV eklenir. Sözleşmede başka bir şey yazmıyorsa taraflar bunu yarı yarıya öder.",
+  "short_en": "For a sale, total commission cannot exceed 4% of the price; for a letting, one month's rent. VAT is added to both. Unless the contract says otherwise, the two sides split it equally.",
+  "body": "Bu soruyu bir emlak danışmanına sormak tuhaf gelebilir. Sınırları ben değil yönetmelik koyuyor, ben de aynen yazıyorum.\n\n## Üst sınırlar\n\n| | Toplam üst sınır (KDV hariç) | Aksi yazılmadıkça her tarafın payı |\n|---|---|---|\n| Satış | Satış bedelinin yüzde 4'ü | Yüzde 2 |\n| Kiralama | Bir aylık kira | Yarım aylık kira |\n\n## Rakama dökelim\n\n**8.000.000 TL'lik satış:** Toplam en fazla 320.000 TL, yüzde 20 KDV ile 384.000 TL. Yarı yarıya bölünürse her tarafa 192.000 TL düşer.\n\n**40.000 TL kiralı ev:** Toplam en fazla 40.000 TL, KDV ile 48.000 TL. Yarı yarıya bölünürse her tarafa 24.000 TL.\n\nBölüşüm sözleşmeyle değiştirilebilir. Tamamını bir taraf üstlenebilir, ama toplam sınırı geçemez.\n\n## Sık karışan noktalar\n\n- **Ev göstermek ücretsizdir.** Yer gösterme belgesi imzalatılabilir, bunun için para istenemez.\n- **Yer gösterme belgesini imzaladıktan sonra emlakçıyı atlayıp doğrudan sahibinden almak** komisyon borcunu ortadan kaldırmaz.\n- **Hem alıcı hem satıcıyla ayrı sözleşme yapılmış olsa bile** tek komisyon alınır, sınır ikiye katlanmaz.\n- **İki emlak ofisi birlikte çalışıyorsa** komisyonu kendi aralarında paylaşır, size ek yük çıkmaz.\n- **Hak kazanma anı:** Komisyon, sözleşmedeki hizmet verildiğinde doğar.\n\n## Ödemeden önce isteyeceğiniz üç şey\n\n1. **Yetki belgesi numarası.** Bizimki 0607953.\n2. **Yazılı sözleşme.** Oran, KDV dâhil toplam ve kimin ödeyeceği yazsın.\n3. **Fatura.** Ödemeyi şirket hesabına yapın.\n\n## Karşılığında ne almalısınız?\n\nYalnız kapıyı açmak hizmet değildir. Emsal çalışması, tapu ve belge kontrolü, alıcının ya da kiracının süzülmesi, pazarlık ve tapu gününün yönetilmesi bu ücretin içindedir. Çalışacağınız kişiye bunları tek tek sorun.",
+  "body_en": "It may feel odd to ask an agent this. The limits are set by regulation, so here they are as written.\n\n## The caps\n\n| | Total cap (before VAT) | Each side's share unless agreed otherwise |\n|---|---|---|\n| Sale | 4% of the sale price | 2% |\n| Letting | One month's rent | Half a month's rent |\n\n## In figures\n\n**A TRY 8,000,000 sale:** TRY 320,000 in total at most, TRY 384,000 with 20% VAT. Split equally, TRY 192,000 each.\n\n**A home let at TRY 40,000 a month:** TRY 40,000 in total at most, TRY 48,000 with VAT. Split equally, TRY 24,000 each.\n\nThe split can be changed by contract, but the total cannot exceed the cap.\n\n## Points that are often confused\n\n- **Viewings are free.** You may be asked to sign a viewing form, but no fee can be charged for it.\n- **Going around the agent** and buying directly from the owner after signing that form does not cancel the commission.\n- **Separate contracts with buyer and seller** still mean one commission, not two.\n- **Two agencies working together** share the fee between themselves.\n\n## Ask for three things before paying\n\n1. The agency's authorisation number. Ours is 0607953.\n2. A written contract stating the rate, the total with VAT and who pays.\n3. An invoice, with payment made to the company account.",
+  "sources": [
+    [
+      "Taşınmaz Ticareti Hakkında Yönetmelik m. 19 ve 20",
+      "https://www.lexpera.com.tr/mevzuat/yonetmelikler/tasinmaz-ticareti-hakkinda-yonetmelik"
+    ]
+  ],
+  "sources_en": [
+    [
+      "Regulation on Real Estate Trade arts. 19 and 20 (in Turkish)",
+      "https://www.lexpera.com.tr/mevzuat/yonetmelikler/tasinmaz-ticareti-hakkinda-yonetmelik"
+    ]
+  ],
+  "related": [
+    "tapu-masraflari",
+    "ev-alirken-nelere-dikkat-edilmeli",
+    "ev-satarken-ne-kadar-vergi-odenir"
+  ],
+  "updated": "2026-12-28"
+}

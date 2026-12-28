@@ -19,6 +19,9 @@ const path = require("path");
 const { renderSiteHeader } = require("./header");
 const listings = require("./listings");
 const market = require("./market");
+const questions = require("./questions");
+const { renderSiteFooter } = require("./footer");
+const { renderAreas } = require("./services");
 const { marked } = require("marked");
 
 const ROOT = path.join(__dirname, "..");
@@ -323,7 +326,7 @@ function renderHead(title, description, ogImage, canonicalPath, assetsBase, href
       }
     }
   </script>
-  <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261228_2" />
+  <link rel="stylesheet" href="${assetsBase}assets/css/custom.css?v=20261228_4" />
   <!-- Google Analytics yalnızca çerez onayından sonra yüklenir (consent.js) -->
   <script src="${assetsBase}assets/js/consent.js?v=20261226_1"></script>
   <script defer src="${assetsBase}assets/js/vcard.js?v=20261226_1"></script>
@@ -344,65 +347,22 @@ function renderHeader(lang, siteBase, assetsBase, langHref, extra = {}) {
 }
 
 function renderFooter(lang, siteBase) {
-  const t = lang === "en"
-    ? {
-        tagline: "Ankara Real Estate Advisor | TrueMax Real Estate",
-        name: "Ali Cömert — TrueMax Real Estate",
-        quickAccess: "Quick Links",
-        home: "Home",
-        ankara: "Ankara Analysis",
-        calculators: "Title Deed & Tax Calculators",
-        allPosts: "All Articles",
-        contact: "Contact",
-        rights: "&copy; 2026 ALİ CÖMERT - Part of TrueMax Real Estate. All rights reserved. TRUEMAX Gayrimenkul Yatırım A.Ş. · Real Estate Trade Authorization No: 0607953"
-      }
-    : {
-        tagline: "Ankara Gayrimenkul Danışmanı | TrueMax Gayrimenkul",
-        name: "Ali Cömert — TrueMax Gayrimenkul",
-        quickAccess: "Hızlı Erişim",
-        home: "Ana Sayfa",
-        ankara: "Ankara Analizi",
-        calculators: "Tapu & Vergi Hesaplayıcıları",
-        allPosts: "Tüm Makaleler",
-        contact: "İletişim",
-        rights: "&copy; 2026 ALİ CÖMERT - TrueMax Gayrimenkul Bünyesinde. Tüm hakları saklıdır. TRUEMAX Gayrimenkul Yatırım A.Ş. · Taşınmaz Ticareti Yetki Belge No: 0607953"
-      };
+  return "  " + renderSiteFooter({ lang, rootHref: siteBase, assetsBase: lang === "en" ? "../../" : "../" });
+}
 
-  return `  <footer class="bg-navy-dark border-t border-slate-800/80 pt-14 sm:pt-16 pb-16 text-xs text-titanium-muted font-sans">
-    <div class="max-w-7xl mx-auto pl-4 pr-16 sm:px-6 lg:px-8">
-      <div class="pb-8 sm:pb-10 mb-10 sm:mb-12 border-b border-slate-800/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
-        <div>
-          <span class="text-[11px] sm:text-xs font-bold tracking-widest uppercase text-champagne font-cinzel block">${t.tagline}</span>
-          <h3 class="font-cinzel text-lg sm:text-2xl font-bold text-titanium mt-1">${t.name}</h3>
-        </div>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 pb-10 sm:pb-12 border-b border-slate-800/60">
-        <div class="space-y-3">
-          <h4 class="font-cinzel font-bold text-titanium text-sm uppercase tracking-wider">${t.quickAccess}</h4>
-          <ul class="space-y-2">
-            <li><a href="${siteBase}index.html" class="hover:text-champagne transition-colors">${t.home}</a></li>
-            <li><a href="${siteBase}intelligence.html" class="hover:text-champagne transition-colors">${t.ankara}</a></li>
-            <li><a href="${siteBase}araclar.html" class="hover:text-champagne transition-colors">${t.calculators}</a></li>
-            <li><a href="index.html" class="hover:text-champagne transition-colors">${t.allPosts}</a></li>
-          </ul>
-        </div>
-        <div class="flex items-center space-x-3 text-sm text-titanium">
-          <a href="https://www.instagram.com/alicomert.realestate" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-champagne hover:text-navy-dark transition-colors"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.linkedin.com/in/ali-cömert-27b083380" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-champagne hover:text-navy-dark transition-colors"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://wa.me/905322384039" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-champagne hover:text-navy-dark transition-colors"><i class="fab fa-whatsapp"></i></a>
-        </div>
-        <div class="space-y-3.5">
-          <h4 class="font-cinzel font-bold text-titanium text-sm uppercase tracking-wider">${t.contact}</h4>
-          <a href="tel:+905322384039" class="font-bold text-champagne text-base hover:underline block">+90 532 238 40 39</a>
-          <a href="${lang === "en" ? "/en" : ""}/ali-comert.vcf" data-vcard class="text-titanium hover:text-champagne block"><i class="fas fa-user-plus mr-1.5"></i>${lang === "en" ? "Save to contacts" : "Rehbere Ekle"}</a>
-          <p class="text-titanium">info@comertali.com</p>
-        </div>
-      </div>
-      <div class="pt-8 text-[11px] text-slate-500 text-center sm:text-left">
-        <p>${t.rights}</p>
-      </div>
-    </div>
-  </footer>`;
+/** Elle yazılan sayfalardaki ortak bölümler: alt bölüm (hepsi) ve hizmetler (ana sayfalar). */
+function updateSharedSections() {
+  for (const lang of ["tr", "en"]) {
+    const base = lang === "en" ? path.join(ROOT, "en") : ROOT;
+    const assetsBase = lang === "en" ? "../" : "";
+    for (const f of ["index.html", "araclar.html", "intelligence.html"]) {
+      injectBetween(path.join(base, f), "<!-- SITE_HEADER_START -->", "<!-- SITE_HEADER_END -->",
+        renderSiteHeader({ lang, rootHref: "", assetsBase, blogHref: "blog/index.html", langHref: lang === "en" ? `../${f}` : `en/${f}`, isHome: f === "index.html", active: f === "araclar.html" ? "tools" : "" }));
+      injectBetween(path.join(base, f), "<!-- SITE_FOOTER_START -->", "<!-- SITE_FOOTER_END -->",
+        renderSiteFooter({ lang, rootHref: "", assetsBase, isHome: f === "index.html", legal: true }));
+    }
+    injectBetween(path.join(base, "index.html"), "<!-- HOME_AREAS_START -->", "<!-- HOME_AREAS_END -->", renderAreas(lang));
+  }
 }
 
 function articleSchema(post, lang, canonicalPath) {
@@ -680,7 +640,7 @@ function updateHomeGuides(posts, lang) {
   // Girişteki "yeni makale" şeridi: en son yazı.
   const isEn = lang === "en";
   const p = latest[0];
-  const news = p ? `<a href="blog/${isEn ? slugFor(p, "en") : p.slug}.html" class="news-strip" data-news-date="${escapeHtml(p.date)}"><i class="pulse-dot"></i><b>${isEn ? "NEW" : "YENİ"}</b><time>${new Date(p.date).toLocaleDateString(isEn ? "en-GB" : "tr-TR", { day: "numeric", month: "long", timeZone: "Europe/Istanbul" })}</time><span>${escapeHtml(isEn ? p.title_en : p.title)}</span></a>` : "";
+  const news = p ? `<a href="blog/${isEn ? slugFor(p, "en") : p.slug}.html" class="news-strip" data-news-date="${escapeHtml(p.date)}"><i class="pulse-dot"></i><b>${isEn ? "NEW ARTICLE" : "YENİ MAKALE"}</b><time>${new Date(p.date).toLocaleDateString(isEn ? "en-GB" : "tr-TR", { day: "numeric", month: "long", timeZone: "Europe/Istanbul" })}</time><span>${escapeHtml(isEn ? p.title_en : p.title)}</span></a>` : "";
   injectBetween(filePath, "<!-- HOME_NEWS_START -->", "<!-- HOME_NEWS_END -->", news);
 
   // Google yorumları: content/reviews.json
@@ -753,10 +713,10 @@ const pageUrl = (p, lang) => (lang === "en" ? `/en/ankara/${p.slug_en}.html` : `
 const HUB = {
   tr: { title: "Ankara Gayrimenkul Rehberi: Danışmanlık ve Bölgeler", h1: "Ankara Gayrimenkul Rehberi", crumb: "Ankara", services: "Danışmanlık", districts: "Bölgeler",
         intro: "Ankara'da yatırımlık konut, bölge seçimi ve yatırım yoluyla vatandaşlık süreci için danışmanlık sayfaları ile bölge değerlendirmeleri. Bilgiler resmî kaynaklara dayanır; doğrulayamadığımız veriyi yazmayız.",
-        desc: "Çayyolu, Ümitköy, İncek, Çukurambar ve Söğütözü rehberleri; arsa, kat karşılığı ve vatandaşlık danışmanlığı. Ali Cömert, TrueMax Gayrimenkul." },
+        desc: "Çankaya, Oran, Çayyolu, Beytepe, Yaşamkent, İncek ve Gölbaşı rehberleri; arsa, kat karşılığı ve vatandaşlık danışmanlığı. Ali Cömert, TrueMax Gayrimenkul." },
   en: { title: "Ankara Real Estate Guide: Advisory and Districts", h1: "Ankara Real Estate Guide", crumb: "Ankara", services: "Advisory", districts: "Districts",
         intro: "Advisory pages and district assessments for investment property, district choice and citizenship by investment in Ankara. Information rests on official sources; we do not publish data we cannot verify.",
-        desc: "Guides to Çayyolu, Ümitköy, İncek, Çukurambar and Söğütözü, plus land, flat-for-land and citizenship advisory. Ali Cömert, TrueMax Real Estate." }
+        desc: "Guides to Çankaya, Oran, Çayyolu, Beytepe, Yaşamkent, İncek and Gölbaşı, plus land, flat-for-land and citizenship advisory. Ali Cömert, TrueMax Real Estate." }
 };
 
 function pageSchema(page, lang, canonicalPath) {
@@ -1004,6 +964,9 @@ function main() {
   updateHomeGuides(enPosts, "en");
   updateSitemap(posts, enPosts);
   market.build(ROOT, injectBetween, escapeHtml);
+  updateSharedSections();
+  const questionCount = questions.build(ROOT, injectBetween, { renderHead, renderHeader, renderFooter, escapeHtml, addHeadingIds, fmtDate });
+  console.log(`[build-blog] ${questionCount} soru sayfası üretildi.`);
   const listingCount = listings.build({ renderHead, renderHeader, renderFooter, escapeHtml }, injectBetween);
   console.log(`[build-blog] ${listingCount} ilan sayfası üretildi.`);
 

@@ -1,0 +1,10 @@
+{
+  "order": 1,
+  "icon": "fa-receipt",
+  "q": "Tapu masrafı ne kadar, kim öder?",
+  "q_en": "How much are title deed costs, and who pays?",
+  "short": "Tapu harcı satış bedelinin yüzde 4'üdür; yarısını alıcı, yarısını satıcı öder. Üzerine döner sermaye ücreti, DASK ve varsa emlakçı komisyonu eklenir.",
+  "short_en": "The title deed fee is 4% of the sale price, split equally between buyer and seller. Add the land registry service charge, earthquake insurance (DASK) and any agency commission.",
+  "href": "blog/tapu-masraflari-2026-harc-damga-vergisi-komisyon.html",
+  "href_en": "blog/turkey-title-deed-costs-2026-fees-stamp-duty-commission.html"
+}

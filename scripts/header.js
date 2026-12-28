@@ -10,7 +10,7 @@
  *   blogHref   makale dizinine bağlantı ("blog/index.html" ya da blog içindeyken "index.html")
  *   langHref   diğer dildeki karşılığına bağlantı
  *   isHome     true ise bölüm bağlantıları "#id" olur
- *   active     "ankara" | "articles" | "tools" | "" (menüde vurgulanır)
+ *   active     "articles" | "tools" | "faq" | "listings" | "" (menüde vurgulanır)
  */
 const PHONE_DISPLAY = "+90 532 238 40 39";
 const PHONE_HREF = "tel:+905322384039";
@@ -18,7 +18,7 @@ const WHATSAPP_HREF = "https://wa.me/905322384039";
 
 const T = {
   tr: {
-    nav: { listings: "İlanlar", videos: "Videolar", citizenship: "Vatandaşlık", ankara: "Ankara Analizi", articles: "Makaleler", faq: "S.S.S.", portfolio: "Portföy", tools: "Hesaplayıcılar" },
+    nav: { why: "Neden Ali Cömert", listings: "İlanlar", videos: "Videolar", market: "Ankara'da Bu Ay", services: "Hizmetler", citizenship: "Vatandaşlık", ankara: "Ankara Analizi", articles: "Makaleler", tools: "Hesaplayıcılar", faq: "Sorular" },
     contact: "Bize Ulaşın",
     advisor: "Ankara Gayrimenkul Danışmanı",
     districtsGuide: "Ankara Bölge Rehberi",
@@ -33,8 +33,9 @@ const T = {
     bar: { call: "Ara", save: "Rehbere Ekle" },
     portfolioLong: "Özel Portföy",
     faqLong: "Sıkça Sorulan Sorular",
+    services: "Hizmetler ve Bölgeler",
     reviews: "Google Değerlendirmeleri",
-    access: "Özel Portföye Erişim Talebi",
+    access: "İletişim Formu",
     whatsapp: "WhatsApp'tan Yazın",
     brand: "Ankara Gayrimenkul Stratejisti",
     logoAlt: "Ali Cömert — Real Estate Strategist",
@@ -42,7 +43,7 @@ const T = {
     switchTo: "İngilizceye geç"
   },
   en: {
-    nav: { listings: "Listings", videos: "Videos", citizenship: "Citizenship", ankara: "Ankara Analysis", articles: "Articles", faq: "FAQ", portfolio: "Portfolio", tools: "Calculators" },
+    nav: { why: "Why Ali Cömert", listings: "Listings", videos: "Videos", market: "This Month", services: "Services", citizenship: "Citizenship", ankara: "Ankara Analysis", articles: "Articles", tools: "Calculators", faq: "FAQ" },
     contact: "Contact Us",
     advisor: "Ankara Real Estate Advisor",
     districtsGuide: "Ankara District Guide",
@@ -57,8 +58,9 @@ const T = {
     bar: { call: "Call", save: "Save contact" },
     portfolioLong: "Private Portfolio",
     faqLong: "Frequently Asked Questions",
+    services: "Services and Districts",
     reviews: "Google Reviews",
-    access: "Request Private Access",
+    access: "Contact Form",
     whatsapp: "Message on WhatsApp",
     brand: "Ankara Real Estate Strategist",
     logoAlt: "Ali Cömert — Real Estate Strategist",
@@ -75,36 +77,45 @@ function renderSiteHeader(opts) {
 
   const listingsHref = lang === "en" ? sec("listings") : page("ilanlar/index.html");
 
+  // Sıra, ana sayfadaki bölümlerin sırasıyla aynıdır. Ana sayfada bölüme, diğer sayfalarda ilgili sayfaya gider.
+  const faqPage = page(lang === "en" ? "questions/index.html" : "sorular/index.html");
   const nav = [
-    ["listings", listingsHref, t.nav.listings, "listings"],
-    ["videos", sec("video-gallery"), t.nav.videos, ""],
-    ["citizenship", sec("roadmap"), t.nav.citizenship, ""],
-    ["ankara", page("intelligence.html"), t.nav.ankara, "ankara"],
-    ["articles", blogHref, t.nav.articles, "articles"],
-    ["tools", page("araclar.html"), t.nav.tools, "tools"]
+    ["why", sec("why-us"), t.nav.why],
+    ["listings", isHome ? "#listings" : listingsHref, t.nav.listings],
+    ["videos", sec("video-gallery"), t.nav.videos],
+    ["market", sec("market-note"), t.nav.market],
+    ["services", sec("areas"), t.nav.services],
+    ["citizenship", sec("roadmap"), t.nav.citizenship],
+    ["articles", isHome ? "#rehberler" : blogHref, t.nav.articles],
+    ["tools", isHome ? "#useful-links" : page("araclar.html"), t.nav.tools],
+    ["faq", isHome ? "#faq" : faqPage, t.nav.faq]
   ];
-  const navHtml = nav.map(([, href, label, key]) =>
-    `<a href="${href}"${key && key === active ? ' class="is-active" aria-current="page"' : ""}>${label}</a>`
-  ).join("");
+  const navHtml = nav.map(([key, href, label]) => {
+    const cls = [key === "why" ? "sh-wide" : "", key === active ? "is-active" : ""].filter(Boolean).join(" ");
+    return `<a href="${href}"${cls ? ` class="${cls}"` : ""}${key === active ? ' aria-current="page"' : ""}>${label}</a>`;
+  }).join("");
 
   const drawerLink = (href, icon, label) =>
     `<a href="${href}"><i class="fas ${icon}"></i><span>${label}</span></a>`;
   const exploreHtml = [
     drawerLink(page("index.html"), "fa-house", t.home),
     drawerLink(listingsHref, "fa-tags", t.listingsLong),
-    drawerLink(sec("roadmap"), "fa-passport", t.citizenshipLong),
     drawerLink(page("intelligence.html"), "fa-chart-line", t.nav.ankara),
     drawerLink(page("ankara/" + t.advisorFile), "fa-handshake", t.advisor),
     drawerLink(page("ankara/index.html"), "fa-map-location-dot", t.districtsGuide),
     drawerLink(blogHref, "fa-newspaper", t.nav.articles),
-    drawerLink(page("araclar.html"), "fa-calculator", t.nav.tools)
+    drawerLink(page("araclar.html"), "fa-calculator", t.nav.tools),
+    drawerLink(faqPage, "fa-circle-question", t.faqLong)
   ].join("");
   const sectionsHtml = [
+    drawerLink(sec("why-us"), "fa-user-check", t.nav.why),
     drawerLink(sec("video-gallery"), "fa-circle-play", t.videos),
-    drawerLink(sec("portfolio-showcase"), "fa-layer-group", t.portfolioLong),
-    drawerLink(sec("faq"), "fa-circle-question", t.faqLong),
     drawerLink(sec("testimonials"), "fa-star", t.reviews),
-    drawerLink(sec("gatekeeping"), "fa-lock-open", t.access)
+    drawerLink(sec("market-note"), "fa-chart-column", t.nav.market),
+    drawerLink(sec("areas"), "fa-briefcase", t.services),
+    drawerLink(sec("roadmap"), "fa-passport", t.citizenshipLong),
+    drawerLink(sec("portfolio-showcase"), "fa-layer-group", t.portfolioLong),
+    drawerLink(sec("gatekeeping"), "fa-envelope-open-text", t.access)
   ].join("");
 
   const trActive = lang === "tr";

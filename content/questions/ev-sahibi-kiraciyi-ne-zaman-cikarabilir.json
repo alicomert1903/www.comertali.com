@@ -1,0 +1,41 @@
+{
+  "slug_en": "when-can-landlord-evict-tenant-turkey",
+  "order": 3,
+  "icon": "fa-key",
+  "q": "Ev sahibi kiracıyı kaç yıl sonra çıkarabilir?",
+  "q_en": "When can a landlord evict a tenant in Turkey?",
+  "seo_title": "Ev Sahibi Kiracıyı Kaç Yıl Sonra Çıkarabilir? 10 Yıl Kuralı",
+  "seo_title_en": "Evicting a Tenant in Turkey: Grounds and the 10-Year Rule",
+  "description": "Sözleşme süresinin bitmesi tek başına yetmez. Sebep göstermeden çıkarma için 10 yıllık uzama süresi, ihtiyaç, yeni malik ve tahliye taahhüdü süreleri.",
+  "description_en": "The end of the contract is not enough on its own. The 10-year extension rule, personal need, new owners, eviction undertakings and the deadlines for each.",
+  "short": "Sözleşmenin süresi bitti diye kiracı çıkarılamaz. Sebep göstermeden çıkarmak için on yıllık uzama süresinin dolması gerekir. İhtiyaç, ödenmeyen kira veya geçerli bir tahliye taahhüdü gibi sebepler varsa bu süre beklenmez.",
+  "short_en": "A landlord cannot evict simply because the contract term has ended. Eviction without giving a reason requires a ten-year extension period to run out. With grounds such as personal need, unpaid rent or a valid eviction undertaking, there is no need to wait.",
+  "body": "\"Bir yıllık sözleşme yaptık, süre doldu, çıksın.\" Çok sık kurulan bir cümle bu. Konut kirasında işler böyle yürümüyor: kiracı ayrılmak istediğini bildirmedikçe sözleşme her yıl kendiliğinden uzar.\n\n## On yıl nasıl sayılır?\n\nOn yıl, eve girilen günden değil, ilk sözleşme süresinin bitiminden başlar. Bir yıllık sözleşme örneği:\n\n| Tarih | Ne olur? |\n|---|---|\n| 1 Ocak 2016 | Bir yıllık sözleşme başlar |\n| 31 Aralık 2016 | İlk süre biter, uzama yılları başlar |\n| 31 Aralık 2026 | On yıllık uzama süresi dolar |\n| En geç 30 Eylül 2027 | Ev sahibi yazılı fesih bildirimini yapar |\n| 31 Aralık 2027 | Sözleşme sona erer |\n\nKanun, on yıllık uzamayı **izleyen** uzama yılının bitiminden en az üç ay önce bildirim arıyor. Bir gün kaçırmak bir yıl kaybettirir; tarihleri bir avukatla birlikte hesaplayın.\n\n## On yılı beklemeden çıkarma sebepleri\n\n| Sebep | Süre |\n|---|---|\n| Ev sahibinin, eşinin, çocuklarının, anne babasının ihtiyacı | Sözleşme döneminin bitiminden itibaren bir ay içinde dava |\n| Evi yeni alan kişinin ihtiyacı | Alıştan itibaren bir ay içinde yazılı bildirim, altı ay sonra dava |\n| Yazılı tahliye taahhüdü | Taahhüt edilen tarihten itibaren bir ay içinde icra veya dava |\n| Bir kira yılında iki haklı ihtar | Kira yılının bitiminden itibaren bir ay içinde dava |\n| Esaslı onarım veya yeniden inşa | Dönem sonundan itibaren bir ay içinde dava |\n\nİhtiyacın gerçek ve samimi olması aranır. İhtiyaç sebebiyle boşaltılan ev, haklı bir sebep yoksa üç yıl boyunca başkasına kiralanamaz.\n\n## Tahliye taahhüdünde püf noktası\n\nTaahhüdün, ev kiracıya teslim edildikten **sonra** verilmiş olması gerekir. Sözleşmeyle aynı gün imzalatılan kâğıtlar bu yüzden davalık oluyor.\n\n## Dava açmadan önce\n\nKira uyuşmazlıklarında arabulucuya başvurmak dava şartıdır. İcra yoluyla yapılan ilamsız tahliye takibi bu kuralın dışında tutulmuş.\n\n## Kiracılı ev alacaksanız\n\nİçinde oturmak için alıyorsanız ilk bir ay çok değerli: ihtiyaç bildirimini o süre içinde yapın. Kira bedelini, sözleşme tarihini ve varsa taahhüdü tapudan önce görün. Yatırım için alıyorsanız kiracının kalması avantaj da olabilir.",
+  "body_en": "In residential leases the contract renews itself every year unless the tenant gives notice. The landlord cannot rely on the end of the term alone.\n\n## How the ten years are counted\n\nThe ten years start when the first contract term ends, not on the day the tenant moves in. For a one-year lease that began on 1 January 2016:\n\n| Date | What happens |\n|---|---|\n| 31 December 2016 | The first term ends, extension years begin |\n| 31 December 2026 | The ten-year extension period is complete |\n| By 30 September 2027 | The landlord serves written notice |\n| 31 December 2027 | The lease ends |\n\nThe law asks for notice at least three months before the end of an extension year **following** the ten-year period. Have a lawyer check the dates.\n\n## Grounds that do not require ten years\n\n| Ground | Deadline |\n|---|---|\n| Need of the landlord, spouse, children or parents | Lawsuit within one month of the end of the term |\n| Need of a new owner | Written notice within one month of purchase, lawsuit after six months |\n| Written eviction undertaking | Enforcement or lawsuit within one month of the promised date |\n| Two justified warnings for unpaid rent in one rental year | Lawsuit within one month of the end of that year |\n| Major repair or rebuilding | Lawsuit within one month of the end of the term |\n\nThe undertaking must be given **after** the home has been handed over. A home vacated for personal need cannot be let to someone else for three years without good reason.\n\nMediation is mandatory before most tenancy lawsuits.\n\n## Buying a home with a tenant inside\n\nThe lease passes to you with the property. If you intend to live there, serve your written notice within the first month. Ask to see the lease, its start date and any undertaking before the title transfer.",
+  "sources": [
+    [
+      "Türk Borçlar Kanunu m. 347, 350, 351, 352, 355",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+    ],
+    [
+      "Arabuluculuk Kanunu m. 18/B",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6325&MevzuatTur=1&MevzuatTertip=5"
+    ]
+  ],
+  "sources_en": [
+    [
+      "Turkish Code of Obligations arts. 347, 350–352, 355 (in Turkish)",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+    ],
+    [
+      "Mediation Law art. 18/B (in Turkish)",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6325&MevzuatTur=1&MevzuatTertip=5"
+    ]
+  ],
+  "related": [
+    "kira-artis-orani",
+    "ev-alirken-nelere-dikkat-edilmeli",
+    "emlakci-komisyonu-ne-kadar"
+  ],
+  "updated": "2026-12-28"
+}

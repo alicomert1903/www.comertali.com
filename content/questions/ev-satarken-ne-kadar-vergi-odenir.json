@@ -1,0 +1,35 @@
+{
+  "slug_en": "tax-when-selling-property-turkey",
+  "order": 2,
+  "icon": "fa-scale-balanced",
+  "q": "Ev satarken ne kadar vergi öderim?",
+  "q_en": "How much tax do I pay when I sell a home in Turkey?",
+  "seo_title": "Ev Satarken Ne Kadar Vergi Ödenir? 5 Yıl Kuralı ve Örnek (2026)",
+  "seo_title_en": "Tax When Selling Property in Turkey: 5-Year Rule (2026)",
+  "description": "Beş yıldan uzun sahip olduğunuz evi satarken gelir vergisi yok. Beş yıl dolmadıysa kazanç nasıl hesaplanır, 2026 istisnası ne kadar? Rakamlı örnek.",
+  "description_en": "No income tax on a home held for more than five years. If you sell sooner, see how the gain, 2026 exemption and tax are worked out.",
+  "short": "Evi beş yıldan uzun süredir elinizde tutuyorsanız gelir vergisi ödemezsiniz. Beş yıl dolmadan satarsanız enflasyondan arındırılmış kazancınızın 2026 için 150.000 TL'yi aşan kısmı vergilenir. Miras veya bağışla gelen evde bu vergi yoktur.",
+  "short_en": "If you have owned the home for more than five years, there is no income tax on the sale. If you sell sooner, the inflation-adjusted gain above the exemption (TRY 150,000 for 2026) is taxed. Inherited or gifted homes are outside this tax.",
+  "body": "Vergi evin satış fiyatından değil, kazancınızdan hesaplanır. Üstelik o kazanç da kâğıt üzerindeki fark değildir; alış bedelini önce enflasyona göre büyütürsünüz.\n\n## Önce şu üç soruya bakın\n\n1. **Ev size nasıl geldi?** Miras kaldıysa veya bağışlandıysa değer artış kazancı vergisi doğmaz.\n2. **Ne zaman aldınız?** Alıştan başlayarak beş yıl geçtiyse yine vergi yok. Gün hesabını tapudaki tescil tarihinden yapın.\n3. **Kaçıncı satışınız?** Sık sık alıp satan kişinin kazancı ticari kazanç sayılabilir. O zaman beş yıl kuralı da istisna da sizi korumaz.\n\n## Beş yıl dolmadıysa: baştan sona bir örnek\n\nRakamlar temsilîdir.\n\n| Adım | Tutar |\n|---|---|\n| Satış bedeli | 6.000.000 TL |\n| Alış bedelinin endekslenmiş hali | − 5.200.000 TL |\n| Satıcının ödediği tapu harcı (yüzde 2) | − 120.000 TL |\n| Kazanç | 680.000 TL |\n| 2026 istisnası | − 150.000 TL |\n| Vergiye tabi tutar | **530.000 TL** |\n| 2026 tarifesine göre vergi | **105.600 TL** |\n\nTarife 2026'da 190.000 TL'ye kadar yüzde 15, 400.000 TL'ye kadar yüzde 20, 1.000.000 TL'ye kadar yüzde 27 ile ilerliyor. Beyan etmeniz gereken başka geliriniz varsa sonuç değişir.\n\n### Endeksleme ne demek?\n\nAlış bedeliniz, satıştan önceki aya kadar üretici fiyat endeksindeki (Yİ-ÜFE) artış kadar büyütülür. Bunun için artışın yüzde 10 veya üzerinde olması gerekir. Son yılların enflasyonunda vergiyi en çok düşüren adım budur, atlamayın.\n\n## Düşük bedel göstermek neden pahalıya patlar?\n\nAlırken tapuda düşük yazılan bedel, satarken kazancınızı büyütür. Bugün harçtan kazandığınızı yarın gelir vergisi olarak geri verebilirsiniz; ayrıca eksik harç cezasıyla sizden istenebilir.\n\n## Ne zaman beyan edilir?\n\n2026'da yaptığınız satışın beyannamesi **Mart 2027**'de verilir. Vergi mart ve temmuzda iki taksitte ödenir. Kazancınız istisnanın altında kaldıysa beyanname gerekmez.\n\n## Satış tarihini seçerken\n\nBeş yılın dolmasına az kaldıysa satışı birkaç ay ertelemek bütün vergiyi ortadan kaldırabilir. Karşı tarafta ise beklerken kaçıracağınız alıcı ve fiyat var. İkisini yan yana koymadan karar vermeyin. Kendi rakamlarınızı [hesaplayıcımızda](../araclar.html) deneyebilirsiniz.",
+  "body_en": "The tax is not charged on the sale price but on your gain, and the purchase price is first adjusted for inflation.\n\n## Three questions to start with\n\n1. **How did you get the home?** Inherited or gifted property is outside capital gains tax.\n2. **When did you buy it?** Once five years have passed since you acquired it, there is no tax. Count from the registration date on the title deed.\n3. **Do you sell often?** Repeated buying and selling can be treated as a business. In that case neither the five-year rule nor the exemption applies.\n\n## If five years have not passed: an example\n\nThe figures are illustrative.\n\n| Step | Amount |\n|---|---|\n| Sale price | TRY 6,000,000 |\n| Purchase price after indexation | − TRY 5,200,000 |\n| Title deed fee paid by the seller (2%) | − TRY 120,000 |\n| Gain | TRY 680,000 |\n| 2026 exemption | − TRY 150,000 |\n| Taxable amount | **TRY 530,000** |\n| Tax under the 2026 tariff | **TRY 105,600** |\n\nOther income you must declare in Turkey changes the result.\n\n**Indexation** raises your purchase price by the increase in the domestic producer price index up to the month before the sale. It applies only if that increase is 10% or more.\n\n## When is it declared?\n\nA sale made in 2026 is declared in **March 2027**, and the tax is paid in two instalments, in March and July. If your gain is below the exemption, no return is needed. Non-residents and owners who bought for citizenship should check their position with a tax adviser before selling.",
+  "sources": [
+    [
+      "Gelir Vergisi Kanunu, mükerrer m. 80, 81 ve m. 103",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+    ]
+  ],
+  "sources_en": [
+    [
+      "Income Tax Law no. 193, repeated arts. 80 and 81, art. 103 (in Turkish)",
+      "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+    ]
+  ],
+  "note": "2026 istisnası ve tarifesiyle yazıldı. Tutarlar her yıl ocakta değişir; 2027'de yapılacak satışlar için yeni tutara bakın.",
+  "note_en": "Written with the 2026 exemption and tariff. The amounts change every January; check the new figures for sales made in 2027.",
+  "related": [
+    "tapu-masraflari",
+    "miras-kalan-ev-nasil-satilir",
+    "emlakci-komisyonu-ne-kadar"
+  ],
+  "updated": "2026-12-28"
+}
