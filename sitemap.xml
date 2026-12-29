@@ -92,6 +92,15 @@
   <!-- Blog yazıları (TR) — scripts/build-blog.js tarafından otomatik güncellenir -->
   <!-- BLOG_URLS_START -->
   <url>
+    <loc>https://comertali.com/blog/imar-yonetmeligi-aralik-2026-cam-balkon-cati-terasi-ruhsat-suresi.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/imar-yonetmeligi-aralik-2026-cam-balkon-cati-terasi-ruhsat-suresi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/turkey-zoning-regulation-december-2026-glass-balcony-terrace-permit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/imar-yonetmeligi-aralik-2026-cam-balkon-cati-terasi-ruhsat-suresi.html"/>
+  </url>
+  <url>
     <loc>https://comertali.com/blog/kira-artis-orani-guncel.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -221,6 +230,15 @@
 
   <!-- Blog yazıları (EN) — scripts/build-blog.js tarafından otomatik güncellenir -->
   <!-- EN_BLOG_URLS_START -->
+  <url>
+    <loc>https://comertali.com/en/blog/turkey-zoning-regulation-december-2026-glass-balcony-terrace-permit.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://comertali.com/blog/imar-yonetmeligi-aralik-2026-cam-balkon-cati-terasi-ruhsat-suresi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comertali.com/en/blog/turkey-zoning-regulation-december-2026-glass-balcony-terrace-permit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comertali.com/blog/imar-yonetmeligi-aralik-2026-cam-balkon-cati-terasi-ruhsat-suresi.html"/>
+  </url>
   <url>
     <loc>https://comertali.com/en/blog/turkey-rent-increase-rate-current.html</loc>
     <lastmod>2026-12-25</lastmod>
